@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T23:26:54.826103+00:00",
+  "updatedAt": "2026-12-15T23:45:42.549365+00:00",
   "headline": "A clearer view of what’s coming.",
   "activeState": "NC",
   "nextStates": [
@@ -13,7 +13,7 @@
     "verifiedAt": "2026-12-15",
     "note": "Available to the existing internal TestFlight groups. North Carolina is not included yet."
   },
-  "latestUpdate": "North Carolina’s daily scheduler is prepared and passed restart, retry and retained-report checks. Live server operation and connected iPhone testing are next.",
+  "latestUpdate": "North Carolina’s small server test has started. Its first scheduled daily check is due December 16 at about 11:53 a.m. Eastern. iPhone checks and full-state operation are still ahead.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -32,7 +32,7 @@
       "completed": 3,
       "scope": "North Carolina DCDEE candidate. Not available in the app yet.",
       "note": "5,068 dated directory listings; six sampled providers with 22 full reports. This is not 5,068 imported inspection histories. Live daily collection/recovery, wider source cases, iPhone checks and alert/release validation remain.",
-      "workingOn": "Preparing a bounded live server check for daily collection and recovery.",
+      "workingOn": "Observing the first scheduled server check and preparing iPhone verification.",
       "partialMilestones": [
         3
       ]
@@ -533,5 +533,5 @@
     }
   ],
   "rendererRevision": "c5bb070108a2d24dcde1831594ee3a5ef797b18cc2045e1dff3fbf72e4c354f3",
-  "revision": "ea588399cdcea01a08c358117a796a182961adf20bffe4ff33d490feae575a6d"
+  "revision": "82bd25e291b3498bd3d0ecd92055718c5398f399683069f58940e499a88bd6a4"
 }
