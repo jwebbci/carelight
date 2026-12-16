@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T21:41:44.066976+00:00",
+  "updatedAt": "2026-12-16T21:57:37.141687+00:00",
   "headline": "A clearer view of what’s coming.",
   "activeState": "NC",
   "nextStates": [
@@ -13,7 +13,7 @@
     "verifiedAt": "2026-12-15",
     "note": "Available to the existing internal TestFlight groups. A clearer source-linked history reading preview; native interaction checks remain pending. North Carolina is not included yet."
   },
-  "latestUpdate": "North Carolina: 1,123 provider histories and 8,834 reports are verified on the server—22.2% of the dated catalogue. Six scheduled sample checks have been reviewed, including one newly published report. Collection continues; NC is not in the app yet. TestFlight stays on build 49.",
+  "latestUpdate": "North Carolina: 1,187 provider histories and 9,389 reports are verified on the server—23.4% of the dated catalogue. Another collection batch is running. Six scheduled sample checks have been reviewed, including one new report. NC is not in the app yet; TestFlight stays on build 49.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,7 +31,7 @@
       "status": "active",
       "completed": 3,
       "scope": "North Carolina DCDEE candidate. Not available in the app yet.",
-      "note": "1,123 provider histories and 8,834 reports are verified on the isolated server from 5,068 dated listings—22.2% of catalogue collection, separate from launch readiness. Missing public visits never mean a clean inspection. NC is not available in the app yet.",
+      "note": "1,187 provider histories and 9,389 reports are verified on the isolated server from 5,068 dated listings—23.4% of catalogue collection, separate from launch readiness. Missing public visits never mean a clean inspection. NC is not available in the app yet.",
       "workingOn": "The next collection batch is running. Six scheduled sample checks have been reviewed; one detected a new report, preserved alongside the earlier history. Full collection, production integration, iPhone interaction, statewide daily operation and phone-alert acceptance remain unfinished. TestFlight build 49 is unchanged.",
       "partialMilestones": [
         3
@@ -533,5 +533,5 @@
     }
   ],
   "rendererRevision": "c5bb070108a2d24dcde1831594ee3a5ef797b18cc2045e1dff3fbf72e4c354f3",
-  "revision": "6e580b18eeadf5a64b3c0284b7b006c933a451c4c1266ec2c22f523b0ecda84d"
+  "revision": "0f988c974364f21340cd01ef2bb3af9de5852c0fae74667d6690387736dbb779"
 }
