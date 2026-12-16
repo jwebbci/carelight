@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T06:55:49.629133+00:00",
+  "updatedAt": "2026-12-16T07:38:53.654424+00:00",
   "headline": "A clearer view of what’s coming.",
   "activeState": "NC",
   "nextStates": [
@@ -13,7 +13,7 @@
     "verifiedAt": "2026-12-15",
     "note": "Available to the existing internal TestFlight groups. A clearer source-linked history reading preview; native interaction checks remain pending. North Carolina is not included yet."
   },
-  "latestUpdate": "North Carolina’s sample now includes 120 provider histories and 917 full reports across all 100 counties. We also found a profile with no public visit rows and are working on how to show that clearly. Daily-operation, full-state capacity and iPhone checks remain unfinished; NC is not in the app yet.",
+  "latestUpdate": "North Carolina’s candidate now handles a profile with no publicly listed visits, with a clear explanation and no invented clean inspection. Fresh state profiles, API checks, Swift data checks and iPhone compilation pass. Simulator interaction, full-state daily operation and alerts are still being verified. NC is not in the app yet; beta 49 is unchanged.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,8 +31,8 @@
       "status": "active",
       "completed": 3,
       "scope": "North Carolina DCDEE candidate. Not available in the app yet.",
-      "note": "5,068 dated directory listings; the isolated candidate holds 120 sampled histories and 917 full reports across all 100 counties. This is not every provider imported. A header-only visit chart is now recognized separately; its app presentation is unfinished. Matching off-host recovery and Swift decoding remain verified through the earlier 104-provider/808-report checkpoint. The original scheduled source test covers six providers.",
-      "workingOn": "Handling profiles without public visit rows, checking daily capacity and preparing safe production integration and iPhone verification.",
+      "note": "The main candidate has 120 sampled histories and 917 reports across 100 counties, from 5,068 dated listings. A separate real profile with no public visit rows now passes source, Store, API and Swift checks. That does not mean no inspections occurred. iPhone compilation passes; simulator interaction is still pending. The original daily source test covers six providers. NC remains unavailable.",
+      "workingOn": "Preparing iPhone interaction checks, expanding histories and verifying full-state daily operation, live integration and alerts.",
       "partialMilestones": [
         3
       ]
@@ -533,5 +533,5 @@
     }
   ],
   "rendererRevision": "c5bb070108a2d24dcde1831594ee3a5ef797b18cc2045e1dff3fbf72e4c354f3",
-  "revision": "21988f2c1005c91483bd933b369cf405e5e9c318e2904a7ce979e60f119e55ef"
+  "revision": "772f1201a6946db8dc05e6fe1505a32fa43470c17dcfac3685df45c45c6d75a6"
 }
