@@ -31,8 +31,8 @@
       "status": "active",
       "completed": 3,
       "scope": "North Carolina DCDEE candidate. Not available in the app yet.",
-      "note": "699 provider histories and 5,447 reports are verified on the isolated server from 5,068 dated directory listings. This measures catalogue collection, separately from launch readiness. Missing public visits never mean a clean inspection. NC is not available in the app yet.",
-      "workingOn": "The 699-provider server handoff and full checkpoint recovery passed. The first scheduled source check and a second provider refresh completed; the next due check is scheduled. Statewide collection, full-state daily operation, production integration, iPhone interaction and phone-alert acceptance remain unfinished. TestFlight build 49 is unchanged.",
+      "note": "707 provider histories and 5,524 reports are verified on the isolated server from 5,068 dated directory listings. This measures catalogue collection, separately from launch readiness. Missing public visits never mean a clean inspection. NC is not available in the app yet.",
+      "workingOn": "Three original-cohort provider checks and the latest eight-provider server handoff passed. The next bounded 32-provider collection job is running. Full checkpoint recovery is verified for 699 providers; statewide collection, production integration, iPhone interaction, full-state daily operation and phone-alert acceptance remain unfinished. TestFlight build 49 is unchanged.",
       "partialMilestones": [
         3
       ]
@@ -533,5 +533,5 @@
     }
   ],
   "rendererRevision": "c5bb070108a2d24dcde1831594ee3a5ef797b18cc2045e1dff3fbf72e4c354f3",
-  "revision": "7b574ac5e28acebd87d375247d5bb148b24c5e9fff43a304ac1b489e4ff5575e"
+  "revision": "0d6ac8c2435f4354121132396386d7561303ce7e52bc34d5965a40ed4a46aaa5"
 }
