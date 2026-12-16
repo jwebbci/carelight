@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T15:59:08.977121+00:00",
+  "updatedAt": "2026-12-16T16:10:47.016739+00:00",
   "headline": "A clearer view of what’s coming.",
   "activeState": "NC",
   "nextStates": [
@@ -13,7 +13,7 @@
     "verifiedAt": "2026-12-15",
     "note": "Available to the existing internal TestFlight groups. A clearer source-linked history reading preview; native interaction checks remain pending. North Carolina is not included yet."
   },
-  "latestUpdate": "North Carolina: 619 provider histories and 4,803 reports verified on the server—about 12% of the 5,068-provider catalogue, not overall launch completion. The latest batch added 32 providers and 245 reports without source errors. TestFlight stays build 49; NC is not in the app yet.",
+  "latestUpdate": "North Carolina: 651 provider histories and 5,055 reports verified on the server—about 13% of the 5,068-provider catalogue, not overall launch completion. The latest batch added 32 providers and 252 reports without source errors. TestFlight stays build 49; NC is not in the app yet.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,8 +31,8 @@
       "status": "active",
       "completed": 3,
       "scope": "North Carolina DCDEE candidate. Not available in the app yet.",
-      "note": "619 provider histories and 4,803 reports are retained from 5,068 dated directory listings. This measures the catalogue import, separately from the launch checklist. Missing public visits never mean a clean inspection. Native interaction, production integration, full-state daily operation and phone-alert acceptance remain unfinished. NC is not available yet.",
-      "workingOn": "Collecting records: 619 provider histories verified on the server from 5,068 directory listings · 4,803 reports saved. The latest batch passed; collection continues. TestFlight build 49 is unchanged.",
+      "note": "651 provider histories and 5,055 reports are retained from 5,068 dated directory listings. This measures the catalogue import, separately from the launch checklist. Missing public visits never mean a clean inspection. Native interaction, production integration, full-state daily operation and phone-alert acceptance remain unfinished. NC is not available yet.",
+      "workingOn": "Collecting records: 651 provider histories verified on the server from 5,068 directory listings · 5,055 reports saved. The latest batch passed; collection continues. TestFlight build 49 is unchanged.",
       "partialMilestones": [
         3
       ]
@@ -533,5 +533,5 @@
     }
   ],
   "rendererRevision": "c5bb070108a2d24dcde1831594ee3a5ef797b18cc2045e1dff3fbf72e4c354f3",
-  "revision": "e6cdf74f3d8c6c0f05b6dc26bc20549a83a1095877de0e5b7a83d3f4a6e6a7fe"
+  "revision": "44980bfea44502a103ab1903c19a6163b46d53ed3f538828850977df1e1ab9a7"
 }
