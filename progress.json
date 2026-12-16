@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T00:07:27.153621+00:00",
+  "updatedAt": "2026-12-16T01:09:50.290305+00:00",
   "headline": "A clearer view of what’s coming.",
   "activeState": "NC",
   "nextStates": [
@@ -13,7 +13,7 @@
     "verifiedAt": "2026-12-15",
     "note": "Available to the existing internal TestFlight groups. North Carolina is not included yet."
   },
-  "latestUpdate": "A fresh North Carolina server check saved all six reports and passed independent saved-copy checks. iPhone testing is waiting on Xcode’s system components. The first scheduled daily check is still ahead.",
+  "latestUpdate": "Eight more North Carolina histories are verified, bringing the server sample to 15 providers and 90 full reports. We also fixed a report that left its rule code blank, so its finding stays visible. Statewide collection, daily checks and iPhone validation are still in progress.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,8 +31,8 @@
       "status": "active",
       "completed": 3,
       "scope": "North Carolina DCDEE candidate. Not available in the app yet.",
-      "note": "5,068 dated directory listings; the isolated server candidate holds seven sampled providers and 28 full reports. The scheduled daily test still covers six providers. This is not 5,068 imported inspection histories. Full-state operation, wider source cases, iPhone checks and alert/release validation remain.",
-      "workingOn": "Expanding verified server checks while Xcode completes its required components.",
+      "note": "5,068 dated directory listings; the isolated server candidate holds 15 sampled providers and 90 full reports. The scheduled daily test still covers six providers. This is not 5,068 imported inspection histories. Full-state operation, wider source cases, iPhone checks and alert/release validation remain.",
+      "workingOn": "Completing statewide collection and operating checks; iPhone validation still needs Xcode’s required components.",
       "partialMilestones": [
         3
       ]
@@ -533,5 +533,5 @@
     }
   ],
   "rendererRevision": "c5bb070108a2d24dcde1831594ee3a5ef797b18cc2045e1dff3fbf72e4c354f3",
-  "revision": "7e378945ceab4bf2f25023e9174d06aee5af04dbaf7bb13310de9a5a4e87e93c"
+  "revision": "cf8d7a58a6d880cf4ea58c5fb8527d644564092790614225c1837b82c2ed2a02"
 }
