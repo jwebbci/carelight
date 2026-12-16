@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T09:45:47.169842+00:00",
+  "updatedAt": "2026-12-16T10:09:21.879557+00:00",
   "headline": "A clearer view of what’s coming.",
   "activeState": "NC",
   "nextStates": [
@@ -13,7 +13,7 @@
     "verifiedAt": "2026-12-15",
     "note": "Available to the existing internal TestFlight groups. A clearer source-linked history reading preview; native interaction checks remain pending. North Carolina is not included yet."
   },
-  "latestUpdate": "We’ve brought more North Carolina records together: 147 provider profiles and 1,125 report copies. Their data and recovery checks passed. We’re still checking the iPhone experience, full-state daily monitoring and alerts. North Carolina isn’t in the app yet; beta 49 is unchanged.",
+  "latestUpdate": "We’ve gathered 179 provider profiles and 1,322 reports in our North Carolina test collection. We’re still checking the iPhone experience, full-state daily monitoring and alerts. North Carolina isn’t in the app yet; beta 49 is unchanged.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,7 +31,7 @@
       "status": "active",
       "completed": 3,
       "scope": "North Carolina DCDEE candidate. Not available in the app yet.",
-      "note": "The candidate has 147 saved provider profiles and 1,125 reports across 100 sampled counties, from 5,068 dated listings. One profile lists no public visits; that does not mean a clean inspection. Report-copy, recovery and Swift data checks pass. iPhone interaction, full-state daily operation and alerts remain open. NC is not available yet.",
+      "note": "The test collection has 179 provider profiles and 1,322 reports, from 5,068 dated listings across all 100 counties. One profile lists no public visits; that does not mean a clean inspection. The latest full recovery and app-data replay covers the earlier 147-profile collection. iPhone testing, full-state daily operation and alerts remain open. NC is not available yet.",
       "workingOn": "Expanding complete histories and verifying full-state daily capacity, iPhone interaction, live integration and alerts.",
       "partialMilestones": [
         3
@@ -533,5 +533,5 @@
     }
   ],
   "rendererRevision": "c5bb070108a2d24dcde1831594ee3a5ef797b18cc2045e1dff3fbf72e4c354f3",
-  "revision": "bbaa9571f9f385a4608e07340929c978eba05076752c563c2646f2e2ad0b8fcf"
+  "revision": "df3bcd2cc47375064505aacf17c389b6c14cff06ed21d1688df1c5e68ad75c34"
 }
