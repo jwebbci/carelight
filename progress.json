@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T10:31:34.597684+00:00",
+  "updatedAt": "2026-12-16T11:34:50.520327+00:00",
   "headline": "A clearer view of what’s coming.",
   "activeState": "NC",
   "nextStates": [
@@ -13,7 +13,7 @@
     "verifiedAt": "2026-12-15",
     "note": "Available to the existing internal TestFlight groups. A clearer source-linked history reading preview; native interaction checks remain pending. North Carolina is not included yet."
   },
-  "latestUpdate": "We’ve gathered 211 provider profiles and 1,553 reports in our North Carolina test collection. We’ve also checked a more compact way to keep the source evidence. iPhone testing, full-state daily monitoring and alerts are still in progress. North Carolina isn’t in the app yet; beta 49 is unchanged.",
+  "latestUpdate": "North Carolina’s test collection now holds 269 provider histories and 1,971 reports—about 5% of the 5,068 directory listings. The phone-alert code passes its first checks, but it is not live. Imports, iPhone testing and daily monitoring still need work. NC is not in the app yet; beta 49 is unchanged.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,7 +31,7 @@
       "status": "active",
       "completed": 3,
       "scope": "North Carolina DCDEE candidate. Not available in the app yet.",
-      "note": "The test collection has 211 provider profiles and 1,553 reports, from 5,068 dated listings across all 100 counties. Missing public visits never mean a clean inspection. New storage checks preserve the source evidence; the latest full recovery and app-data replay covers the earlier 147-profile collection. iPhone testing, full-state daily operation and alerts remain open. NC is not available yet.",
+      "note": "The test collection has 269 provider histories and 1,971 reports out of 5,068 dated listings. Missing public visits never mean a clean inspection. The latest full recovery and app-data replay covers the earlier 147-profile collection. Phone-alert code and the iPhone build pass initial checks; production, native interaction and full-state daily operation remain unfinished. NC is not available yet.",
       "workingOn": "Expanding complete histories and verifying full-state daily capacity, iPhone interaction, live integration and alerts.",
       "partialMilestones": [
         3
@@ -533,5 +533,5 @@
     }
   ],
   "rendererRevision": "c5bb070108a2d24dcde1831594ee3a5ef797b18cc2045e1dff3fbf72e4c354f3",
-  "revision": "92414fff5095189dfb94f0dc63d4352b33b743feb5391c2e18d5fe448702b40e"
+  "revision": "2755253fc8893c48f13daa0041acac51bcfb644edef1d7bf44b7757e1ec8c3e6"
 }
