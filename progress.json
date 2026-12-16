@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T15:25:08.573825+00:00",
+  "updatedAt": "2026-12-16T15:41:04.477368+00:00",
   "headline": "A clearer view of what’s coming.",
   "activeState": "NC",
   "nextStates": [
@@ -13,7 +13,7 @@
     "verifiedAt": "2026-12-15",
     "note": "Available to the existing internal TestFlight groups. A clearer source-linked history reading preview; native interaction checks remain pending. North Carolina is not included yet."
   },
-  "latestUpdate": "North Carolina: 555 provider histories and 4,283 reports verified—about 11% of the 5,068-provider catalogue, not overall launch completion. The latest batch stopped at a report-layout check; saved records are kept while it is reviewed. TestFlight is still build 49; NC is not in the app yet.",
+  "latestUpdate": "North Carolina: 555 provider histories and 4,283 reports verified on the server—about 11% of the 5,068-provider catalogue, not overall launch completion. The report-format issue is fixed and its 24 reports now load; the remaining batch is collecting. TestFlight stays build 49; NC is not in the app yet.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -32,7 +32,7 @@
       "completed": 3,
       "scope": "North Carolina DCDEE candidate. Not available in the app yet.",
       "note": "555 provider histories and 4,283 reports are retained from 5,068 dated directory listings. This measures the catalogue import, separately from the launch checklist. Missing public visits never mean a clean inspection. Native interaction, production integration, full-state daily operation and phone-alert acceptance remain unfinished. NC is not available yet.",
-      "workingOn": "Collecting records: 555 provider histories verified from 5,068 directory listings · 4,283 reports saved. Checking a report layout that stopped the latest batch. TestFlight build 49 is unchanged.",
+      "workingOn": "Collecting records: 555 provider histories verified on the server from 5,068 directory listings · 4,283 reports saved. The report-format issue is fixed; collection has resumed. TestFlight build 49 is unchanged.",
       "partialMilestones": [
         3
       ]
@@ -533,5 +533,5 @@
     }
   ],
   "rendererRevision": "c5bb070108a2d24dcde1831594ee3a5ef797b18cc2045e1dff3fbf72e4c354f3",
-  "revision": "ea2724d11fe993abb747d36bcb1bf08f8dd52fc2963e3e6824b4b01c397a2f5c"
+  "revision": "fb32241d4f4f12f1e741183a6f360aabcbcfc0e86a2e9ca2b9ce768990ce598f"
 }
