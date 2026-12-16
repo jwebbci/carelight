@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T19:47:16.593996+00:00",
+  "updatedAt": "2026-12-16T20:35:52.215706+00:00",
   "headline": "A clearer view of what’s coming.",
   "activeState": "NC",
   "nextStates": [
@@ -13,7 +13,7 @@
     "verifiedAt": "2026-12-15",
     "note": "Available to the existing internal TestFlight groups. A clearer source-linked history reading preview; native interaction checks remain pending. North Carolina is not included yet."
   },
-  "latestUpdate": "North Carolina: 931 provider histories and 7,289 reports verified on the server—18.4% of the dated catalogue. Larger batches are now being used, with the next daily check protected. NC is not in the app yet; TestFlight stays build49.",
+  "latestUpdate": "North Carolina: 995 provider histories and 7,790 reports are verified on the server—19.6% of the dated catalogue. More histories are being collected, and four scheduled checks on sample providers have passed. NC is not in the app yet; TestFlight stays on build 49.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,8 +31,8 @@
       "status": "active",
       "completed": 3,
       "scope": "North Carolina DCDEE candidate. Not available in the app yet.",
-      "note": "931 provider histories and7,289 reports are verified on the isolated server from5,068 dated directory listings—18.4% of catalogue collection, separate from launch readiness. Missing public visits never mean a clean inspection. NC is not available in the app yet.",
-      "workingOn": "The first larger64-provider checkpoint passed both server imports. Another47provider histories are complete locally, awaiting the next checkpoint. The next scheduled daily check keeps its original due time. Statewide collection, production integration, iPhone interaction, full-state daily operation and phone-alert acceptance remain unfinished. TestFlight build49 is unchanged.",
+      "note": "995 provider histories and 7,790 reports are verified on the isolated server from 5,068 dated directory listings—19.6% of catalogue collection, separate from launch readiness. Missing public visits never mean a clean inspection. NC is not available in the app yet.",
+      "workingOn": "Collection is continuing while completed checkpoints are transferred. Four scheduled checks on sample providers have passed; recovery was separately verified for a 699-provider snapshot. Full collection, production integration, iPhone interaction, daily operation across the state and phone-alert acceptance remain unfinished. TestFlight build 49 is unchanged.",
       "partialMilestones": [
         3
       ]
@@ -533,5 +533,5 @@
     }
   ],
   "rendererRevision": "c5bb070108a2d24dcde1831594ee3a5ef797b18cc2045e1dff3fbf72e4c354f3",
-  "revision": "6dc34d8d816431c97e6138bc62cebb1b89d6d5c88f2524a78f0203be5f13b82b"
+  "revision": "5b6cd1a86080f811d70b2cc3bbf29745f8326368ef3da75a9f4c5b1f969351b6"
 }
