@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T06:16:08.267916+00:00",
+  "updatedAt": "2026-12-16T06:28:55.139704+00:00",
   "headline": "A clearer view of what’s coming.",
   "activeState": "NC",
   "nextStates": [
@@ -13,7 +13,7 @@
     "verifiedAt": "2026-12-15",
     "note": "Available to the existing internal TestFlight groups. A clearer source-linked history reading preview; native interaction checks remain pending. North Carolina is not included yet."
   },
-  "latestUpdate": "North Carolina’s verified sample now includes 104 providers and 808 full reports. The service passes startup, report-loading, older-app compatibility and matching-backup checks. Full-state capacity, daily-operation and iPhone checks are still in progress; North Carolina is not in the app yet. Beta 49 is unchanged.",
+  "latestUpdate": "North Carolina now has 115 sampled provider histories and 878 full reports, including at least one sample from every county. This is broader testing, not every daycare imported. Daily-operation, full-state capacity and iPhone checks remain unfinished; NC is not in the app yet. Beta 49 is unchanged.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,7 +31,7 @@
       "status": "active",
       "completed": 3,
       "scope": "North Carolina DCDEE candidate. Not available in the app yet.",
-      "note": "5,068 dated directory listings; the isolated candidate holds 104 complete sampled histories and 808 full reports across centers, family homes and the listed summer camp. This is not 5,068 imported histories. The original scheduled source test still covers six providers. Full-state operation, broader source cases, iPhone checks and alert/release validation remain.",
+      "note": "5,068 dated directory listings; the isolated candidate holds 115 complete sampled histories and 878 full reports across all 100 counties. This is not 5,068 imported histories. Matching off-host recovery and Swift decoding are verified through the earlier 104-provider/808-report checkpoint. The original scheduled source test covers six providers. Full-state operation, broader source cases, iPhone checks and alert/release validation remain.",
       "workingOn": "Expanding complete histories and checking daily capacity, production integration and the iPhone experience.",
       "partialMilestones": [
         3
@@ -533,5 +533,5 @@
     }
   ],
   "rendererRevision": "c5bb070108a2d24dcde1831594ee3a5ef797b18cc2045e1dff3fbf72e4c354f3",
-  "revision": "baae0fff97ea6b59f4a6a63c2e252c748802380fedacc34e18ac5a8974929802"
+  "revision": "4e3473b6618af453954c896f6d76a943de3f32ce3aa654bc02201d2418959496"
 }
