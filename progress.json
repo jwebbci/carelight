@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T22:18:04.572307+00:00",
+  "updatedAt": "2026-12-16T23:28:16.580627+00:00",
   "headline": "A clearer view of what’s coming.",
   "activeState": "NC",
   "nextStates": [
@@ -13,7 +13,7 @@
     "verifiedAt": "2026-12-15",
     "note": "Available to the existing internal TestFlight groups. A clearer source-linked history reading preview; native interaction checks remain pending. North Carolina is not included yet."
   },
-  "latestUpdate": "North Carolina: 1,251 provider histories and 9,925 reports are verified on the server—24.7% of the dated catalogue. The next collection batch is running. NC is not in the app yet; TestFlight stays on build 49.",
+  "latestUpdate": "North Carolina: 1,443 provider histories and 11,534 reports are verified on the server—28.5% of the dated catalogue. More histories are being prepared. NC is not in the app yet; the latest verified TestFlight build remains 49.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,8 +31,8 @@
       "status": "active",
       "completed": 3,
       "scope": "North Carolina DCDEE candidate. Not available in the app yet.",
-      "note": "1,251 provider histories and 9,925 reports are verified on the isolated server from 5,068 dated listings—24.7% of catalogue collection, separate from launch readiness. Missing public visits never mean a clean inspection. NC is not available in the app yet.",
-      "workingOn": "The next collection batch is running. Six scheduled sample checks have been reviewed; one detected a new report, preserved alongside the earlier history. Full collection, production integration, iPhone interaction, statewide daily operation and phone-alert acceptance remain unfinished. TestFlight build 49 is unchanged.",
+      "note": "1,443 provider histories and 11,534 reports are verified on the isolated server from 5,068 dated listings—28.5% of catalogue collection, separate from launch readiness. Missing public visits never mean a clean inspection. NC is not available in the app yet.",
+      "workingOn": "The next collection checkpoint is being prepared. Six scheduled sample checks have been reviewed; one detected a new report, preserved alongside the earlier history. Full collection, production integration, iPhone interaction, statewide daily operation and phone-alert acceptance remain unfinished.",
       "partialMilestones": [
         3
       ]
@@ -533,5 +533,5 @@
     }
   ],
   "rendererRevision": "c5bb070108a2d24dcde1831594ee3a5ef797b18cc2045e1dff3fbf72e4c354f3",
-  "revision": "2327048bcc871abb4aa21505c282ec43309314afef572901ba8b21e25c00cc0f"
+  "revision": "423abd06ae6f7570f22e738725b966e088605f136a31dfad7a6ac09ec9e59bc9"
 }
