@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T07:38:53.654424+00:00",
+  "updatedAt": "2026-12-16T08:23:33.484323+00:00",
   "headline": "A clearer view of what’s coming.",
   "activeState": "NC",
   "nextStates": [
@@ -13,7 +13,7 @@
     "verifiedAt": "2026-12-15",
     "note": "Available to the existing internal TestFlight groups. A clearer source-linked history reading preview; native interaction checks remain pending. North Carolina is not included yet."
   },
-  "latestUpdate": "North Carolina’s candidate now handles a profile with no publicly listed visits, with a clear explanation and no invented clean inspection. Fresh state profiles, API checks, Swift data checks and iPhone compilation pass. Simulator interaction, full-state daily operation and alerts are still being verified. NC is not in the app yet; beta 49 is unchanged.",
+  "latestUpdate": "North Carolina’s candidate now keeps previously seen reports when they leave the state’s three-year chart, with a separate saved-reports section. Automated checks and iPhone compilation pass. Native interaction, additional server-held history, full-state daily operation and alerts remain open. NC is not in the app yet; beta 49 is unchanged.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -32,7 +32,7 @@
       "completed": 3,
       "scope": "North Carolina DCDEE candidate. Not available in the app yet.",
       "note": "The main candidate has 120 sampled histories and 917 reports across 100 counties, from 5,068 dated listings. A separate real profile with no public visit rows now passes source, Store, API and Swift checks. That does not mean no inspections occurred. iPhone compilation passes; simulator interaction is still pending. The original daily source test covers six providers. NC remains unavailable.",
-      "workingOn": "Preparing iPhone interaction checks, expanding histories and verifying full-state daily operation, live integration and alerts.",
+      "workingOn": "Completing saved-history access, iPhone interaction checks, broader histories, full-state daily operation and alerts.",
       "partialMilestones": [
         3
       ]
@@ -533,5 +533,5 @@
     }
   ],
   "rendererRevision": "c5bb070108a2d24dcde1831594ee3a5ef797b18cc2045e1dff3fbf72e4c354f3",
-  "revision": "772f1201a6946db8dc05e6fe1505a32fa43470c17dcfac3685df45c45c6d75a6"
+  "revision": "3c5f23e21b9f90500ec3e04e121c19641f1b92de6b83daf057622e16879977ba"
 }
