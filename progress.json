@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T04:53:29.679923+00:00",
+  "updatedAt": "2026-12-16T05:31:16.390875+00:00",
   "headline": "A clearer view of what’s coming.",
   "activeState": "NC",
   "nextStates": [
@@ -13,7 +13,7 @@
     "verifiedAt": "2026-12-15",
     "note": "Available to the existing internal TestFlight groups. A clearer source-linked history reading preview; native interaction checks remain pending. North Carolina is not included yet."
   },
-  "latestUpdate": "North Carolina’s verified sample now includes 64 providers and 500 full reports. We’ve also checked that a saved backup can reopen every report and resume checking without the old working files. Statewide collection, daily-operation and iPhone checks remain in progress. Beta 49 is unchanged.",
+  "latestUpdate": "North Carolina’s verified sample now includes 80 providers and 627 full reports. A larger collection run completed 16 histories without manual restarts, and the matching backup and app-data checks pass. Statewide collection, daily-operation, service setup and iPhone checks remain in progress. Beta 49 is unchanged.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,8 +31,8 @@
       "status": "active",
       "completed": 3,
       "scope": "North Carolina DCDEE candidate. Not available in the app yet.",
-      "note": "5,068 dated directory listings; the isolated candidate holds 64 complete sampled histories and 500 full reports across centers, family homes and the listed summer camp. This is not 5,068 imported histories. The original scheduled source test still covers six providers. Full-state operation, broader source cases, iPhone checks and alert/release validation remain.",
-      "workingOn": "Expanding complete histories and finishing daily-check, storage and iPhone validation.",
+      "note": "5,068 dated directory listings; the isolated candidate holds 80 complete sampled histories and 627 full reports across centers, family homes and the listed summer camp. This is not 5,068 imported histories. The original scheduled source test still covers six providers. Full-state operation, broader source cases, iPhone checks and alert/release validation remain.",
+      "workingOn": "Expanding complete histories and finishing service setup, daily-check capacity and iPhone validation.",
       "partialMilestones": [
         3
       ]
@@ -533,5 +533,5 @@
     }
   ],
   "rendererRevision": "c5bb070108a2d24dcde1831594ee3a5ef797b18cc2045e1dff3fbf72e4c354f3",
-  "revision": "0e9f23e3aed06b7bf3949a09a02980389126fd70eb4ade02c50fdf3b9c2b4241"
+  "revision": "1cda34d84ec178bd8255687de1f8dfb30799130883374f283590b689dc93a991"
 }
