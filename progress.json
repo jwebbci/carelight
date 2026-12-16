@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T13:37:41.758452+00:00",
+  "updatedAt": "2026-12-16T14:05:25.334589+00:00",
   "headline": "A clearer view of what’s coming.",
   "activeState": "NC",
   "nextStates": [
@@ -13,7 +13,7 @@
     "verifiedAt": "2026-12-15",
     "note": "Available to the existing internal TestFlight groups. A clearer source-linked history reading preview; native interaction checks remain pending. North Carolina is not included yet."
   },
-  "latestUpdate": "North Carolina’s test collection now holds 395 provider histories and 2,945 reports from 5,068 directory listings. The latest transfers preserve original report copies and existing records. Collection is continuing; NC is not in the app yet. Beta 49 is unchanged.",
+  "latestUpdate": "North Carolina’s test collection now holds 459 provider histories and 3,495 reports from 5,068 directory listings. The latest complete groups preserve original report copies and existing records. Collection is continuing; NC is not in the app yet. Beta 49 is unchanged.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,7 +31,7 @@
       "status": "active",
       "completed": 3,
       "scope": "North Carolina DCDEE candidate. Not available in the app yet.",
-      "note": "395 provider histories and 2,945 reports are retained from 5,068 dated directory listings. This measures the catalogue import, separately from the launch checklist. Missing public visits never mean a clean inspection. Native interaction, production integration, full-state daily operation and phone-alert acceptance remain unfinished. NC is not available yet.",
+      "note": "459 provider histories and 3,495 reports are retained from 5,068 dated directory listings. This measures the catalogue import, separately from the launch checklist. Missing public visits never mean a clean inspection. Native interaction, production integration, full-state daily operation and phone-alert acceptance remain unfinished. NC is not available yet.",
       "workingOn": "Expanding complete histories and verifying full-state daily capacity, iPhone interaction, live integration and alerts.",
       "partialMilestones": [
         3
@@ -533,5 +533,5 @@
     }
   ],
   "rendererRevision": "c5bb070108a2d24dcde1831594ee3a5ef797b18cc2045e1dff3fbf72e4c354f3",
-  "revision": "ebf773b443ee4edc9211beae09fe5cc81894315008238d454200c1b4ebf96bc6"
+  "revision": "d325f49dfc2fad455cf7275e05f45a9b536e8028cc6e7d37ebd4ed3daa52a0ef"
 }
