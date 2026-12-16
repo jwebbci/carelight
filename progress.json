@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T15:11:30.492455+00:00",
+  "updatedAt": "2026-12-16T15:25:08.573825+00:00",
   "headline": "A clearer view of what’s coming.",
   "activeState": "NC",
   "nextStates": [
@@ -13,7 +13,7 @@
     "verifiedAt": "2026-12-15",
     "note": "Available to the existing internal TestFlight groups. A clearer source-linked history reading preview; native interaction checks remain pending. North Carolina is not included yet."
   },
-  "latestUpdate": "North Carolina’s test collection now holds 523 provider histories and 4,053 reports from 5,068 directory listings. A combined recovery check has also passed for an earlier 459-history checkpoint. Collection is continuing; NC is not in the app yet. Beta 49 is unchanged.",
+  "latestUpdate": "North Carolina: 555 provider histories and 4,283 reports verified. That is about 11% of the 5,068-provider catalogue, not 11% of the overall launch work. Record collection is continuing. TestFlight is still build 49; NC is not in the app yet.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,8 +31,8 @@
       "status": "active",
       "completed": 3,
       "scope": "North Carolina DCDEE candidate. Not available in the app yet.",
-      "note": "523 provider histories and 4,053 reports are retained from 5,068 dated directory listings. This measures the catalogue import, separately from the launch checklist. Missing public visits never mean a clean inspection. Native interaction, production integration, full-state daily operation and phone-alert acceptance remain unfinished. NC is not available yet.",
-      "workingOn": "Expanding complete histories and verifying full-state daily capacity, iPhone interaction, live integration and alerts.",
+      "note": "555 provider histories and 4,283 reports are retained from 5,068 dated directory listings. This measures the catalogue import, separately from the launch checklist. Missing public visits never mean a clean inspection. Native interaction, production integration, full-state daily operation and phone-alert acceptance remain unfinished. NC is not available yet.",
+      "workingOn": "Collecting records: 555 provider histories verified from 5,068 directory listings · 4,283 reports saved. The next bounded collection is running. TestFlight build 49 is unchanged.",
       "partialMilestones": [
         3
       ]
@@ -533,5 +533,5 @@
     }
   ],
   "rendererRevision": "c5bb070108a2d24dcde1831594ee3a5ef797b18cc2045e1dff3fbf72e4c354f3",
-  "revision": "ebef73fb6439ac7a6ceb6f87c1e11881579b729b2d146682681bc1f63aa25d70"
+  "revision": "18a31b28c669a7788bf4fa91264525bfd3ff728defcdab5b7d123ddf790b5406"
 }
