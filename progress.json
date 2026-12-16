@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T02:35:00.996212+00:00",
+  "updatedAt": "2026-12-16T03:18:32.663448+00:00",
   "headline": "A clearer view of what’s coming.",
   "activeState": "NC",
   "nextStates": [
@@ -13,7 +13,7 @@
     "verifiedAt": "2026-12-15",
     "note": "Available to the existing internal TestFlight groups. A clearer source-linked history reading preview; native interaction checks remain pending. North Carolina is not included yet."
   },
-  "latestUpdate": "Beta 49 is ready in TestFlight with clearer inspection-history topics and source wording. North Carolina’s verified sample now has 29 providers and 196 full reports; one more history is partially captured. Daily operation, statewide capacity and iPhone checks remain underway.",
+  "latestUpdate": "North Carolina’s verified sample now has 31 providers and 219 full reports. We’ve tested a smaller format for keeping audit records, with the original details preserved. Full-state collection, daily operation and iPhone checks are still underway. Beta 49 remains available.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,8 +31,8 @@
       "status": "active",
       "completed": 3,
       "scope": "North Carolina DCDEE candidate. Not available in the app yet.",
-      "note": "5,068 dated directory listings; the isolated server candidate holds 29 sampled providers and 196 full reports, plus one partial history. Scheduling has been tested against every directory entry, but the scheduled source test still covers six providers. This is not 5,068 imported inspection histories. Full-state operation, wider source cases, iPhone checks and alert/release validation remain.",
-      "workingOn": "Expanding verified histories while the first scheduled daily source check is pending.",
+      "note": "5,068 dated directory listings; the isolated candidate holds 31 sampled providers and 219 full reports. A smaller audit-storage format passes a bounded test. The scheduled source test still covers six providers; this is not 5,068 imported histories. Full-state operation, broader source cases, iPhone checks and alert/release validation remain.",
+      "workingOn": "Checking statewide storage and recovery while the first scheduled daily source check is pending.",
       "partialMilestones": [
         3
       ]
@@ -533,5 +533,5 @@
     }
   ],
   "rendererRevision": "c5bb070108a2d24dcde1831594ee3a5ef797b18cc2045e1dff3fbf72e4c354f3",
-  "revision": "201c22e11e01b170584e4beb9b517f39ec1494b459ef3a6f0b6ccb7f0fddf6dd"
+  "revision": "53b58ed4d7f21f50cc0cafb79490f7d553fce5221331517959ac0c973b8f7d2d"
 }
