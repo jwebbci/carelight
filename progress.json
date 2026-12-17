@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T19:15:38.718216+00:00",
+  "updatedAt": "2026-12-17T20:27:45.898679+00:00",
   "headline": "A clearer view of what’s coming.",
   "activeState": "NC",
   "nextStates": [
@@ -13,7 +13,7 @@
     "verifiedAt": "2026-12-16T23:59:58.248831+00:00",
     "note": "Available to the unchanged owner and internal TestFlight groups. Includes the earlier history-question, search and saved-work improvements. Native interaction checks remain pending; North Carolina is not included."
   },
-  "latestUpdate": "North Carolina: the verified 4,428-history checkpoint is now reconciled on the isolated server. That’s 87.4% of the saved directory; collection and release checks continue. NC is not in the app yet.",
+  "latestUpdate": "North Carolina: 4,491 saved provider histories are verified—88.6% of the dated directory. Collection and release checks continue; NC is not in the app yet.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,8 +31,8 @@
       "status": "active",
       "completed": 3,
       "scope": "North Carolina DCDEE candidate. Not available in the app yet.",
-      "note": "We’ve collected 4,428 provider histories and 37,685 full reports from 5,068 dated listings—87.4% of catalogue collection, separate from launch readiness. The isolated server now has 4,428 histories and 37,686 reports independently verified, including one newer report found during daily checks. NC is not available in the app yet.",
-      "workingOn": "The latest recovery checkpoint is reconciled on the isolated server. We’re collecting the remaining histories and checking newly encountered report layouts. Full-state service capacity, daily updates, iPhone navigation and phone alerts still need acceptance. TestFlight build 50 does not include NC.",
+      "note": "We’ve collected 4,491 provider histories and 38,286 full reports from 5,068 dated listings—88.6% of catalogue collection, separate from launch readiness. The verified recovery checkpoint preserves the reports and their source details. NC is not available in the app yet.",
+      "workingOn": "We’re collecting the remaining histories, now concentrated in four counties, and reconciling changes in the state’s directory. Full-state service capacity, daily updates, iPhone navigation and phone alerts still need acceptance. TestFlight build 50 does not include NC.",
       "partialMilestones": [
         3
       ]
@@ -533,5 +533,5 @@
     }
   ],
   "rendererRevision": "c5bb070108a2d24dcde1831594ee3a5ef797b18cc2045e1dff3fbf72e4c354f3",
-  "revision": "b0aa89b19cb223033723a5739e8a3898aface21a56be3ca45998bd7a2b824f24"
+  "revision": "8613dd8946c5e32c05a386893c15a60675fbd2ab47a3cd4bb4523762fb818cde"
 }
