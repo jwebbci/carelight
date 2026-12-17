@@ -32,7 +32,7 @@
       "completed": 3,
       "scope": "North Carolina DCDEE candidate. Not available in the app yet.",
       "note": "1,612 provider histories and 13,085 full reports are prepared from 5,068 dated listings—31.8% of catalogue collection, separate from launch readiness. The isolated server has 1,548 histories and 12,504 reports verified. NC is not available in the app yet.",
-      "workingOn": "The next 64-provider collection batch is running. The iPhone test build passed; the first interaction session reached the case but hit its deadline, so that check remains unfinished. Full collection, production integration, statewide daily operation and phone-alert acceptance remain unfinished. Latest verified TestFlight build is 50; it does not include NC.",
+      "workingOn": "Collection is continuing through the remaining providers in the current batch. The iPhone test build passed, but interaction checks remain unfinished; phone testing will use a separate resource window. Full collection, production integration, statewide daily operation and phone-alert acceptance remain unfinished. Latest verified TestFlight build is 50; it does not include NC.",
       "partialMilestones": [
         3
       ]
@@ -533,5 +533,5 @@
     }
   ],
   "rendererRevision": "c5bb070108a2d24dcde1831594ee3a5ef797b18cc2045e1dff3fbf72e4c354f3",
-  "revision": "6f1b3ff39812db82330b5fc2bc0388755aaab260e414a7d5ebf56286fe5ec896"
+  "revision": "a6817afe855f768555e65f539ab88fc0f1b4f2b5b59455a332a57c8406f39959"
 }
