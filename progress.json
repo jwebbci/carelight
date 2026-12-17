@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T09:15:27.184866Z",
+  "updatedAt": "2026-12-17T09:48:18.166093Z",
   "headline": "A clearer view of what’s coming.",
   "activeState": "NC",
   "nextStates": [
@@ -13,7 +13,7 @@
     "verifiedAt": "2026-12-16T23:59:58.248831+00:00",
     "note": "Available to the unchanged owner and internal TestFlight groups. Includes the earlier history-question, search and saved-work improvements. Native interaction checks remain pending; North Carolina is not included."
   },
-  "latestUpdate": "North Carolina: 3,148 provider histories and 26,270 full reports collected—62.1% of the saved directory. The recovery checkpoint passed, and the next 64-provider batch is running. NC is not in the app yet.",
+  "latestUpdate": "North Carolina: 3,276 provider histories and 27,305 full reports collected—64.6% of the saved directory. The recovery checkpoint passed, and the next 64-provider batch is running. NC is not in the app yet.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,7 +31,7 @@
       "status": "active",
       "completed": 3,
       "scope": "North Carolina DCDEE candidate. Not available in the app yet.",
-      "note": "We’ve collected 3,148 provider histories and 26,270 full reports from 5,068 dated listings—62.1% of catalogue collection, separate from launch readiness. The isolated server has 3,020 histories and 25,169 reports independently verified, including one newer report found during daily checks. NC is not available in the app yet.",
+      "note": "We’ve collected 3,276 provider histories and 27,305 full reports from 5,068 dated listings—64.6% of catalogue collection, separate from launch readiness. The isolated server has 3,148 histories and 26,271 reports independently verified, including one newer report found during daily checks. NC is not available in the app yet.",
       "workingOn": "The latest recovery checkpoint passed. We’re preparing four verified transfer packages while the next 64-provider batch runs. Full collection, production capacity, statewide daily operation, phone interaction and alert acceptance remain unfinished. TestFlight build 50 does not include NC.",
       "partialMilestones": [
         3
@@ -533,5 +533,5 @@
     }
   ],
   "rendererRevision": "c5bb070108a2d24dcde1831594ee3a5ef797b18cc2045e1dff3fbf72e4c354f3",
-  "revision": "264bb8a9511bdf7f74d7b149d64fce8c07167d87395a54416f14584957fc9799"
+  "revision": "2b2afb8c3d0be0a7da8aa5042293f53cab2d95abceb248c7d9e60c7a25c48260"
 }
