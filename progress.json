@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T23:52:49.591067+00:00",
+  "updatedAt": "2026-12-17T00:01:40.136486+00:00",
   "headline": "A clearer view of what’s coming.",
   "activeState": "NC",
   "nextStates": [
@@ -9,9 +9,9 @@
   "lastState": "NY",
   "latestBeta": {
     "version": "1.2.0",
-    "build": 49,
-    "verifiedAt": "2026-12-15",
-    "note": "Available to the existing internal TestFlight groups. A clearer source-linked history reading preview; native interaction checks remain pending. North Carolina is not included yet."
+    "build": 50,
+    "verifiedAt": "2026-12-16T23:59:58.248831+00:00",
+    "note": "Available to the unchanged owner and internal TestFlight groups. Includes the earlier history-question, search and saved-work improvements. Native interaction checks remain pending; North Carolina is not included."
   },
   "latestUpdate": "North Carolina: 1,548 provider histories and 12,503 reports are prepared—30.5% of the dated catalogue. Of these, 1,484 provider histories have been verified on the server. The next batch is running. NC is not in the app yet.",
   "milestones": [
@@ -32,7 +32,7 @@
       "completed": 3,
       "scope": "North Carolina DCDEE candidate. Not available in the app yet.",
       "note": "1,548 provider histories and 12,503 full reports are prepared from 5,068 dated listings—30.5% of catalogue collection, separate from launch readiness. The isolated server has 1,484 histories and 11,928 reports verified. NC is not available in the app yet.",
-      "workingOn": "The next 64-provider collection batch is running. The current iPhone test build passed; simulator interaction is still pending. Full collection, production integration, statewide daily operation and phone-alert acceptance remain unfinished. Latest independently verified TestFlight build remains 49; it does not include NC.",
+      "workingOn": "The next 64-provider collection batch is running. The current iPhone test build passed; simulator interaction is still pending. Full collection, production integration, statewide daily operation and phone-alert acceptance remain unfinished. Latest independently verified TestFlight build is 50; it does not include NC.",
       "partialMilestones": [
         3
       ]
@@ -533,5 +533,5 @@
     }
   ],
   "rendererRevision": "c5bb070108a2d24dcde1831594ee3a5ef797b18cc2045e1dff3fbf72e4c354f3",
-  "revision": "c1f30a2fe33c826f210b7b604678e2979b7b9a890bf68cc99a127c55d72e28e9"
+  "revision": "e21c333b612dfdbdd122459cb3e81259c046a2fb067ff9073f6d4d1e25f07c4c"
 }
