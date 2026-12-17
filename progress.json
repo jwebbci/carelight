@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T05:06:40.577571+00:00",
+  "updatedAt": "2026-12-17T05:27:22.888614+00:00",
   "headline": "A clearer view of what’s coming.",
   "activeState": "NC",
   "nextStates": [
@@ -13,7 +13,7 @@
     "verifiedAt": "2026-12-16T23:59:58.248831+00:00",
     "note": "Available to the unchanged owner and internal TestFlight groups. Includes the earlier history-question, search and saved-work improvements. Native interaction checks remain pending; North Carolina is not included."
   },
-  "latestUpdate": "North Carolina: 2,444 histories and 20,202 full reports collected—48.2% of the dated catalogue. The contradictory state report is now handled explicitly and its full history is collected. The next 64-provider batch is running. NC is not in the app yet.",
+  "latestUpdate": "North Carolina: 2,508 histories and 20,760 full reports collected—49.5% of the dated catalogue. The combined checkpoint and server compatibility checks passed. The next 64-provider batch is running while its server transfers are verified. NC is not in the app yet.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,8 +31,8 @@
       "status": "active",
       "completed": 3,
       "scope": "North Carolina DCDEE candidate. Not available in the app yet.",
-      "note": "2,444 provider histories and 20,202 full reports are collected from 5,068 dated listings—48.2% of catalogue collection, separate from launch readiness. The isolated server has 2,380 histories and 19,684 reports verified, including one later source addition. NC is not available in the app yet.",
-      "workingOn": "The source report that gave conflicting statements now keeps both the findings and its no-violations wording, with clear context. Its complete history is collected and the next 64-provider batch is running. The previous server checkpoint is reconciled; compatibility checks for the new result are next. Full collection, production capacity, statewide daily operation, phone interaction and alert acceptance remain unfinished. TestFlight build 50 does not include NC.",
+      "note": "2,508 provider histories and 20,760 full reports are collected from 5,068 dated listings—49.5% of catalogue collection, separate from launch readiness. The isolated server has 2,380 histories and 19,684 reports verified, including one later source addition. NC is not available in the app yet.",
+      "workingOn": "The latest combined checkpoint passed with self-contained source evidence. Compatibility checks for reports with conflicting state statements passed on the server. The first actual transfer using the new format is being checked, while the next 64-provider source batch runs. Full collection, production capacity, statewide daily operation, phone interaction and alert acceptance remain unfinished. TestFlight build 50 does not include NC.",
       "partialMilestones": [
         3
       ]
@@ -533,5 +533,5 @@
     }
   ],
   "rendererRevision": "c5bb070108a2d24dcde1831594ee3a5ef797b18cc2045e1dff3fbf72e4c354f3",
-  "revision": "68dadd470bb5b0748cbb27f9cb3e49313676171e8bdc2c027fcae0dd6002d038"
+  "revision": "b8bcf916156bb268fe843938632817b27d5c59a4464eea747c4bf3fc532196fa"
 }
