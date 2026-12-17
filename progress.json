@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T12:33:26.125971+00:00",
+  "updatedAt": "2026-12-17T13:57:42.281524+00:00",
   "headline": "A clearer view of what’s coming.",
   "activeState": "NC",
   "nextStates": [
@@ -13,7 +13,7 @@
     "verifiedAt": "2026-12-16T23:59:58.248831+00:00",
     "note": "Available to the unchanged owner and internal TestFlight groups. Includes the earlier history-question, search and saved-work improvements. Native interaction checks remain pending; North Carolina is not included."
   },
-  "latestUpdate": "North Carolina: 3,788 provider histories and 31,853 full reports collected—74.7% of the saved directory. The new recovery checkpoint passed. NC is not in the app yet.",
+  "latestUpdate": "North Carolina: 3,916 provider histories and 33,103 full reports collected—77.3% of the saved directory. The recovery checkpoint passed. NC is not in the app yet.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,8 +31,8 @@
       "status": "active",
       "completed": 3,
       "scope": "North Carolina DCDEE candidate. Not available in the app yet.",
-      "note": "We’ve collected 3,788 provider histories and 31,853 full reports from 5,068 dated listings—74.7% of catalogue collection, separate from launch readiness. The isolated server has 3,660 histories and 30,669 reports independently verified, including one newer report found during daily checks. NC is not available in the app yet.",
-      "workingOn": "The latest recovery checkpoint passed with no pending report references. We’re preparing verified transfers and collecting the next batches. We still need to finish collection, check the service with the full state, and test daily updates, iPhone navigation and phone alerts. TestFlight build50 does not include NC.",
+      "note": "We’ve collected 3,916 provider histories and 33,103 full reports from 5,068 dated listings—77.3% of catalogue collection, separate from launch readiness. The isolated server has 3,788 histories and 31,854 reports independently verified, including one newer report found during daily checks. NC is not available in the app yet.",
+      "workingOn": "The latest recovery checkpoint passed with no pending report references. We’re preparing verified transfers and continuing collection. We still need to finish the catalogue, check the service with the full state, and test daily updates, iPhone navigation and phone alerts. TestFlight build 50 does not include NC.",
       "partialMilestones": [
         3
       ]
@@ -533,5 +533,5 @@
     }
   ],
   "rendererRevision": "c5bb070108a2d24dcde1831594ee3a5ef797b18cc2045e1dff3fbf72e4c354f3",
-  "revision": "59db3eb29caa8c67521b1df55511dba6f4063676a2980b9f2adc6a7ca7418911"
+  "revision": "98f52595082863d5671c835b45b6f5a072f1636e3f5ca25ccdddedf1abe4c507"
 }
