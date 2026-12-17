@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T17:27:51.188509+00:00",
+  "updatedAt": "2026-12-17T18:31:53.804817+00:00",
   "headline": "A clearer view of what’s coming.",
   "activeState": "NC",
   "nextStates": [
@@ -13,7 +13,7 @@
     "verifiedAt": "2026-12-16T23:59:58.248831+00:00",
     "note": "Available to the unchanged owner and internal TestFlight groups. Includes the earlier history-question, search and saved-work improvements. Native interaction checks remain pending; North Carolina is not included."
   },
-  "latestUpdate": "North Carolina: 4,300 provider histories and 36,557 full reports collected—84.8% of the saved directory. The latest recovery checkpoint passed. NC is not in the app yet.",
+  "latestUpdate": "North Carolina: 4,428 provider histories and 37,685 full reports collected—87.4% of the saved directory. The latest recovery checkpoint passed. NC is not in the app yet.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,7 +31,7 @@
       "status": "active",
       "completed": 3,
       "scope": "North Carolina DCDEE candidate. Not available in the app yet.",
-      "note": "We’ve collected 4,300 provider histories and 36,557 full reports from 5,068 dated listings—84.8% of catalogue collection, separate from launch readiness. The isolated server has 4,172 histories and 35,495 reports independently verified, including one newer report found during daily checks. NC is not available in the app yet.",
+      "note": "We’ve collected 4,428 provider histories and 37,685 full reports from 5,068 dated listings—87.4% of catalogue collection, separate from launch readiness. The isolated server has 4,300 histories and 36,558 reports independently verified, including one newer report found during daily checks. NC is not available in the app yet.",
       "workingOn": "The latest recovery checkpoint passed with no pending report references. We’re preparing its verified transfers and continuing the remaining catalogue. Full-state service capacity, daily updates, iPhone navigation and phone alerts still need acceptance. TestFlight build 50 does not include NC.",
       "partialMilestones": [
         3
@@ -533,5 +533,5 @@
     }
   ],
   "rendererRevision": "c5bb070108a2d24dcde1831594ee3a5ef797b18cc2045e1dff3fbf72e4c354f3",
-  "revision": "13437ef88c4ff482e532564e91462bf7d3b7628d452f2528261b0cf0511f11e7"
+  "revision": "e92ba3efaccc5f9d11e582b810dedaf4fcb3b2498d758b573cf32f80d08de1b4"
 }
