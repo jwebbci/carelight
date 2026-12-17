@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T05:59:11.388192+00:00",
+  "updatedAt": "2026-12-17T06:11:35.180563Z",
   "headline": "A clearer view of what’s coming.",
   "activeState": "NC",
   "nextStates": [
@@ -31,8 +31,8 @@
       "status": "active",
       "completed": 3,
       "scope": "North Carolina DCDEE candidate. Not available in the app yet.",
-      "note": "2,636 provider histories and 21,833 full reports are collected from 5,068 dated listings—52.0% of catalogue collection, separate from launch readiness. The isolated server has 2,508 histories and 20,761 reports verified, including one later source addition. NC is not available in the app yet.",
-      "workingOn": "The latest combined checkpoint and all four transfer packages passed. The next 64-provider batch is running while server transfers are verified one at a time. The previous server checkpoint is fully reconciled, including the report with conflicting state statements. Full collection, production capacity, statewide daily operation, phone interaction and alert acceptance remain unfinished. TestFlight build 50 does not include NC.",
+      "note": "2,636 provider histories and 21,833 full reports are collected from 5,068 dated listings—52.0% of catalogue collection, separate from launch readiness. The isolated server has all 2,636 histories and 21,834 reports verified, including one later source addition. NC is not available in the app yet.",
+      "workingOn": "The latest combined checkpoint and all four server handoffs passed, preserving the later source report and existing services. The next 64-provider batch is running. Full collection, production capacity, statewide daily operation, phone interaction and alert acceptance remain unfinished. TestFlight build 50 does not include NC.",
       "partialMilestones": [
         3
       ]
@@ -533,5 +533,5 @@
     }
   ],
   "rendererRevision": "c5bb070108a2d24dcde1831594ee3a5ef797b18cc2045e1dff3fbf72e4c354f3",
-  "revision": "f9be7f6df5920273085f573eaf95b73be551b8967dd2090df8cbe9fa9e7dfaf1"
+  "revision": "491880aa1407cd857037a3abfa6347fed4449660ece07d595e81b98e2e55fd94"
 }
