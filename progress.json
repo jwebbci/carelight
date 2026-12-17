@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T05:55:12.776541+00:00",
+  "updatedAt": "2026-12-17T05:59:11.388192+00:00",
   "headline": "A clearer view of what’s coming.",
   "activeState": "NC",
   "nextStates": [
@@ -13,7 +13,7 @@
     "verifiedAt": "2026-12-16T23:59:58.248831+00:00",
     "note": "Available to the unchanged owner and internal TestFlight groups. Includes the earlier history-question, search and saved-work improvements. Native interaction checks remain pending; North Carolina is not included."
   },
-  "latestUpdate": "North Carolina: 2,636 histories and 21,833 full reports collected—52.0% of the dated catalogue. The combined checkpoint passed with no pending report references. Its transfer packages are being prepared, then collection continues. NC is not in the app yet.",
+  "latestUpdate": "North Carolina: 2,636 histories and 21,833 full reports collected—52.0% of the dated catalogue. The combined checkpoint and all four transfer packages passed. The next 64-provider batch is running. NC is not in the app yet.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -32,7 +32,7 @@
       "completed": 3,
       "scope": "North Carolina DCDEE candidate. Not available in the app yet.",
       "note": "2,636 provider histories and 21,833 full reports are collected from 5,068 dated listings—52.0% of catalogue collection, separate from launch readiness. The isolated server has 2,508 histories and 20,761 reports verified, including one later source addition. NC is not available in the app yet.",
-      "workingOn": "The latest combined checkpoint passed with self-contained source evidence. Its four server-transfer packages are being prepared before the next source batch. The previous server checkpoint is fully reconciled, including the report with conflicting state statements. Full collection, production capacity, statewide daily operation, phone interaction and alert acceptance remain unfinished. TestFlight build 50 does not include NC.",
+      "workingOn": "The latest combined checkpoint and all four transfer packages passed. The next 64-provider batch is running while server transfers are verified one at a time. The previous server checkpoint is fully reconciled, including the report with conflicting state statements. Full collection, production capacity, statewide daily operation, phone interaction and alert acceptance remain unfinished. TestFlight build 50 does not include NC.",
       "partialMilestones": [
         3
       ]
@@ -533,5 +533,5 @@
     }
   ],
   "rendererRevision": "c5bb070108a2d24dcde1831594ee3a5ef797b18cc2045e1dff3fbf72e4c354f3",
-  "revision": "707bd021759a93035217ac5abf4b6768ea2c079def64ee284847416c52adde01"
+  "revision": "f9be7f6df5920273085f573eaf95b73be551b8967dd2090df8cbe9fa9e7dfaf1"
 }
