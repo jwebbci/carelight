@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T18:38:04.287891+00:00",
+  "updatedAt": "2026-12-18T19:17:32.082264+00:00",
   "headline": "A clearer view of what’s coming.",
   "activeState": "NC",
   "nextStates": [],
@@ -10,7 +10,7 @@
     "verifiedAt": "2026-12-18T18:38:04.287891+00:00",
     "note": "Available in the unchanged owner and internal TestFlight groups. Adds NC notification capability; the saved-alert iPhone flow passes. Recurring statewide rollout and physical NC delivery remain unfinished. Low-memory development preview."
   },
-  "latestUpdate": "TestFlight53 is available, with NC notification capability and verified saved-alert opening. The fresh recovery backup passes. The daily pipeline is still in its controlled rollout; NC is not yet fully complete.",
+  "latestUpdate": "Build53 is available and its phone test passed. A128-provider daily source-to-app cycle passed. The next cycle stopped at an older visit omitted from the state chart;70 completed provider updates are preserved while that interruption is reviewed. The optimized public candidate has uploaded; the existing App Store submission is unchanged.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -29,7 +29,7 @@
       "status": "active",
       "completed": 5,
       "scope": "North Carolina records preview is available in TestFlight 51; full monitoring rollout is unfinished.",
-      "note": "The current directory has 5,070 listings and 43,935 saved reports, plus two retained provider histories. Six source refreshes are held for review; their saved histories remain. Missing records never mean a clean inspection.",
+      "note": "The current directory has 5,070 listings and 43,935 saved reports, plus two retained provider histories. Seven source refreshes are held for review; their saved histories remain. Missing records never mean a clean inspection.",
       "tracks": [
         {
           "key": "records",
@@ -48,15 +48,15 @@
         {
           "key": "freshness",
           "label": "Daily checks",
-          "status": "working",
-          "detail": "The eight-provider source-to-app check and fresh recovery backup passed. A128-provider controlled cycle is running; recurring timers stay off until the pipeline checks finish.",
-          "nextAction": "Review the actual batch, publish verified updates and confirm they are visible in the app, then accept a distinct second cycle."
+          "status": "blocked",
+          "detail": "One128-provider cycle passed collection, publication and app visibility. The next stopped after70 providers when an older visit was absent from the agency chart. Saved history is preserved; recurring timers remain off.",
+          "nextAction": "Publish verified completed results and preserve the warning, then recover collection under the existing checks."
         },
         {
           "key": "iphone",
           "label": "iPhone experience",
           "status": "verified",
-          "detail": "The Mac iPhone simulator passed search, follow, full report, return and saved history after going offline. Test data cleanup and shutdown were verified.",
+          "detail": "The saved-alert Mac test passed. The owner’s build53 phone test arrived and opened normally, with server acceptance/opening verified.",
           "nextAction": "Keep this passing result; physical notification delivery and broader accessibility remain separate checks."
         },
         {
@@ -64,10 +64,10 @@
           "label": "TestFlight release",
           "status": "verified",
           "detail": "Build53 is independently verified VALID/Testing, exact notes and both unchanged groups. It adds NC notification capability; physical NC delivery remains unconfirmed.",
-          "nextAction": "Keep build51 available while finishing automatic monitoring and NC phone alerts."
+          "nextAction": "Keep53 available; public54 uploaded after an optimized archive. Preserve the current App Store submission until remaining NC gates pass."
         }
       ],
-      "workingOn": "Verifying the daily-update pipeline and finishing NC phone alerts; the fresh recovery backup has passed.",
+      "workingOn": "Publishing the interrupted cycle’s verified updates, preserving the source warning, then finishing recurring operation.",
       "partialMilestones": [
         3
       ],
@@ -2467,5 +2467,5 @@
     }
   ],
   "rendererRevision": "57c511115b4aec8d66ce98270a3eb0a92de2e2d019ea2ba4678635ccb57ec668",
-  "revision": "67229b3d01c3ce7e41928f114955a71060b1767e558c0efd39432911b580018f"
+  "revision": "99e359f0c461f8d9689948b08626572c44b8bde86769fa58766d10be393a5e7a"
 }
