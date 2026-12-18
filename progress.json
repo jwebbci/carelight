@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T02:44:58.846440Z",
+  "updatedAt": "2026-12-18T03:12:35.312042Z",
   "headline": "A clearer view of what’s coming.",
   "activeState": "NC",
   "nextStates": [
@@ -13,7 +13,7 @@
     "verifiedAt": "2026-12-16T23:59:58.248831+00:00",
     "note": "Available to the unchanged owner and internal TestFlight groups. Includes the earlier history-question, search and saved-work improvements. Native interaction checks remain pending; North Carolina is not included."
   },
-  "latestUpdate": "All 100 North Carolina counties have now been checked. The fresh directory adds five listings; we’re collecting their histories next. The verified baseline already contains 5,067 histories and 43,919 reports. NC is not in the app yet.",
+  "latestUpdate": "North Carolina’s fresh directory is reconciled: histories are saved for all 5,070 current listings, with 43,924 reports and two older histories kept. The full-dataset service check passed. Production backup, iPhone and alert checks remain before NC reaches TestFlight.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,8 +31,8 @@
       "status": "active",
       "completed": 3,
       "scope": "North Carolina DCDEE candidate. Not available in the app yet.",
-      "note": "All 100 counties passed the source audit. The fresh directory has 5,070 listings, including five additions. We’ve already verified 5,067 provider histories and 43,919 reports from the older catalogue; older histories are kept when a listing disappears.",
-      "workingOn": "Adopting the checked directory and collecting the five additions. Full-state service capacity, daily operation, iPhone navigation and phone-alert checks remain. TestFlight build 50 does not include NC.",
+      "note": "All 100 counties are checked, and all 5,070 current listings have saved histories. We’ve verified 43,924 reports and kept two older histories outside the fresh directory. An empty published history does not mean a clean inspection.",
+      "workingOn": "Production handoff and fresh-backup space, followed by iPhone/report-return and alert checks. The isolated full-dataset API check passed; NC is not in TestFlight build 50.",
       "partialMilestones": [
         3
       ]
@@ -533,5 +533,5 @@
     }
   ],
   "rendererRevision": "c5bb070108a2d24dcde1831594ee3a5ef797b18cc2045e1dff3fbf72e4c354f3",
-  "revision": "07448ea89e8d6ba9634c78923eb51c82236f746d090609c3c793f601f830aac9"
+  "revision": "4485d63212c634a8df6584081493212921104a8592ebe64818eef9310eeed820"
 }
