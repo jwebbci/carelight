@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T22:02:09.543438+00:00",
-  "headline": "A clearer view of what’s coming.",
+  "updatedAt": "2026-12-18T22:27:54.411718+00:00",
+  "headline": "North Carolina is ready in the beta.",
   "activeState": "NC",
   "nextStates": [],
   "lastState": "NY",
@@ -8,9 +8,9 @@
     "version": "1.2.0",
     "build": 53,
     "verifiedAt": "2026-12-18T18:38:04.287891+00:00",
-    "note": "Available in the unchanged owner and internal TestFlight groups. Adds NC notification capability; the saved-alert iPhone flow passes. Recurring statewide rollout and physical NC delivery remain unfinished. Low-memory development preview."
+    "note": "Available in the existing TestFlight groups, including NC records and notification capability. Automatic update/recovery and the phone diagnostic pass. Development preview; genuine NC inspection-change phone arrival and broader accessibility/performance remain separate observations."
   },
-  "latestUpdate": "North Carolina is already available in TestFlight 53. We repaired a daily-check interruption, kept the affected daycare’s saved reports and warning, and resumed automatic checks. We are verifying the full automatic handoff. The pending App Store review is unchanged.",
+  "latestUpdate": "North Carolina has passed all six beta launch milestones. A real source hold was handled automatically: completed updates and the warning reached the app, and monitoring continued on its own. We are moving to shared monitoring consistency and iPhone polish. The pending App Store review is unchanged.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -21,14 +21,14 @@
   ],
   "progressMeaning": "Bars count six launch milestones, not hours remaining or the share of every inspection collected. Each milestone needs its own verification. Available states have different source limits; ongoing monitoring is not a promise of perfect reliability.",
   "refreshMeaning": "This page checks for published updates every minute. The timestamp changes only when a progress update is published; it is not a live activity feed.",
-  "expansionNote": "North Carolina remains the focus. Georgia is paused while we improve the app’s experience.",
+  "expansionNote": "State expansion is paused while we strengthen existing monitoring and polish the iPhone experience. Georgia remains paused.",
   "states": [
     {
       "code": "NC",
       "name": "North Carolina",
-      "status": "active",
-      "completed": 5,
-      "scope": "North Carolina records and notification capability are available in TestFlight 53; recurring monitoring is still being verified.",
+      "status": "available",
+      "completed": 6,
+      "scope": "North Carolina is available in TestFlight 53. Source records, automatic update recovery, iPhone report flows and beta access are verified within the published coverage limits.",
       "note": "The captured directory has 5,070 listings, plus two retained histories. The baseline contained 43,935 saved reports. Some refreshes need source review; their saved histories remain. Missing information never means a clean inspection.",
       "tracks": [
         {
@@ -48,9 +48,9 @@
         {
           "key": "freshness",
           "label": "Daily checks",
-          "status": "working",
-          "detail": "The repaired process preserves completed updates and an affected daycare’s saved records and exact source warning. The interrupted batch is recovered, automatic timers are restored, and a new batch started on the normal schedule.",
-          "nextAction": "Observe automatic source review, publication and app visibility, including continuation past a verified source hold."
+          "status": "verified",
+          "detail": "Automatic checking, independent review, publication and app visibility passed. A genuine source hold preserved completed updates and its warning, then the next eligible work started automatically.",
+          "nextAction": "Continue normal monitoring, retain source gaps honestly and investigate real errors."
         },
         {
           "key": "iphone",
@@ -63,18 +63,17 @@
           "key": "release",
           "label": "TestFlight release",
           "status": "verified",
-          "detail": "TestFlight53 is available in the existing groups. The optimized public54 candidate is Apple VALID; the current App Store review is unchanged.",
+          "detail": "TestFlight 53 is available in the existing groups. Public 54 is uploaded and Apple VALID only; the pending App Store submission stays unchanged.",
           "nextAction": "Keep TestFlight 53 available. Preserve the pending App Store submission unchanged while Apple reviews it; beta updates remain separate."
         }
       ],
-      "workingOn": "The daily-check repair is deployed, the stopped updates and warning are verified in the app’s public data, and a new scheduled batch is running. Automatic handoff verification remains.",
-      "partialMilestones": [
-        3
-      ],
+      "workingOn": "Normal monitoring continues. We are strengthening shared update behavior across supported states, then polishing the iPhone experience.",
+      "partialMilestones": [],
       "verifiedMilestones": [
         0,
         1,
         2,
+        3,
         4,
         5
       ]
@@ -2466,6 +2465,6 @@
       "verifiedMilestones": []
     }
   ],
-  "rendererRevision": "57c511115b4aec8d66ce98270a3eb0a92de2e2d019ea2ba4678635ccb57ec668",
-  "revision": "75ffc4168ac539fa581ba57dee55e6cea3165cb51ae2ce0ea124289a4665525c"
+  "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
+  "revision": "5d8e63cf2e01fd54f3bdb57f282986e033c9ea5caa1e04a589932b7bca022f6c"
 }
