@@ -1,19 +1,16 @@
 {
-  "updatedAt": "2026-12-18T14:31:14.631665+00:00",
+  "updatedAt": "2026-12-18T16:27:53.911170+00:00",
   "headline": "A clearer view of what’s coming.",
   "activeState": "NC",
-  "nextStates": [
-    "GA",
-    "FL"
-  ],
+  "nextStates": [],
   "lastState": "NY",
   "latestBeta": {
     "version": "1.2.0",
-    "build": 50,
-    "verifiedAt": "2026-12-16T23:59:58.248831+00:00",
-    "note": "Available to the unchanged owner and internal TestFlight groups. Includes the earlier history-question, search and saved-work improvements. Native interaction checks remain pending; North Carolina is not included."
+    "build": 51,
+    "verifiedAt": "2026-12-18T16:27:53.911170+00:00",
+    "note": "Available to the existing owner and internal TestFlight groups. Adds a North Carolina records preview. NC phone alerts, full daily monitoring and recovery acceptance remain unfinished; this is a low-memory development build."
   },
-  "latestUpdate": "North Carolina’s iPhone check passed: search, follow, full report, return and saved history offline. Its live connection also has 288 verified check-time updates. We’re finishing daily updates and a current recovery backup before TestFlight. Georgia is progressing alongside it.",
+  "latestUpdate": "North Carolina records are now in TestFlight build 51. Search, follow, full reports and offline history passed the iPhone check. The first eight-provider daily update also passed; statewide automatic monitoring and the fresh recovery backup remain unfinished. Georgia is paused while UX work continues.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -24,20 +21,21 @@
   ],
   "progressMeaning": "Bars count six launch milestones, not hours remaining or the share of every inspection collected. Each milestone needs its own verification. Available states have different source limits; ongoing monitoring is not a promise of perfect reliability.",
   "refreshMeaning": "This page checks for published updates every minute. The timestamp changes only when a progress update is published; it is not a live activity feed.",
+  "expansionNote": "North Carolina remains the focus. Georgia is paused while we improve the app’s experience.",
   "states": [
     {
       "code": "NC",
       "name": "North Carolina",
       "status": "active",
-      "completed": 4,
-      "scope": "North Carolina DCDEE candidate. Not available in the app yet.",
-      "note": "The candidate covers all 5,070 listings in the latest directory and holds 43,935 saved reports. Two older provider histories are kept too. Five refreshes need source review. An empty published history does not mean a clean inspection.",
+      "completed": 5,
+      "scope": "North Carolina records preview is available in TestFlight 51; full monitoring rollout is unfinished.",
+      "note": "The current directory has 5,070 listings and 43,935 saved reports, plus two retained provider histories. Six source refreshes are held for review; their saved histories remain. Missing records never mean a clean inspection.",
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "verified",
-          "detail": "Available source histories and retained full reports are prepared; five source gaps retain earlier histories.",
+          "detail": "Available source histories and retained full reports are prepared; six source gaps preserve earlier histories.",
           "nextAction": "Keep held gaps visible without describing missing history as clean."
         },
         {
@@ -51,8 +49,8 @@
           "key": "freshness",
           "label": "Daily checks",
           "status": "working",
-          "detail": "288 of 1,124 already-collected check-time updates match the app’s records. Daily operation and a current recovery backup remain open.",
-          "nextAction": "Verify the remaining updates, finish the daily handoff and resolve backup space."
+          "detail": "The first complete eight-provider daily source-to-app update passed, including 63 report copies. Sustained daily operation and recovery checks remain separate.",
+          "nextAction": "Finish the matched recovery backup and preserve each held source gap."
         },
         {
           "key": "iphone",
@@ -64,120 +62,22 @@
         {
           "key": "release",
           "label": "TestFlight release",
-          "status": "waiting",
-          "detail": "Build 51 is reserved and prepared; it has not been uploaded or made available.",
-          "nextAction": "Finish the required checks, then upload and verify Apple processing and the existing tester groups."
+          "status": "verified",
+          "detail": "Apple validated build 51, with Testing status, exact notes and both existing groups independently verified. NC phone alerts remain off.",
+          "nextAction": "Keep this records preview available while completing recovery and statewide monitoring."
         }
       ],
-      "workingOn": "Finishing the live daily-update connection and recovery backup before TestFlight.",
+      "workingOn": "Completing recovery and automatic statewide monitoring, separately from the available records preview.",
       "partialMilestones": [
-        3,
-        5
+        3
       ],
       "verifiedMilestones": [
         0,
         1,
         2,
-        4
+        4,
+        5
       ]
-    },
-    {
-      "code": "GA",
-      "name": "Georgia",
-      "status": "active",
-      "completed": 0,
-      "scope": "Georgia preparation can proceed alongside North Carolina. Not available in the app.",
-      "note": "Public-source assessment is retained. Collection, app behavior and release remain unverified.",
-      "tracks": [
-        {
-          "key": "records",
-          "label": "Source records",
-          "status": "working",
-          "detail": "Approved isolated browser setup and the 22-report replay passed. The first bounded public-site capture is being prepared.",
-          "nextAction": "Review the first public-site pilot before wider collection."
-        },
-        {
-          "key": "api",
-          "label": "App connection",
-          "status": "not_started",
-          "detail": "This work has not started for this state.",
-          "nextAction": "Begin when this state reaches the active work queue."
-        },
-        {
-          "key": "freshness",
-          "label": "Daily checks",
-          "status": "not_started",
-          "detail": "This work has not started for this state.",
-          "nextAction": "Begin when this state reaches the active work queue."
-        },
-        {
-          "key": "iphone",
-          "label": "iPhone experience",
-          "status": "not_started",
-          "detail": "This work has not started for this state.",
-          "nextAction": "Begin when this state reaches the active work queue."
-        },
-        {
-          "key": "release",
-          "label": "TestFlight release",
-          "status": "not_started",
-          "detail": "This work has not started for this state.",
-          "nextAction": "Begin when this state reaches the active work queue."
-        }
-      ],
-      "workingOn": "Testing ordinary public-source access after the retained-report replay passed.",
-      "partialMilestones": [
-        0
-      ],
-      "verifiedMilestones": []
-    },
-    {
-      "code": "FL",
-      "name": "Florida",
-      "status": "queued",
-      "completed": 0,
-      "scope": "Not available in Carelight yet.",
-      "note": "Integration has not started. A source link alone does not mean this state is supported.",
-      "tracks": [
-        {
-          "key": "records",
-          "label": "Source records",
-          "status": "not_started",
-          "detail": "This work has not started for this state.",
-          "nextAction": "Begin when this state reaches the active work queue."
-        },
-        {
-          "key": "api",
-          "label": "App connection",
-          "status": "not_started",
-          "detail": "This work has not started for this state.",
-          "nextAction": "Begin when this state reaches the active work queue."
-        },
-        {
-          "key": "freshness",
-          "label": "Daily checks",
-          "status": "not_started",
-          "detail": "This work has not started for this state.",
-          "nextAction": "Begin when this state reaches the active work queue."
-        },
-        {
-          "key": "iphone",
-          "label": "iPhone experience",
-          "status": "not_started",
-          "detail": "This work has not started for this state.",
-          "nextAction": "Begin when this state reaches the active work queue."
-        },
-        {
-          "key": "release",
-          "label": "TestFlight release",
-          "status": "not_started",
-          "detail": "This work has not started for this state.",
-          "nextAction": "Begin when this state reaches the active work queue."
-        }
-      ],
-      "workingOn": "",
-      "partialMilestones": [],
-      "verifiedMilestones": []
     },
     {
       "code": "VA",
@@ -733,6 +633,104 @@
       ],
       "workingOn": "",
       "partialMilestones": [],
+      "verifiedMilestones": []
+    },
+    {
+      "code": "FL",
+      "name": "Florida",
+      "status": "queued",
+      "completed": 0,
+      "scope": "Not available in Carelight yet.",
+      "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "tracks": [
+        {
+          "key": "records",
+          "label": "Source records",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "api",
+          "label": "App connection",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "freshness",
+          "label": "Daily checks",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "iphone",
+          "label": "iPhone experience",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "release",
+          "label": "TestFlight release",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        }
+      ],
+      "workingOn": "",
+      "partialMilestones": [],
+      "verifiedMilestones": []
+    },
+    {
+      "code": "GA",
+      "name": "Georgia",
+      "status": "paused",
+      "completed": 0,
+      "scope": "Georgia preparation can proceed alongside North Carolina. Not available in the app.",
+      "note": "The public directory and a 17-report public-site capture are verified. Integration is paused while North Carolina and app usability take priority. Georgia is not available in the app.",
+      "tracks": [
+        {
+          "key": "records",
+          "label": "Source records",
+          "status": "waiting",
+          "detail": "Approved isolated browser setup and the 22-report replay passed. The first bounded public-site capture is being prepared.",
+          "nextAction": "Keep the verified work; resume only after renewed owner direction."
+        },
+        {
+          "key": "api",
+          "label": "App connection",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "freshness",
+          "label": "Daily checks",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "iphone",
+          "label": "iPhone experience",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "release",
+          "label": "TestFlight release",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        }
+      ],
+      "workingOn": "Paused by owner direction; retained source and capture work is preserved.",
+      "partialMilestones": [
+        0
+      ],
       "verifiedMilestones": []
     },
     {
@@ -2468,6 +2466,6 @@
       "verifiedMilestones": []
     }
   ],
-  "rendererRevision": "4eead7fd38b99bb9500c9397075bd41bf5d60122d13d2c23b457d07d6183f610",
-  "revision": "1f2a0a8b4c70997772191a9cd489c678730ca18cdf2061cd282f907605e81b91"
+  "rendererRevision": "57c511115b4aec8d66ce98270a3eb0a92de2e2d019ea2ba4678635ccb57ec668",
+  "revision": "dc35b2e2902b51d9124280efe387d6822df3af173654c05df7ad0609381e4778"
 }
