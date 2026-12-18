@@ -86,9 +86,9 @@
         {
           "key": "records",
           "label": "Source records",
-          "status": "working",
-          "detail": "Georgia source integration is underway independently; source identity and report capture are still being verified.",
-          "nextAction": "Finish the source and report contracts before collection and app verification."
+          "status": "blocked",
+          "detail": "Retained-report work continues, while the live browser source pilot awaits its scoped security approval.",
+          "nextAction": "Complete that approval and fresh resource checks before the one-provider pilot; keep existing app data unchanged."
         },
         {
           "key": "api",
@@ -2386,5 +2386,5 @@
     }
   ],
   "rendererRevision": "00fdc0d126a3d443d9ee6a59c7e1d69c027b7fbad6a73e7c8abde08f7931dcd2",
-  "revision": "e1011a428cf1e3d6ce72e8a9a2548a941c2600bb14bec6f2c8175bcaf851d06c"
+  "revision": "6aea11a2011ca0b7bcc7081d03a39b88805b56155f3194542baa03da91ff3681"
 }
