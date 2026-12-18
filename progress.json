@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T10:02:01.391101+00:00",
+  "updatedAt": "2026-12-18T11:17:28.555401+00:00",
   "headline": "A clearer view of what’s coming.",
   "activeState": "NC",
   "nextStates": [
@@ -13,7 +13,7 @@
     "verifiedAt": "2026-12-16T23:59:58.248831+00:00",
     "note": "Available to the unchanged owner and internal TestFlight groups. Includes the earlier history-question, search and saved-work improvements. Native interaction checks remain pending; North Carolina is not included."
   },
-  "latestUpdate": "North Carolina now holds 43,935 saved reports. We’re refreshing older histories and connecting verified results to the app. Five provider refreshes need source review; their earlier reports are kept. NC is not in TestFlight yet.",
+  "latestUpdate": "North Carolina’s import plan is in progress. The results gateway, iPhone review build and next beta are prepared and waiting for their required live checks. Prepared assignments do not mean NC is available in TestFlight.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -32,7 +32,44 @@
       "completed": 3,
       "scope": "North Carolina DCDEE candidate. Not available in the app yet.",
       "note": "The candidate covers all 5,070 listings in the latest directory and holds 43,935 saved reports. Two older provider histories are kept too. Five refreshes need source review. An empty published history does not mean a clean inspection.",
-      "workingOn": "Continuing daily refreshes and connecting verified records and source-error status to the live app. Backup, integration and release checks remain. NC is not in TestFlight build 50.",
+      "tracks": [
+        {
+          "key": "records",
+          "label": "Source records",
+          "status": "verified",
+          "detail": "Available source histories and retained full reports are prepared; five source gaps retain earlier histories.",
+          "nextAction": "Keep held gaps visible without describing missing history as clean."
+        },
+        {
+          "key": "api",
+          "label": "App connection",
+          "status": "working",
+          "detail": "The production import plan is running after an earlier bounded attempt reached its deadline.",
+          "nextAction": "Accept the plan, import verified records, then check the live app connection."
+        },
+        {
+          "key": "freshness",
+          "label": "Daily checks",
+          "status": "waiting",
+          "detail": "The results gateway is prepared but has not been deployed.",
+          "nextAction": "Connect it after production admission and verify freshness and failure handling."
+        },
+        {
+          "key": "iphone",
+          "label": "iPhone experience",
+          "status": "waiting",
+          "detail": "The review app is built and sealed; current live checks have not run.",
+          "nextAction": "Wait for the live API and sufficient device-testing resources, then verify the iPhone flow."
+        },
+        {
+          "key": "release",
+          "label": "TestFlight release",
+          "status": "waiting",
+          "detail": "The next internal beta is prepared; preparation is not tester availability.",
+          "nextAction": "Accept the functional checks, upload, then verify Apple processing and existing tester access."
+        }
+      ],
+      "workingOn": "Connecting prepared records to the app, with daily-check, iPhone and TestFlight tracks moving through their dependencies. NC is not in build 50.",
       "partialMilestones": [
         3,
         5
@@ -43,8 +80,45 @@
       "name": "Georgia",
       "status": "queued",
       "completed": 0,
-      "scope": "Not available in Carelight yet.",
-      "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "scope": "Georgia preparation can proceed alongside North Carolina. Not available in the app.",
+      "note": "Public-source assessment is retained. Collection, app behavior and release remain unverified.",
+      "tracks": [
+        {
+          "key": "records",
+          "label": "Source records",
+          "status": "waiting",
+          "detail": "An initial public-source assessment is retained; full source integration is not verified.",
+          "nextAction": "Coordinate the independent Georgia track and verify source identity and report semantics."
+        },
+        {
+          "key": "api",
+          "label": "App connection",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "freshness",
+          "label": "Daily checks",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "iphone",
+          "label": "iPhone experience",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "release",
+          "label": "TestFlight release",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        }
+      ],
       "workingOn": "",
       "partialMilestones": []
     },
@@ -55,6 +129,43 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "tracks": [
+        {
+          "key": "records",
+          "label": "Source records",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "api",
+          "label": "App connection",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "freshness",
+          "label": "Daily checks",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "iphone",
+          "label": "iPhone experience",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "release",
+          "label": "TestFlight release",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        }
+      ],
       "workingOn": "",
       "partialMilestones": []
     },
@@ -65,6 +176,43 @@
       "completed": 6,
       "scope": "Virginia public child care records.",
       "note": "Available in the current beta. Reliability monitoring continues.",
+      "tracks": [
+        {
+          "key": "records",
+          "label": "Source records",
+          "status": "verified",
+          "detail": "Recorded beta milestone: published records are available within this state’s stated source coverage.",
+          "nextAction": "Retain the accepted milestone and act on new evidence; see Daily checks for the current blocker."
+        },
+        {
+          "key": "api",
+          "label": "App connection",
+          "status": "verified",
+          "detail": "Recorded beta milestone: the app connection was accepted. This update does not claim a new check.",
+          "nextAction": "Retain the accepted milestone and act on new evidence; see Daily checks for the current blocker."
+        },
+        {
+          "key": "freshness",
+          "label": "Daily checks",
+          "status": "blocked",
+          "detail": "A current scheduled-check service failure needs review. Existing app records remain available.",
+          "nextAction": "Identify the startup failure and verify recovery without changing retained records."
+        },
+        {
+          "key": "iphone",
+          "label": "iPhone experience",
+          "status": "verified",
+          "detail": "Recorded beta milestone: state navigation was checked; broader device and accessibility limits still apply.",
+          "nextAction": "Retain the accepted milestone and act on new evidence; see Daily checks for the current blocker."
+        },
+        {
+          "key": "release",
+          "label": "TestFlight release",
+          "status": "verified",
+          "detail": "Build 50 is the latest verified available beta. No new state release is claimed by this update.",
+          "nextAction": "Retain the accepted milestone and act on new evidence; see Daily checks for the current blocker."
+        }
+      ],
       "workingOn": "",
       "partialMilestones": []
     },
@@ -75,6 +223,43 @@
       "completed": 6,
       "scope": "Texas public child care records.",
       "note": "Available in the current beta. State-specific pending results remain visible.",
+      "tracks": [
+        {
+          "key": "records",
+          "label": "Source records",
+          "status": "verified",
+          "detail": "Recorded beta milestone: published records are available within this state’s stated source coverage.",
+          "nextAction": "Retain the accepted milestone and act on new evidence; see Daily checks for the current blocker."
+        },
+        {
+          "key": "api",
+          "label": "App connection",
+          "status": "verified",
+          "detail": "Recorded beta milestone: the app connection was accepted. This update does not claim a new check.",
+          "nextAction": "Retain the accepted milestone and act on new evidence; see Daily checks for the current blocker."
+        },
+        {
+          "key": "freshness",
+          "label": "Daily checks",
+          "status": "blocked",
+          "detail": "A current scheduled-check service failure needs review. Existing app records remain available.",
+          "nextAction": "Identify the startup failure and verify recovery without changing retained records."
+        },
+        {
+          "key": "iphone",
+          "label": "iPhone experience",
+          "status": "verified",
+          "detail": "Recorded beta milestone: state navigation was checked; broader device and accessibility limits still apply.",
+          "nextAction": "Retain the accepted milestone and act on new evidence; see Daily checks for the current blocker."
+        },
+        {
+          "key": "release",
+          "label": "TestFlight release",
+          "status": "verified",
+          "detail": "Build 50 is the latest verified available beta. No new state release is claimed by this update.",
+          "nextAction": "Retain the accepted milestone and act on new evidence; see Daily checks for the current blocker."
+        }
+      ],
       "workingOn": "",
       "partialMilestones": []
     },
@@ -85,6 +270,43 @@
       "completed": 6,
       "scope": "California child care centers.",
       "note": "Center records are available. This does not include every California care setting.",
+      "tracks": [
+        {
+          "key": "records",
+          "label": "Source records",
+          "status": "verified",
+          "detail": "Recorded beta milestone: published records are available within this state’s stated source coverage.",
+          "nextAction": "Retain the accepted milestone and act on new evidence; see Daily checks for the current blocker."
+        },
+        {
+          "key": "api",
+          "label": "App connection",
+          "status": "verified",
+          "detail": "Recorded beta milestone: the app connection was accepted. This update does not claim a new check.",
+          "nextAction": "Retain the accepted milestone and act on new evidence; see Daily checks for the current blocker."
+        },
+        {
+          "key": "freshness",
+          "label": "Daily checks",
+          "status": "blocked",
+          "detail": "A current scheduled-check service failure needs review. Existing app records remain available.",
+          "nextAction": "Identify the startup failure and verify recovery without changing retained records."
+        },
+        {
+          "key": "iphone",
+          "label": "iPhone experience",
+          "status": "verified",
+          "detail": "Recorded beta milestone: state navigation was checked; broader device and accessibility limits still apply.",
+          "nextAction": "Retain the accepted milestone and act on new evidence; see Daily checks for the current blocker."
+        },
+        {
+          "key": "release",
+          "label": "TestFlight release",
+          "status": "verified",
+          "detail": "Build 50 is the latest verified available beta. No new state release is claimed by this update.",
+          "nextAction": "Retain the accepted milestone and act on new evidence; see Daily checks for the current blocker."
+        }
+      ],
       "workingOn": "",
       "partialMilestones": []
     },
@@ -95,6 +317,43 @@
       "completed": 6,
       "scope": "South Carolina public provider profiles and linked reports.",
       "note": "Launch scope accepted after the full 2,363-profile refresh. PDF-only edits are not monitored. Sustained automatic operation and a genuine SC-change phone opening remain unobserved.",
+      "tracks": [
+        {
+          "key": "records",
+          "label": "Source records",
+          "status": "verified",
+          "detail": "Recorded beta milestone: published records are available within this state’s stated source coverage.",
+          "nextAction": "Retain the accepted milestone and act on new evidence; see Daily checks for the current blocker."
+        },
+        {
+          "key": "api",
+          "label": "App connection",
+          "status": "verified",
+          "detail": "Recorded beta milestone: the app connection was accepted. This update does not claim a new check.",
+          "nextAction": "Retain the accepted milestone and act on new evidence; see Daily checks for the current blocker."
+        },
+        {
+          "key": "freshness",
+          "label": "Daily checks",
+          "status": "blocked",
+          "detail": "A current scheduled-check service failure needs review. Existing app records remain available.",
+          "nextAction": "Identify the startup failure and verify recovery without changing retained records."
+        },
+        {
+          "key": "iphone",
+          "label": "iPhone experience",
+          "status": "verified",
+          "detail": "Recorded beta milestone: state navigation was checked; broader device and accessibility limits still apply.",
+          "nextAction": "Retain the accepted milestone and act on new evidence; see Daily checks for the current blocker."
+        },
+        {
+          "key": "release",
+          "label": "TestFlight release",
+          "status": "verified",
+          "detail": "Build 50 is the latest verified available beta. No new state release is claimed by this update.",
+          "nextAction": "Retain the accepted milestone and act on new evidence; see Daily checks for the current blocker."
+        }
+      ],
       "workingOn": "",
       "partialMilestones": []
     },
@@ -105,6 +364,43 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "tracks": [
+        {
+          "key": "records",
+          "label": "Source records",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "api",
+          "label": "App connection",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "freshness",
+          "label": "Daily checks",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "iphone",
+          "label": "iPhone experience",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "release",
+          "label": "TestFlight release",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        }
+      ],
       "workingOn": "",
       "partialMilestones": []
     },
@@ -115,6 +411,43 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "tracks": [
+        {
+          "key": "records",
+          "label": "Source records",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "api",
+          "label": "App connection",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "freshness",
+          "label": "Daily checks",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "iphone",
+          "label": "iPhone experience",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "release",
+          "label": "TestFlight release",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        }
+      ],
       "workingOn": "",
       "partialMilestones": []
     },
@@ -125,6 +458,43 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "tracks": [
+        {
+          "key": "records",
+          "label": "Source records",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "api",
+          "label": "App connection",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "freshness",
+          "label": "Daily checks",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "iphone",
+          "label": "iPhone experience",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "release",
+          "label": "TestFlight release",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        }
+      ],
       "workingOn": "",
       "partialMilestones": []
     },
@@ -135,6 +505,43 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "tracks": [
+        {
+          "key": "records",
+          "label": "Source records",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "api",
+          "label": "App connection",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "freshness",
+          "label": "Daily checks",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "iphone",
+          "label": "iPhone experience",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "release",
+          "label": "TestFlight release",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        }
+      ],
       "workingOn": "",
       "partialMilestones": []
     },
@@ -145,6 +552,43 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "tracks": [
+        {
+          "key": "records",
+          "label": "Source records",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "api",
+          "label": "App connection",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "freshness",
+          "label": "Daily checks",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "iphone",
+          "label": "iPhone experience",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "release",
+          "label": "TestFlight release",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        }
+      ],
       "workingOn": "",
       "partialMilestones": []
     },
@@ -155,6 +599,43 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "tracks": [
+        {
+          "key": "records",
+          "label": "Source records",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "api",
+          "label": "App connection",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "freshness",
+          "label": "Daily checks",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "iphone",
+          "label": "iPhone experience",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "release",
+          "label": "TestFlight release",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        }
+      ],
       "workingOn": "",
       "partialMilestones": []
     },
@@ -165,6 +646,43 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "tracks": [
+        {
+          "key": "records",
+          "label": "Source records",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "api",
+          "label": "App connection",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "freshness",
+          "label": "Daily checks",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "iphone",
+          "label": "iPhone experience",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "release",
+          "label": "TestFlight release",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        }
+      ],
       "workingOn": "",
       "partialMilestones": []
     },
@@ -175,6 +693,43 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "tracks": [
+        {
+          "key": "records",
+          "label": "Source records",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "api",
+          "label": "App connection",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "freshness",
+          "label": "Daily checks",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "iphone",
+          "label": "iPhone experience",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "release",
+          "label": "TestFlight release",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        }
+      ],
       "workingOn": "",
       "partialMilestones": []
     },
@@ -185,6 +740,43 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "tracks": [
+        {
+          "key": "records",
+          "label": "Source records",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "api",
+          "label": "App connection",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "freshness",
+          "label": "Daily checks",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "iphone",
+          "label": "iPhone experience",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "release",
+          "label": "TestFlight release",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        }
+      ],
       "workingOn": "",
       "partialMilestones": []
     },
@@ -195,6 +787,43 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "tracks": [
+        {
+          "key": "records",
+          "label": "Source records",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "api",
+          "label": "App connection",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "freshness",
+          "label": "Daily checks",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "iphone",
+          "label": "iPhone experience",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "release",
+          "label": "TestFlight release",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        }
+      ],
       "workingOn": "",
       "partialMilestones": []
     },
@@ -205,6 +834,43 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "tracks": [
+        {
+          "key": "records",
+          "label": "Source records",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "api",
+          "label": "App connection",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "freshness",
+          "label": "Daily checks",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "iphone",
+          "label": "iPhone experience",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "release",
+          "label": "TestFlight release",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        }
+      ],
       "workingOn": "",
       "partialMilestones": []
     },
@@ -215,6 +881,43 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "tracks": [
+        {
+          "key": "records",
+          "label": "Source records",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "api",
+          "label": "App connection",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "freshness",
+          "label": "Daily checks",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "iphone",
+          "label": "iPhone experience",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "release",
+          "label": "TestFlight release",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        }
+      ],
       "workingOn": "",
       "partialMilestones": []
     },
@@ -225,6 +928,43 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "tracks": [
+        {
+          "key": "records",
+          "label": "Source records",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "api",
+          "label": "App connection",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "freshness",
+          "label": "Daily checks",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "iphone",
+          "label": "iPhone experience",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "release",
+          "label": "TestFlight release",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        }
+      ],
       "workingOn": "",
       "partialMilestones": []
     },
@@ -235,6 +975,43 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "tracks": [
+        {
+          "key": "records",
+          "label": "Source records",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "api",
+          "label": "App connection",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "freshness",
+          "label": "Daily checks",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "iphone",
+          "label": "iPhone experience",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "release",
+          "label": "TestFlight release",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        }
+      ],
       "workingOn": "",
       "partialMilestones": []
     },
@@ -245,6 +1022,43 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "tracks": [
+        {
+          "key": "records",
+          "label": "Source records",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "api",
+          "label": "App connection",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "freshness",
+          "label": "Daily checks",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "iphone",
+          "label": "iPhone experience",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "release",
+          "label": "TestFlight release",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        }
+      ],
       "workingOn": "",
       "partialMilestones": []
     },
@@ -255,6 +1069,43 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "tracks": [
+        {
+          "key": "records",
+          "label": "Source records",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "api",
+          "label": "App connection",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "freshness",
+          "label": "Daily checks",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "iphone",
+          "label": "iPhone experience",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "release",
+          "label": "TestFlight release",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        }
+      ],
       "workingOn": "",
       "partialMilestones": []
     },
@@ -265,6 +1116,43 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "tracks": [
+        {
+          "key": "records",
+          "label": "Source records",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "api",
+          "label": "App connection",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "freshness",
+          "label": "Daily checks",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "iphone",
+          "label": "iPhone experience",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "release",
+          "label": "TestFlight release",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        }
+      ],
       "workingOn": "",
       "partialMilestones": []
     },
@@ -275,6 +1163,43 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "tracks": [
+        {
+          "key": "records",
+          "label": "Source records",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "api",
+          "label": "App connection",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "freshness",
+          "label": "Daily checks",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "iphone",
+          "label": "iPhone experience",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "release",
+          "label": "TestFlight release",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        }
+      ],
       "workingOn": "",
       "partialMilestones": []
     },
@@ -285,6 +1210,43 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "tracks": [
+        {
+          "key": "records",
+          "label": "Source records",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "api",
+          "label": "App connection",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "freshness",
+          "label": "Daily checks",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "iphone",
+          "label": "iPhone experience",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "release",
+          "label": "TestFlight release",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        }
+      ],
       "workingOn": "",
       "partialMilestones": []
     },
@@ -295,6 +1257,43 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "tracks": [
+        {
+          "key": "records",
+          "label": "Source records",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "api",
+          "label": "App connection",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "freshness",
+          "label": "Daily checks",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "iphone",
+          "label": "iPhone experience",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "release",
+          "label": "TestFlight release",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        }
+      ],
       "workingOn": "",
       "partialMilestones": []
     },
@@ -305,6 +1304,43 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "tracks": [
+        {
+          "key": "records",
+          "label": "Source records",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "api",
+          "label": "App connection",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "freshness",
+          "label": "Daily checks",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "iphone",
+          "label": "iPhone experience",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "release",
+          "label": "TestFlight release",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        }
+      ],
       "workingOn": "",
       "partialMilestones": []
     },
@@ -315,6 +1351,43 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "tracks": [
+        {
+          "key": "records",
+          "label": "Source records",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "api",
+          "label": "App connection",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "freshness",
+          "label": "Daily checks",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "iphone",
+          "label": "iPhone experience",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "release",
+          "label": "TestFlight release",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        }
+      ],
       "workingOn": "",
       "partialMilestones": []
     },
@@ -325,6 +1398,43 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "tracks": [
+        {
+          "key": "records",
+          "label": "Source records",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "api",
+          "label": "App connection",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "freshness",
+          "label": "Daily checks",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "iphone",
+          "label": "iPhone experience",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "release",
+          "label": "TestFlight release",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        }
+      ],
       "workingOn": "",
       "partialMilestones": []
     },
@@ -335,6 +1445,43 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "tracks": [
+        {
+          "key": "records",
+          "label": "Source records",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "api",
+          "label": "App connection",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "freshness",
+          "label": "Daily checks",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "iphone",
+          "label": "iPhone experience",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "release",
+          "label": "TestFlight release",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        }
+      ],
       "workingOn": "",
       "partialMilestones": []
     },
@@ -345,6 +1492,43 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "tracks": [
+        {
+          "key": "records",
+          "label": "Source records",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "api",
+          "label": "App connection",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "freshness",
+          "label": "Daily checks",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "iphone",
+          "label": "iPhone experience",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "release",
+          "label": "TestFlight release",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        }
+      ],
       "workingOn": "",
       "partialMilestones": []
     },
@@ -355,6 +1539,43 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "tracks": [
+        {
+          "key": "records",
+          "label": "Source records",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "api",
+          "label": "App connection",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "freshness",
+          "label": "Daily checks",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "iphone",
+          "label": "iPhone experience",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "release",
+          "label": "TestFlight release",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        }
+      ],
       "workingOn": "",
       "partialMilestones": []
     },
@@ -365,6 +1586,43 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "tracks": [
+        {
+          "key": "records",
+          "label": "Source records",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "api",
+          "label": "App connection",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "freshness",
+          "label": "Daily checks",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "iphone",
+          "label": "iPhone experience",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "release",
+          "label": "TestFlight release",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        }
+      ],
       "workingOn": "",
       "partialMilestones": []
     },
@@ -375,6 +1633,43 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "tracks": [
+        {
+          "key": "records",
+          "label": "Source records",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "api",
+          "label": "App connection",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "freshness",
+          "label": "Daily checks",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "iphone",
+          "label": "iPhone experience",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "release",
+          "label": "TestFlight release",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        }
+      ],
       "workingOn": "",
       "partialMilestones": []
     },
@@ -385,6 +1680,43 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "tracks": [
+        {
+          "key": "records",
+          "label": "Source records",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "api",
+          "label": "App connection",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "freshness",
+          "label": "Daily checks",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "iphone",
+          "label": "iPhone experience",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "release",
+          "label": "TestFlight release",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        }
+      ],
       "workingOn": "",
       "partialMilestones": []
     },
@@ -395,6 +1727,43 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "tracks": [
+        {
+          "key": "records",
+          "label": "Source records",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "api",
+          "label": "App connection",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "freshness",
+          "label": "Daily checks",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "iphone",
+          "label": "iPhone experience",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "release",
+          "label": "TestFlight release",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        }
+      ],
       "workingOn": "",
       "partialMilestones": []
     },
@@ -405,6 +1774,43 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "tracks": [
+        {
+          "key": "records",
+          "label": "Source records",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "api",
+          "label": "App connection",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "freshness",
+          "label": "Daily checks",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "iphone",
+          "label": "iPhone experience",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "release",
+          "label": "TestFlight release",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        }
+      ],
       "workingOn": "",
       "partialMilestones": []
     },
@@ -415,6 +1821,43 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "tracks": [
+        {
+          "key": "records",
+          "label": "Source records",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "api",
+          "label": "App connection",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "freshness",
+          "label": "Daily checks",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "iphone",
+          "label": "iPhone experience",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "release",
+          "label": "TestFlight release",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        }
+      ],
       "workingOn": "",
       "partialMilestones": []
     },
@@ -425,6 +1868,43 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "tracks": [
+        {
+          "key": "records",
+          "label": "Source records",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "api",
+          "label": "App connection",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "freshness",
+          "label": "Daily checks",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "iphone",
+          "label": "iPhone experience",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "release",
+          "label": "TestFlight release",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        }
+      ],
       "workingOn": "",
       "partialMilestones": []
     },
@@ -435,6 +1915,43 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "tracks": [
+        {
+          "key": "records",
+          "label": "Source records",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "api",
+          "label": "App connection",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "freshness",
+          "label": "Daily checks",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "iphone",
+          "label": "iPhone experience",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "release",
+          "label": "TestFlight release",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        }
+      ],
       "workingOn": "",
       "partialMilestones": []
     },
@@ -445,6 +1962,43 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "tracks": [
+        {
+          "key": "records",
+          "label": "Source records",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "api",
+          "label": "App connection",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "freshness",
+          "label": "Daily checks",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "iphone",
+          "label": "iPhone experience",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "release",
+          "label": "TestFlight release",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        }
+      ],
       "workingOn": "",
       "partialMilestones": []
     },
@@ -455,6 +2009,43 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "tracks": [
+        {
+          "key": "records",
+          "label": "Source records",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "api",
+          "label": "App connection",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "freshness",
+          "label": "Daily checks",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "iphone",
+          "label": "iPhone experience",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "release",
+          "label": "TestFlight release",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        }
+      ],
       "workingOn": "",
       "partialMilestones": []
     },
@@ -465,6 +2056,43 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "tracks": [
+        {
+          "key": "records",
+          "label": "Source records",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "api",
+          "label": "App connection",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "freshness",
+          "label": "Daily checks",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "iphone",
+          "label": "iPhone experience",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "release",
+          "label": "TestFlight release",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        }
+      ],
       "workingOn": "",
       "partialMilestones": []
     },
@@ -475,6 +2103,43 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "tracks": [
+        {
+          "key": "records",
+          "label": "Source records",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "api",
+          "label": "App connection",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "freshness",
+          "label": "Daily checks",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "iphone",
+          "label": "iPhone experience",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "release",
+          "label": "TestFlight release",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        }
+      ],
       "workingOn": "",
       "partialMilestones": []
     },
@@ -485,6 +2150,43 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "tracks": [
+        {
+          "key": "records",
+          "label": "Source records",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "api",
+          "label": "App connection",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "freshness",
+          "label": "Daily checks",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "iphone",
+          "label": "iPhone experience",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "release",
+          "label": "TestFlight release",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        }
+      ],
       "workingOn": "",
       "partialMilestones": []
     },
@@ -495,6 +2197,43 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "tracks": [
+        {
+          "key": "records",
+          "label": "Source records",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "api",
+          "label": "App connection",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "freshness",
+          "label": "Daily checks",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "iphone",
+          "label": "iPhone experience",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "release",
+          "label": "TestFlight release",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        }
+      ],
       "workingOn": "",
       "partialMilestones": []
     },
@@ -505,6 +2244,43 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "tracks": [
+        {
+          "key": "records",
+          "label": "Source records",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "api",
+          "label": "App connection",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "freshness",
+          "label": "Daily checks",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "iphone",
+          "label": "iPhone experience",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "release",
+          "label": "TestFlight release",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        }
+      ],
       "workingOn": "",
       "partialMilestones": []
     },
@@ -515,6 +2291,43 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "tracks": [
+        {
+          "key": "records",
+          "label": "Source records",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "api",
+          "label": "App connection",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "freshness",
+          "label": "Daily checks",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "iphone",
+          "label": "iPhone experience",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "release",
+          "label": "TestFlight release",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        }
+      ],
       "workingOn": "",
       "partialMilestones": []
     },
@@ -525,6 +2338,43 @@
       "completed": 0,
       "scope": "New York is reserved for last.",
       "note": "Earlier NYC preview and partial rest-of-state work are saved. Statewide completion is not claimed.",
+      "tracks": [
+        {
+          "key": "records",
+          "label": "Source records",
+          "status": "waiting",
+          "detail": "Earlier work is saved; New York remains reserved for last.",
+          "nextAction": "Resume only after the other 49 states or a new owner direction."
+        },
+        {
+          "key": "api",
+          "label": "App connection",
+          "status": "waiting",
+          "detail": "Earlier work is saved; New York remains reserved for last.",
+          "nextAction": "Resume only after the other 49 states or a new owner direction."
+        },
+        {
+          "key": "freshness",
+          "label": "Daily checks",
+          "status": "waiting",
+          "detail": "Earlier work is saved; New York remains reserved for last.",
+          "nextAction": "Resume only after the other 49 states or a new owner direction."
+        },
+        {
+          "key": "iphone",
+          "label": "iPhone experience",
+          "status": "waiting",
+          "detail": "Earlier work is saved; New York remains reserved for last.",
+          "nextAction": "Resume only after the other 49 states or a new owner direction."
+        },
+        {
+          "key": "release",
+          "label": "TestFlight release",
+          "status": "waiting",
+          "detail": "Earlier work is saved; New York remains reserved for last.",
+          "nextAction": "Resume only after the other 49 states or a new owner direction."
+        }
+      ],
       "workingOn": "",
       "partialMilestones": [
         0,
@@ -533,6 +2383,6 @@
       ]
     }
   ],
-  "rendererRevision": "c5bb070108a2d24dcde1831594ee3a5ef797b18cc2045e1dff3fbf72e4c354f3",
-  "revision": "2c16b8f7878b97a7da54994f9c99510659d085f2ac9daa9866cb126592889595"
+  "rendererRevision": "00fdc0d126a3d443d9ee6a59c7e1d69c027b7fbad6a73e7c8abde08f7931dcd2",
+  "revision": "f60b5acf70d55d63bc2a490356e5ebfd983b534027b1e62c6775cce56cce402a"
 }
