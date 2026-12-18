@@ -59,7 +59,7 @@
           "label": "iPhone experience",
           "status": "blocked",
           "detail": "The review app is built and the service is ready. The test Mac currently lacks safe memory headroom.",
-          "nextAction": "Run the sealed headless check after memory recovers and a safe source-work pause is coordinated."
+          "nextAction": "Run the sealed headless check after memory recovers, keeping heavy collection and build work off the test Mac."
         },
         {
           "key": "release",
@@ -2386,5 +2386,5 @@
     }
   ],
   "rendererRevision": "00fdc0d126a3d443d9ee6a59c7e1d69c027b7fbad6a73e7c8abde08f7931dcd2",
-  "revision": "ff6e51e0ee309fd1cd8561387932c6e544d3fd4be0b43afc199b088c16f6125e"
+  "revision": "e1011a428cf1e3d6ce72e8a9a2548a941c2600bb14bec6f2c8175bcaf851d06c"
 }
