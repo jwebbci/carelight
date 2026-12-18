@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-18T18:21:33.592243+00:00",
+  "updatedAt": "2026-12-18T18:38:04.287891+00:00",
   "headline": "A clearer view of what’s coming.",
   "activeState": "NC",
   "nextStates": [],
   "lastState": "NY",
   "latestBeta": {
     "version": "1.2.0",
-    "build": 51,
-    "verifiedAt": "2026-12-18T16:27:53.911170+00:00",
-    "note": "Available to the existing owner and internal TestFlight groups. Adds a North Carolina records preview. NC phone alerts, full daily monitoring and recovery acceptance remain unfinished; this is a low-memory development build."
+    "build": 53,
+    "verifiedAt": "2026-12-18T18:38:04.287891+00:00",
+    "note": "Available in the unchanged owner and internal TestFlight groups. Adds NC notification capability; the saved-alert iPhone flow passes. Recurring statewide rollout and physical NC delivery remain unfinished. Low-memory development preview."
   },
-  "latestUpdate": "North Carolina is available in TestFlight51. Its fresh recovery backup now passes. The first128-provider daily-update cycle is running; automatic monitoring and NC phone alerts are still being finished. Georgia and UX work are paused.",
+  "latestUpdate": "TestFlight53 is available, with NC notification capability and verified saved-alert opening. The fresh recovery backup passes. The daily pipeline is still in its controlled rollout; NC is not yet fully complete.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -63,7 +63,7 @@
           "key": "release",
           "label": "TestFlight release",
           "status": "verified",
-          "detail": "Apple validated build 51, with Testing status, exact notes and both existing groups independently verified. NC phone alerts remain off.",
+          "detail": "Build53 is independently verified VALID/Testing, exact notes and both unchanged groups. It adds NC notification capability; physical NC delivery remains unconfirmed.",
           "nextAction": "Keep build51 available while finishing automatic monitoring and NC phone alerts."
         }
       ],
@@ -2467,5 +2467,5 @@
     }
   ],
   "rendererRevision": "57c511115b4aec8d66ce98270a3eb0a92de2e2d019ea2ba4678635ccb57ec668",
-  "revision": "246412b7b2643cf8620a6257f9149942e79fa16aae4a9a1c8294ca88a67e6a8c"
+  "revision": "67229b3d01c3ce7e41928f114955a71060b1767e558c0efd39432911b580018f"
 }
