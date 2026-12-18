@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T11:17:28.555401+00:00",
+  "updatedAt": "2026-12-18T11:46:33.036749+00:00",
   "headline": "A clearer view of what’s coming.",
   "activeState": "NC",
   "nextStates": [
@@ -13,7 +13,7 @@
     "verifiedAt": "2026-12-16T23:59:58.248831+00:00",
     "note": "Available to the unchanged owner and internal TestFlight groups. Includes the earlier history-question, search and saved-work improvements. Native interaction checks remain pending; North Carolina is not included."
   },
-  "latestUpdate": "North Carolina’s import plan is in progress. The results gateway, iPhone review build and next beta are prepared and waiting for their required live checks. Prepared assignments do not mean NC is available in TestFlight.",
+  "latestUpdate": "North Carolina’s verified records have reached the live database. The secure results connection has passed its checks; current-result catch-up and the app connection come next. The iPhone review and next beta are prepared. NC is not in TestFlight yet.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -44,15 +44,15 @@
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "The production import plan is running after an earlier bounded attempt reached its deadline.",
-          "nextAction": "Accept the plan, import verified records, then check the live app connection."
+          "detail": "The protected live import passed, preserving saved follows and private data.",
+          "nextAction": "Finish the current-result catch-up and verify the live app connection."
         },
         {
           "key": "freshness",
           "label": "Daily checks",
           "status": "waiting",
-          "detail": "The results gateway is prepared but has not been deployed.",
-          "nextAction": "Connect it after production admission and verify freshness and failure handling."
+          "detail": "The secure results connection is verified; daily operation is not yet accepted.",
+          "nextAction": "Reconcile current results and held failures, then finish the daily-check verification."
         },
         {
           "key": "iphone",
@@ -69,7 +69,7 @@
           "nextAction": "Accept the functional checks, upload, then verify Apple processing and existing tester access."
         }
       ],
-      "workingOn": "Connecting prepared records to the app, with daily-check, iPhone and TestFlight tracks moving through their dependencies. NC is not in build 50.",
+      "workingOn": "Live records imported. Finishing current-result catch-up, app connection and the prepared iPhone check.",
       "partialMilestones": [
         3,
         5
@@ -78,7 +78,7 @@
     {
       "code": "GA",
       "name": "Georgia",
-      "status": "queued",
+      "status": "active",
       "completed": 0,
       "scope": "Georgia preparation can proceed alongside North Carolina. Not available in the app.",
       "note": "Public-source assessment is retained. Collection, app behavior and release remain unverified.",
@@ -86,9 +86,9 @@
         {
           "key": "records",
           "label": "Source records",
-          "status": "waiting",
-          "detail": "An initial public-source assessment is retained; full source integration is not verified.",
-          "nextAction": "Coordinate the independent Georgia track and verify source identity and report semantics."
+          "status": "working",
+          "detail": "Georgia source integration is underway independently; source identity and report capture are still being verified.",
+          "nextAction": "Finish the source and report contracts before collection and app verification."
         },
         {
           "key": "api",
@@ -120,7 +120,9 @@
         }
       ],
       "workingOn": "",
-      "partialMilestones": []
+      "partialMilestones": [
+        0
+      ]
     },
     {
       "code": "FL",
@@ -2384,5 +2386,5 @@
     }
   ],
   "rendererRevision": "00fdc0d126a3d443d9ee6a59c7e1d69c027b7fbad6a73e7c8abde08f7931dcd2",
-  "revision": "f60b5acf70d55d63bc2a490356e5ebfd983b534027b1e62c6775cce56cce402a"
+  "revision": "026ebdd727c769ec2db873b480eb9d4b831105a6f28d3e9619d2b14831f3919c"
 }
