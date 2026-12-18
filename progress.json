@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T04:11:47.342418Z",
+  "updatedAt": "2026-12-18T04:49:49.046069+00:00",
   "headline": "A clearer view of what’s coming.",
   "activeState": "NC",
   "nextStates": [
@@ -13,7 +13,7 @@
     "verifiedAt": "2026-12-16T23:59:58.248831+00:00",
     "note": "Available to the unchanged owner and internal TestFlight groups. Includes the earlier history-question, search and saved-work improvements. Native interaction checks remain pending; North Carolina is not included."
   },
-  "latestUpdate": "North Carolina’s full dataset and service check are verified. Simulator checks now pass for empty histories, findings and opening a full report and returning. We’re working on the production handoff, backup space and daily alerts before bringing NC to TestFlight.",
+  "latestUpdate": "North Carolina’s collected records and focused iPhone checks are verified. Routine refresh checks are now underway. We’re also working through backup space and the live-service handoff before NC can reach TestFlight.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -32,7 +32,7 @@
       "completed": 3,
       "scope": "North Carolina DCDEE candidate. Not available in the app yet.",
       "note": "All 100 counties are checked, and all 5,070 current listings have saved histories. We’ve verified 43,924 reports and kept two older histories outside the fresh directory. An empty published history does not mean a clean inspection.",
-      "workingOn": "Production handoff and backup space, then daily-operation and alert checks. The full-dataset API and focused iPhone simulator flows pass. NC is not in TestFlight build 50.",
+      "workingOn": "Routine refreshes, safe production backup space and the live-service handoff, followed by alert checks. The full-dataset API and focused iPhone flows pass. NC is not in TestFlight build 50.",
       "partialMilestones": [
         3,
         5
@@ -534,5 +534,5 @@
     }
   ],
   "rendererRevision": "c5bb070108a2d24dcde1831594ee3a5ef797b18cc2045e1dff3fbf72e4c354f3",
-  "revision": "fc1e37c1f52a2154fe72e1c4a83e4d9728c957d4485b167e7ed12f2820d33089"
+  "revision": "f525db1f6635d35f11d4a589864a05bc0421d279acbcf35a9bfc79dbe6ab4651"
 }
