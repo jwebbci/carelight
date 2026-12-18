@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T00:08:24.127317+00:00",
+  "updatedAt": "2026-12-18T01:10:59.613689+00:00",
   "headline": "A clearer view of what’s coming.",
   "activeState": "NC",
   "nextStates": [
@@ -13,7 +13,7 @@
     "verifiedAt": "2026-12-16T23:59:58.248831+00:00",
     "note": "Available to the unchanged owner and internal TestFlight groups. Includes the earlier history-question, search and saved-work improvements. Native interaction checks remain pending; North Carolina is not included."
   },
-  "latestUpdate": "North Carolina: 4,761 provider histories and 40,631 reports are verified—93.9% of the dated directory. Collection and release checks continue; NC is not in the app yet.",
+  "latestUpdate": "North Carolina: 4,917 provider histories and 42,427 reports are verified—97.0% of the dated directory. Collection and release checks continue; NC is not in the app yet.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,7 +31,7 @@
       "status": "active",
       "completed": 3,
       "scope": "North Carolina DCDEE candidate. Not available in the app yet.",
-      "note": "We’ve collected and verified 4,761 provider histories and 40,631 full reports from 5,068 dated listings—93.9% of catalogue collection, separate from launch readiness. Each added history is checked against its saved source reports. NC is not available in the app yet.",
+      "note": "We’ve collected and verified 4,917 provider histories and 42,427 full reports from 5,068 dated listings—97.0% of catalogue collection, separate from launch readiness. Each added history is checked against its saved source reports. NC is not available in the app yet.",
       "workingOn": "We’re collecting the remaining histories and reconciling changes in the state’s directory. Full-state service capacity, recovery, daily updates, iPhone navigation and phone alerts still need acceptance. TestFlight build 50 does not include NC.",
       "partialMilestones": [
         3
@@ -533,5 +533,5 @@
     }
   ],
   "rendererRevision": "c5bb070108a2d24dcde1831594ee3a5ef797b18cc2045e1dff3fbf72e4c354f3",
-  "revision": "0807ccae31f6ceb67c3f96db8f2f330314378fc29053762beea30612b8472ffb"
+  "revision": "8e2df5bb2ec1672dc39a491e5c4da9203799e9addd9fff3770708a927750ea61"
 }
