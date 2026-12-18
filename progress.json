@@ -13,7 +13,7 @@
     "verifiedAt": "2026-12-16T23:59:58.248831+00:00",
     "note": "Available to the unchanged owner and internal TestFlight groups. Includes the earlier history-question, search and saved-work improvements. Native interaction checks remain pending; North Carolina is not included."
   },
-  "latestUpdate": "North Carolina’s live app connection now passes provider, report and full-source checks, with all 43,935 saved reports and five held failures reconciled. The prepared iPhone check is waiting for enough memory on the test Mac. The four existing daily-check services have recovered and remain under observation. NC is not in TestFlight yet.",
+  "latestUpdate": "North Carolina’s live records connection works. Another 128 already-collected check-time updates now match the app’s records, with more moving through verification. Daily scheduling, a current recovery backup and the iPhone check remain open. NC is not in TestFlight yet.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -50,9 +50,9 @@
         {
           "key": "freshness",
           "label": "Daily checks",
-          "status": "waiting",
-          "detail": "The secure results connection and five held-error updates are verified; daily scheduling and a current recovery backup remain open.",
-          "nextAction": "Finish the update cycle and resolve measured backup space before claiming full operation."
+          "status": "working",
+          "detail": "128 of 1,124 already-collected check-time updates now match the app’s records. No extra agency downloads were needed. Daily scheduling and a current recovery backup remain open.",
+          "nextAction": "Verify the remaining updates, finish the daily handoff and resolve backup space."
         },
         {
           "key": "iphone",
@@ -69,7 +69,7 @@
           "nextAction": "Finish the required checks, then upload and verify Apple processing and the existing tester groups."
         }
       ],
-      "workingOn": "Live records and app connection verified. Completing daily/recovery checks; the prepared iPhone test is blocked by test-Mac memory.",
+      "workingOn": "Transferring verified check-time updates into the app while finishing daily operation, backup and iPhone checks.",
       "partialMilestones": [
         3,
         5
@@ -2386,5 +2386,5 @@
     }
   ],
   "rendererRevision": "00fdc0d126a3d443d9ee6a59c7e1d69c027b7fbad6a73e7c8abde08f7931dcd2",
-  "revision": "6aea11a2011ca0b7bcc7081d03a39b88805b56155f3194542baa03da91ff3681"
+  "revision": "e8f1764c1723e57c9a30ba9aff86256501fe2a6ab311f983552d0f0c76fecb81"
 }
