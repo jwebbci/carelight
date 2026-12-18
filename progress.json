@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T07:28:30.236856+00:00",
+  "updatedAt": "2026-12-18T08:32:02.449718+00:00",
   "headline": "A clearer view of what’s coming.",
   "activeState": "NC",
   "nextStates": [
@@ -13,7 +13,7 @@
     "verifiedAt": "2026-12-16T23:59:58.248831+00:00",
     "note": "Available to the unchanged owner and internal TestFlight groups. Includes the earlier history-question, search and saved-work improvements. Native interaction checks remain pending; North Carolina is not included."
   },
-  "latestUpdate": "North Carolina’s collection now holds 43,932 saved reports. The new transfer component has passed isolated tests, and work continues on the live connection. Two providers need another source check; their earlier reports are kept. NC is not in TestFlight yet.",
+  "latestUpdate": "North Carolina now holds 43,934 saved reports. Daily refreshes are continuing while we connect the verified records to the app. Four refreshes need source review; their earlier reports are kept. NC is not in TestFlight yet.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,7 +31,7 @@
       "status": "active",
       "completed": 3,
       "scope": "North Carolina DCDEE candidate. Not available in the app yet.",
-      "note": "The candidate covers all 5,070 listings in the latest directory and holds 43,932 saved reports. Two older provider histories are kept too. Two refreshes need source review. An empty published history does not mean a clean inspection.",
+      "note": "The candidate covers all 5,070 listings in the latest directory and holds 43,934 saved reports. Two older provider histories are kept too. Four refreshes need source review. An empty published history does not mean a clean inspection.",
       "workingOn": "Continuing daily refreshes and connecting verified records and source-error status to the live app. Backup, integration and release checks remain. NC is not in TestFlight build 50.",
       "partialMilestones": [
         3,
@@ -534,5 +534,5 @@
     }
   ],
   "rendererRevision": "c5bb070108a2d24dcde1831594ee3a5ef797b18cc2045e1dff3fbf72e4c354f3",
-  "revision": "5aa0c41cc1602c81c710004b6179c8df78192b925a1930303afd966c14ae168f"
+  "revision": "f5ac02367d7cf13f03d5658f8548233e105c55a08df1cf6ed67cd352dc77d131"
 }
