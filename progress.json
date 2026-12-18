@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T12:11:30.110493+00:00",
+  "updatedAt": "2026-12-18T14:31:14.631665+00:00",
   "headline": "A clearer view of what’s coming.",
   "activeState": "NC",
   "nextStates": [
@@ -13,7 +13,7 @@
     "verifiedAt": "2026-12-16T23:59:58.248831+00:00",
     "note": "Available to the unchanged owner and internal TestFlight groups. Includes the earlier history-question, search and saved-work improvements. Native interaction checks remain pending; North Carolina is not included."
   },
-  "latestUpdate": "North Carolina’s live records connection works. Another 128 already-collected check-time updates now match the app’s records, with more moving through verification. Daily scheduling, a current recovery backup and the iPhone check remain open. NC is not in TestFlight yet.",
+  "latestUpdate": "North Carolina’s iPhone check passed: search, follow, full report, return and saved history offline. Its live connection also has 288 verified check-time updates. We’re finishing daily updates and a current recovery backup before TestFlight. Georgia is progressing alongside it.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -29,7 +29,7 @@
       "code": "NC",
       "name": "North Carolina",
       "status": "active",
-      "completed": 3,
+      "completed": 4,
       "scope": "North Carolina DCDEE candidate. Not available in the app yet.",
       "note": "The candidate covers all 5,070 listings in the latest directory and holds 43,935 saved reports. Two older provider histories are kept too. Five refreshes need source review. An empty published history does not mean a clean inspection.",
       "tracks": [
@@ -51,15 +51,15 @@
           "key": "freshness",
           "label": "Daily checks",
           "status": "working",
-          "detail": "128 of 1,124 already-collected check-time updates now match the app’s records. No extra agency downloads were needed. Daily scheduling and a current recovery backup remain open.",
+          "detail": "288 of 1,124 already-collected check-time updates match the app’s records. Daily operation and a current recovery backup remain open.",
           "nextAction": "Verify the remaining updates, finish the daily handoff and resolve backup space."
         },
         {
           "key": "iphone",
           "label": "iPhone experience",
-          "status": "blocked",
-          "detail": "The review app is built and the service is ready. The test Mac currently lacks safe memory headroom.",
-          "nextAction": "Run the sealed headless check after memory recovers, keeping heavy collection and build work off the test Mac."
+          "status": "verified",
+          "detail": "The Mac iPhone simulator passed search, follow, full report, return and saved history after going offline. Test data cleanup and shutdown were verified.",
+          "nextAction": "Keep this passing result; physical notification delivery and broader accessibility remain separate checks."
         },
         {
           "key": "release",
@@ -69,10 +69,16 @@
           "nextAction": "Finish the required checks, then upload and verify Apple processing and the existing tester groups."
         }
       ],
-      "workingOn": "Transferring verified check-time updates into the app while finishing daily operation, backup and iPhone checks.",
+      "workingOn": "Finishing the live daily-update connection and recovery backup before TestFlight.",
       "partialMilestones": [
         3,
         5
+      ],
+      "verifiedMilestones": [
+        0,
+        1,
+        2,
+        4
       ]
     },
     {
@@ -86,9 +92,9 @@
         {
           "key": "records",
           "label": "Source records",
-          "status": "blocked",
-          "detail": "Retained-report work continues, while the live browser source pilot awaits its scoped security approval.",
-          "nextAction": "Complete that approval and fresh resource checks before the one-provider pilot; keep existing app data unchanged."
+          "status": "working",
+          "detail": "Approved isolated browser setup and the 22-report replay passed. The first bounded public-site capture is being prepared.",
+          "nextAction": "Review the first public-site pilot before wider collection."
         },
         {
           "key": "api",
@@ -119,10 +125,11 @@
           "nextAction": "Begin when this state reaches the active work queue."
         }
       ],
-      "workingOn": "",
+      "workingOn": "Testing ordinary public-source access after the retained-report replay passed.",
       "partialMilestones": [
         0
-      ]
+      ],
+      "verifiedMilestones": []
     },
     {
       "code": "FL",
@@ -169,7 +176,8 @@
         }
       ],
       "workingOn": "",
-      "partialMilestones": []
+      "partialMilestones": [],
+      "verifiedMilestones": []
     },
     {
       "code": "VA",
@@ -216,7 +224,15 @@
         }
       ],
       "workingOn": "",
-      "partialMilestones": []
+      "partialMilestones": [],
+      "verifiedMilestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
     },
     {
       "code": "TX",
@@ -263,7 +279,15 @@
         }
       ],
       "workingOn": "",
-      "partialMilestones": []
+      "partialMilestones": [],
+      "verifiedMilestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
     },
     {
       "code": "CA",
@@ -310,7 +334,15 @@
         }
       ],
       "workingOn": "",
-      "partialMilestones": []
+      "partialMilestones": [],
+      "verifiedMilestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
     },
     {
       "code": "SC",
@@ -357,7 +389,15 @@
         }
       ],
       "workingOn": "",
-      "partialMilestones": []
+      "partialMilestones": [],
+      "verifiedMilestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
     },
     {
       "code": "AL",
@@ -404,7 +444,8 @@
         }
       ],
       "workingOn": "",
-      "partialMilestones": []
+      "partialMilestones": [],
+      "verifiedMilestones": []
     },
     {
       "code": "AK",
@@ -451,7 +492,8 @@
         }
       ],
       "workingOn": "",
-      "partialMilestones": []
+      "partialMilestones": [],
+      "verifiedMilestones": []
     },
     {
       "code": "AZ",
@@ -498,7 +540,8 @@
         }
       ],
       "workingOn": "",
-      "partialMilestones": []
+      "partialMilestones": [],
+      "verifiedMilestones": []
     },
     {
       "code": "AR",
@@ -545,7 +588,8 @@
         }
       ],
       "workingOn": "",
-      "partialMilestones": []
+      "partialMilestones": [],
+      "verifiedMilestones": []
     },
     {
       "code": "CO",
@@ -592,7 +636,8 @@
         }
       ],
       "workingOn": "",
-      "partialMilestones": []
+      "partialMilestones": [],
+      "verifiedMilestones": []
     },
     {
       "code": "CT",
@@ -639,7 +684,8 @@
         }
       ],
       "workingOn": "",
-      "partialMilestones": []
+      "partialMilestones": [],
+      "verifiedMilestones": []
     },
     {
       "code": "DE",
@@ -686,7 +732,8 @@
         }
       ],
       "workingOn": "",
-      "partialMilestones": []
+      "partialMilestones": [],
+      "verifiedMilestones": []
     },
     {
       "code": "HI",
@@ -733,7 +780,8 @@
         }
       ],
       "workingOn": "",
-      "partialMilestones": []
+      "partialMilestones": [],
+      "verifiedMilestones": []
     },
     {
       "code": "ID",
@@ -780,7 +828,8 @@
         }
       ],
       "workingOn": "",
-      "partialMilestones": []
+      "partialMilestones": [],
+      "verifiedMilestones": []
     },
     {
       "code": "IL",
@@ -827,7 +876,8 @@
         }
       ],
       "workingOn": "",
-      "partialMilestones": []
+      "partialMilestones": [],
+      "verifiedMilestones": []
     },
     {
       "code": "IN",
@@ -874,7 +924,8 @@
         }
       ],
       "workingOn": "",
-      "partialMilestones": []
+      "partialMilestones": [],
+      "verifiedMilestones": []
     },
     {
       "code": "IA",
@@ -921,7 +972,8 @@
         }
       ],
       "workingOn": "",
-      "partialMilestones": []
+      "partialMilestones": [],
+      "verifiedMilestones": []
     },
     {
       "code": "KS",
@@ -968,7 +1020,8 @@
         }
       ],
       "workingOn": "",
-      "partialMilestones": []
+      "partialMilestones": [],
+      "verifiedMilestones": []
     },
     {
       "code": "KY",
@@ -1015,7 +1068,8 @@
         }
       ],
       "workingOn": "",
-      "partialMilestones": []
+      "partialMilestones": [],
+      "verifiedMilestones": []
     },
     {
       "code": "LA",
@@ -1062,7 +1116,8 @@
         }
       ],
       "workingOn": "",
-      "partialMilestones": []
+      "partialMilestones": [],
+      "verifiedMilestones": []
     },
     {
       "code": "ME",
@@ -1109,7 +1164,8 @@
         }
       ],
       "workingOn": "",
-      "partialMilestones": []
+      "partialMilestones": [],
+      "verifiedMilestones": []
     },
     {
       "code": "MD",
@@ -1156,7 +1212,8 @@
         }
       ],
       "workingOn": "",
-      "partialMilestones": []
+      "partialMilestones": [],
+      "verifiedMilestones": []
     },
     {
       "code": "MA",
@@ -1203,7 +1260,8 @@
         }
       ],
       "workingOn": "",
-      "partialMilestones": []
+      "partialMilestones": [],
+      "verifiedMilestones": []
     },
     {
       "code": "MI",
@@ -1250,7 +1308,8 @@
         }
       ],
       "workingOn": "",
-      "partialMilestones": []
+      "partialMilestones": [],
+      "verifiedMilestones": []
     },
     {
       "code": "MN",
@@ -1297,7 +1356,8 @@
         }
       ],
       "workingOn": "",
-      "partialMilestones": []
+      "partialMilestones": [],
+      "verifiedMilestones": []
     },
     {
       "code": "MS",
@@ -1344,7 +1404,8 @@
         }
       ],
       "workingOn": "",
-      "partialMilestones": []
+      "partialMilestones": [],
+      "verifiedMilestones": []
     },
     {
       "code": "MO",
@@ -1391,7 +1452,8 @@
         }
       ],
       "workingOn": "",
-      "partialMilestones": []
+      "partialMilestones": [],
+      "verifiedMilestones": []
     },
     {
       "code": "MT",
@@ -1438,7 +1500,8 @@
         }
       ],
       "workingOn": "",
-      "partialMilestones": []
+      "partialMilestones": [],
+      "verifiedMilestones": []
     },
     {
       "code": "NE",
@@ -1485,7 +1548,8 @@
         }
       ],
       "workingOn": "",
-      "partialMilestones": []
+      "partialMilestones": [],
+      "verifiedMilestones": []
     },
     {
       "code": "NV",
@@ -1532,7 +1596,8 @@
         }
       ],
       "workingOn": "",
-      "partialMilestones": []
+      "partialMilestones": [],
+      "verifiedMilestones": []
     },
     {
       "code": "NH",
@@ -1579,7 +1644,8 @@
         }
       ],
       "workingOn": "",
-      "partialMilestones": []
+      "partialMilestones": [],
+      "verifiedMilestones": []
     },
     {
       "code": "NJ",
@@ -1626,7 +1692,8 @@
         }
       ],
       "workingOn": "",
-      "partialMilestones": []
+      "partialMilestones": [],
+      "verifiedMilestones": []
     },
     {
       "code": "NM",
@@ -1673,7 +1740,8 @@
         }
       ],
       "workingOn": "",
-      "partialMilestones": []
+      "partialMilestones": [],
+      "verifiedMilestones": []
     },
     {
       "code": "ND",
@@ -1720,7 +1788,8 @@
         }
       ],
       "workingOn": "",
-      "partialMilestones": []
+      "partialMilestones": [],
+      "verifiedMilestones": []
     },
     {
       "code": "OH",
@@ -1767,7 +1836,8 @@
         }
       ],
       "workingOn": "",
-      "partialMilestones": []
+      "partialMilestones": [],
+      "verifiedMilestones": []
     },
     {
       "code": "OK",
@@ -1814,7 +1884,8 @@
         }
       ],
       "workingOn": "",
-      "partialMilestones": []
+      "partialMilestones": [],
+      "verifiedMilestones": []
     },
     {
       "code": "OR",
@@ -1861,7 +1932,8 @@
         }
       ],
       "workingOn": "",
-      "partialMilestones": []
+      "partialMilestones": [],
+      "verifiedMilestones": []
     },
     {
       "code": "PA",
@@ -1908,7 +1980,8 @@
         }
       ],
       "workingOn": "",
-      "partialMilestones": []
+      "partialMilestones": [],
+      "verifiedMilestones": []
     },
     {
       "code": "RI",
@@ -1955,7 +2028,8 @@
         }
       ],
       "workingOn": "",
-      "partialMilestones": []
+      "partialMilestones": [],
+      "verifiedMilestones": []
     },
     {
       "code": "SD",
@@ -2002,7 +2076,8 @@
         }
       ],
       "workingOn": "",
-      "partialMilestones": []
+      "partialMilestones": [],
+      "verifiedMilestones": []
     },
     {
       "code": "TN",
@@ -2049,7 +2124,8 @@
         }
       ],
       "workingOn": "",
-      "partialMilestones": []
+      "partialMilestones": [],
+      "verifiedMilestones": []
     },
     {
       "code": "UT",
@@ -2096,7 +2172,8 @@
         }
       ],
       "workingOn": "",
-      "partialMilestones": []
+      "partialMilestones": [],
+      "verifiedMilestones": []
     },
     {
       "code": "VT",
@@ -2143,7 +2220,8 @@
         }
       ],
       "workingOn": "",
-      "partialMilestones": []
+      "partialMilestones": [],
+      "verifiedMilestones": []
     },
     {
       "code": "WA",
@@ -2190,7 +2268,8 @@
         }
       ],
       "workingOn": "",
-      "partialMilestones": []
+      "partialMilestones": [],
+      "verifiedMilestones": []
     },
     {
       "code": "WV",
@@ -2237,7 +2316,8 @@
         }
       ],
       "workingOn": "",
-      "partialMilestones": []
+      "partialMilestones": [],
+      "verifiedMilestones": []
     },
     {
       "code": "WI",
@@ -2284,7 +2364,8 @@
         }
       ],
       "workingOn": "",
-      "partialMilestones": []
+      "partialMilestones": [],
+      "verifiedMilestones": []
     },
     {
       "code": "WY",
@@ -2331,7 +2412,8 @@
         }
       ],
       "workingOn": "",
-      "partialMilestones": []
+      "partialMilestones": [],
+      "verifiedMilestones": []
     },
     {
       "code": "NY",
@@ -2382,9 +2464,10 @@
         0,
         1,
         2
-      ]
+      ],
+      "verifiedMilestones": []
     }
   ],
-  "rendererRevision": "00fdc0d126a3d443d9ee6a59c7e1d69c027b7fbad6a73e7c8abde08f7931dcd2",
-  "revision": "e8f1764c1723e57c9a30ba9aff86256501fe2a6ab311f983552d0f0c76fecb81"
+  "rendererRevision": "4eead7fd38b99bb9500c9397075bd41bf5d60122d13d2c23b457d07d6183f610",
+  "revision": "1f2a0a8b4c70997772191a9cd489c678730ca18cdf2061cd282f907605e81b91"
 }
