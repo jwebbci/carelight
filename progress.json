@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T11:46:33.036749+00:00",
+  "updatedAt": "2026-12-18T12:11:30.110493+00:00",
   "headline": "A clearer view of what’s coming.",
   "activeState": "NC",
   "nextStates": [
@@ -13,7 +13,7 @@
     "verifiedAt": "2026-12-16T23:59:58.248831+00:00",
     "note": "Available to the unchanged owner and internal TestFlight groups. Includes the earlier history-question, search and saved-work improvements. Native interaction checks remain pending; North Carolina is not included."
   },
-  "latestUpdate": "North Carolina’s verified records have reached the live database. The secure results connection has passed its checks; current-result catch-up and the app connection come next. The iPhone review and next beta are prepared. NC is not in TestFlight yet.",
+  "latestUpdate": "North Carolina’s live app connection now passes provider, report and full-source checks, with all 43,935 saved reports and five held failures reconciled. The prepared iPhone check is waiting for enough memory on the test Mac. The four existing daily-check services have recovered and remain under observation. NC is not in TestFlight yet.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -43,33 +43,33 @@
         {
           "key": "api",
           "label": "App connection",
-          "status": "working",
-          "detail": "The protected live import passed, preserving saved follows and private data.",
-          "nextAction": "Finish the current-result catch-up and verify the live app connection."
+          "status": "verified",
+          "detail": "The protected import, current-result catch-up and live provider/report/full-source reads pass.",
+          "nextAction": "Keep the verified connection while finishing the remaining rollout checks."
         },
         {
           "key": "freshness",
           "label": "Daily checks",
           "status": "waiting",
-          "detail": "The secure results connection is verified; daily operation is not yet accepted.",
-          "nextAction": "Reconcile current results and held failures, then finish the daily-check verification."
+          "detail": "The secure results connection and five held-error updates are verified; daily scheduling and a current recovery backup remain open.",
+          "nextAction": "Finish the update cycle and resolve measured backup space before claiming full operation."
         },
         {
           "key": "iphone",
           "label": "iPhone experience",
-          "status": "waiting",
-          "detail": "The review app is built and sealed; current live checks have not run.",
-          "nextAction": "Wait for the live API and sufficient device-testing resources, then verify the iPhone flow."
+          "status": "blocked",
+          "detail": "The review app is built and the service is ready. The test Mac currently lacks safe memory headroom.",
+          "nextAction": "Run the sealed headless check after memory recovers and a safe source-work pause is coordinated."
         },
         {
           "key": "release",
           "label": "TestFlight release",
           "status": "waiting",
-          "detail": "The next internal beta is prepared; preparation is not tester availability.",
-          "nextAction": "Accept the functional checks, upload, then verify Apple processing and existing tester access."
+          "detail": "Build 51 is reserved and prepared; it has not been uploaded or made available.",
+          "nextAction": "Finish the required checks, then upload and verify Apple processing and the existing tester groups."
         }
       ],
-      "workingOn": "Live records imported. Finishing current-result catch-up, app connection and the prepared iPhone check.",
+      "workingOn": "Live records and app connection verified. Completing daily/recovery checks; the prepared iPhone test is blocked by test-Mac memory.",
       "partialMilestones": [
         3,
         5
@@ -196,9 +196,9 @@
         {
           "key": "freshness",
           "label": "Daily checks",
-          "status": "blocked",
-          "detail": "A current scheduled-check service failure needs review. Existing app records remain available.",
-          "nextAction": "Identify the startup failure and verify recovery without changing retained records."
+          "status": "working",
+          "detail": "The existing daily-check service restarted successfully and stayed running during follow-up observation.",
+          "nextAction": "Continue monitoring real checks; the original startup failure was not reproduced."
         },
         {
           "key": "iphone",
@@ -243,9 +243,9 @@
         {
           "key": "freshness",
           "label": "Daily checks",
-          "status": "blocked",
-          "detail": "A current scheduled-check service failure needs review. Existing app records remain available.",
-          "nextAction": "Identify the startup failure and verify recovery without changing retained records."
+          "status": "working",
+          "detail": "The existing daily-check service restarted successfully and stayed running during follow-up observation.",
+          "nextAction": "Continue monitoring real checks; the original startup failure was not reproduced."
         },
         {
           "key": "iphone",
@@ -290,9 +290,9 @@
         {
           "key": "freshness",
           "label": "Daily checks",
-          "status": "blocked",
-          "detail": "A current scheduled-check service failure needs review. Existing app records remain available.",
-          "nextAction": "Identify the startup failure and verify recovery without changing retained records."
+          "status": "working",
+          "detail": "The existing daily-check service restarted successfully and stayed running during follow-up observation.",
+          "nextAction": "Continue monitoring real checks; the original startup failure was not reproduced."
         },
         {
           "key": "iphone",
@@ -337,9 +337,9 @@
         {
           "key": "freshness",
           "label": "Daily checks",
-          "status": "blocked",
-          "detail": "A current scheduled-check service failure needs review. Existing app records remain available.",
-          "nextAction": "Identify the startup failure and verify recovery without changing retained records."
+          "status": "working",
+          "detail": "The existing daily-check service restarted successfully and stayed running during follow-up observation.",
+          "nextAction": "Continue monitoring real checks; the original startup failure was not reproduced."
         },
         {
           "key": "iphone",
@@ -2386,5 +2386,5 @@
     }
   ],
   "rendererRevision": "00fdc0d126a3d443d9ee6a59c7e1d69c027b7fbad6a73e7c8abde08f7931dcd2",
-  "revision": "026ebdd727c769ec2db873b480eb9d4b831105a6f28d3e9619d2b14831f3919c"
+  "revision": "ff6e51e0ee309fd1cd8561387932c6e544d3fd4be0b43afc199b088c16f6125e"
 }
