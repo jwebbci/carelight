@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T20:12:35.980197+00:00",
+  "updatedAt": "2026-12-18T20:31:46.000754+00:00",
   "headline": "A clearer view of what’s coming.",
   "activeState": "NC",
   "nextStates": [],
@@ -10,7 +10,7 @@
     "verifiedAt": "2026-12-18T18:38:04.287891+00:00",
     "note": "Available in the unchanged owner and internal TestFlight groups. Adds NC notification capability; the saved-alert iPhone flow passes. Recurring statewide rollout and physical NC delivery remain unfinished. Low-memory development preview."
   },
-  "latestUpdate": "All70 completed updates from the interrupted NC batch are recovered and visible in the app. A fresh128-provider daily-check batch is running. TestFlight53 is available and its phone diagnostic passed. The optimized public54 candidate is Apple VALID; the existing App Store review is preserved.",
+  "latestUpdate": "Carelight detected a newly published North Carolina inspection and verified it in the app. Both interrupted batches are recovered, with older reports kept and warnings visible. Another batch of 128 providers is running. TestFlight 53 remains available. The next App Store build is uploaded; the existing review is unchanged.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -29,13 +29,13 @@
       "status": "active",
       "completed": 5,
       "scope": "North Carolina records and notification capability are available in TestFlight 53; recurring monitoring is still being verified.",
-      "note": "The current directory has 5,070 listings and 43,935 saved reports, plus two retained provider histories. Seven source refreshes are held for review; their saved histories remain. Missing records never mean a clean inspection.",
+      "note": "The current directory has 5,070 listings, plus two retained histories. The baseline contained 43,935 saved reports. Eight refreshes need review; their saved histories remain. Missing information never means a clean inspection.",
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "verified",
-          "detail": "Available source histories and retained full reports are prepared; seven held refreshes preserve earlier histories.",
+          "detail": "Available source histories and retained reports are prepared. Eight held refreshes preserve earlier histories.",
           "nextAction": "Keep held gaps visible without describing missing history as clean."
         },
         {
@@ -49,8 +49,8 @@
           "key": "freshness",
           "label": "Daily checks",
           "status": "working",
-          "detail": "One full 128-provider cycle passed. The interrupted cycle’s 70 completed updates now match the app, with its held report warning preserved. A fresh normally admitted 128-provider batch is running.",
-          "nextAction": "Verify the complete batch reaches the app, then enable and observe the existing recurring schedule."
+          "detail": "One full cycle passed. Interrupted batches of 70 and 33 updates are recovered, including a newly published inspection. Older saved reports remain visible with source warnings. A new batch of 128 providers is running.",
+          "nextAction": "Verify a complete new daily batch reaches the app, then enable and observe the existing recurring schedule."
         },
         {
           "key": "iphone",
@@ -67,7 +67,7 @@
           "nextAction": "Keep53 available; public54 uploaded after an optimized archive. Preserve the current App Store submission until remaining NC gates pass."
         }
       ],
-      "workingOn": "The interrupted batch’s 70 completed updates are recovered and visible. A fresh 128-provider daily-check batch is running before recurring monitoring is enabled.",
+      "workingOn": "A newly published inspection is verified in the app. Both interrupted batches are recovered; another 128-provider batch is running before recurring monitoring is enabled.",
       "partialMilestones": [
         3
       ],
@@ -2467,5 +2467,5 @@
     }
   ],
   "rendererRevision": "57c511115b4aec8d66ce98270a3eb0a92de2e2d019ea2ba4678635ccb57ec668",
-  "revision": "18420dc8021e04fe52eb5c80dbbf47ee6833a86f2876b69c76a7488629ce9a40"
+  "revision": "145bfc78f02741e7183d97e6d5246c8adf08d95da93de4a7b7e10eb556dfbeaa"
 }
