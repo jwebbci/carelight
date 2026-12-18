@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-18T23:18:07.034042+00:00",
+  "updatedAt": "2026-12-18T23:33:33.427827+00:00",
   "headline": "North Carolina is ready in the beta.",
   "activeState": "NC",
   "nextStates": [],
   "lastState": "NY",
   "latestBeta": {
     "version": "1.2.0",
-    "build": 53,
-    "verifiedAt": "2026-12-18T18:38:04.287891+00:00",
-    "note": "Available in the existing TestFlight groups, including NC records and notification capability. Automatic update/recovery and the phone diagnostic pass. Development preview; genuine NC inspection-change phone arrival and broader accessibility/performance remain separate observations."
+    "build": 55,
+    "verifiedAt": "2026-12-18T23:32:39.715708+00:00",
+    "note": "Available in the same TestFlight groups. Adds clearer North Carolina report forms, reachable wide-table columns and a clearer Refresh action, verified on the iPhone simulator. Broader accessibility and genuine source-change phone arrival remain separate observations."
   },
-  "latestUpdate": "North Carolina’s six beta milestones are complete. The shared update review is also verified, including a small database-contention fix for existing collectors. We are now improving report readability on iPhone. TestFlight 53 stays available; the next UX beta is being verified. The pending App Store review is unchanged.",
+  "latestUpdate": "Beta 55 is ready in TestFlight! North Carolina report forms are easier to read, wide tables can scroll sideways, and the refresh button is clearer. The report journeys passed iPhone simulator checks, including a real captured report. NC monitoring continues, and the pending App Store review is unchanged.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -28,7 +28,7 @@
       "name": "North Carolina",
       "status": "available",
       "completed": 6,
-      "scope": "North Carolina is available in TestFlight 53. Source records, automatic update recovery, iPhone report flows and beta access are verified within the published coverage limits.",
+      "scope": "North Carolina is available in TestFlight 55. Source records, automatic update recovery, iPhone report flows and beta access are verified within the published coverage limits.",
       "note": "The captured directory has 5,070 listings, plus two retained histories. The baseline contained 43,935 saved reports. Some refreshes need source review; their saved histories remain. Missing information never means a clean inspection.",
       "tracks": [
         {
@@ -63,11 +63,11 @@
           "key": "release",
           "label": "TestFlight release",
           "status": "verified",
-          "detail": "TestFlight 53 is available in the existing groups. Public 54 is uploaded and Apple VALID only; the pending App Store submission stays unchanged.",
-          "nextAction": "Keep TestFlight 53 available. Preserve the pending App Store submission unchanged while Apple reviews it; beta updates remain separate."
+          "detail": "TestFlight55 is available in the existing groups with clearer NC report presentation. Public54 is uploaded and Apple VALID only; pending public38 stays unchanged.",
+          "nextAction": "Keep usable beta improvements coming while preserving the pending public submission and existing testers."
         }
       ],
-      "workingOn": "Normal monitoring continues. Current work is clearer iPhone reports: simple layouts passed; complex report scrolling is being checked before the next UX beta.",
+      "workingOn": "Normal monitoring continues. The report-readability improvement is available in TestFlight55; further parent-focused iPhone polish is next.",
       "partialMilestones": [],
       "verifiedMilestones": [
         0,
@@ -2466,5 +2466,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "34f82372e4f47767a159672720ee8d33a61ce95f9e61cc23d6b5806debcdaabf"
+  "revision": "2b6398fdfb1cb5cdd8b93904200a010bdbd0a3fc5f3c7b854e9c9b76015745f3"
 }
