@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T16:27:53.911170+00:00",
+  "updatedAt": "2026-12-18T18:21:33.592243+00:00",
   "headline": "A clearer view of what’s coming.",
   "activeState": "NC",
   "nextStates": [],
@@ -10,7 +10,7 @@
     "verifiedAt": "2026-12-18T16:27:53.911170+00:00",
     "note": "Available to the existing owner and internal TestFlight groups. Adds a North Carolina records preview. NC phone alerts, full daily monitoring and recovery acceptance remain unfinished; this is a low-memory development build."
   },
-  "latestUpdate": "North Carolina records are now in TestFlight build 51. Search, follow, full reports and offline history passed the iPhone check. The first eight-provider daily update also passed; statewide automatic monitoring and the fresh recovery backup remain unfinished. Georgia is paused while UX work continues.",
+  "latestUpdate": "North Carolina is available in TestFlight51. Its fresh recovery backup now passes. The first128-provider daily-update cycle is running; automatic monitoring and NC phone alerts are still being finished. Georgia and UX work are paused.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -49,8 +49,8 @@
           "key": "freshness",
           "label": "Daily checks",
           "status": "working",
-          "detail": "The first complete eight-provider daily source-to-app update passed, including 63 report copies. Sustained daily operation and recovery checks remain separate.",
-          "nextAction": "Finish the matched recovery backup and preserve each held source gap."
+          "detail": "The eight-provider source-to-app check and fresh recovery backup passed. A128-provider controlled cycle is running; recurring timers stay off until the pipeline checks finish.",
+          "nextAction": "Review the actual batch, publish verified updates and confirm they are visible in the app, then accept a distinct second cycle."
         },
         {
           "key": "iphone",
@@ -64,10 +64,10 @@
           "label": "TestFlight release",
           "status": "verified",
           "detail": "Apple validated build 51, with Testing status, exact notes and both existing groups independently verified. NC phone alerts remain off.",
-          "nextAction": "Keep this records preview available while completing recovery and statewide monitoring."
+          "nextAction": "Keep build51 available while finishing automatic monitoring and NC phone alerts."
         }
       ],
-      "workingOn": "Completing recovery and automatic statewide monitoring, separately from the available records preview.",
+      "workingOn": "Verifying the daily-update pipeline and finishing NC phone alerts; the fresh recovery backup has passed.",
       "partialMilestones": [
         3
       ],
@@ -2467,5 +2467,5 @@
     }
   ],
   "rendererRevision": "57c511115b4aec8d66ce98270a3eb0a92de2e2d019ea2ba4678635ccb57ec668",
-  "revision": "dc35b2e2902b51d9124280efe387d6822df3af173654c05df7ad0609381e4778"
+  "revision": "246412b7b2643cf8620a6257f9149942e79fa16aae4a9a1c8294ca88a67e6a8c"
 }
