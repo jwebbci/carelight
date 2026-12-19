@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-19T08:24:03.483306+00:00",
-  "headline": "A little easier to pick up where you left off.",
+  "updatedAt": "2026-12-19T09:54:25.806554+00:00",
+  "headline": "Your notes, closer at hand.",
   "activeState": "NC",
   "nextStates": [],
   "lastState": "NY",
   "latestBeta": {
     "version": "1.2.0",
-    "build": 63,
-    "verifiedAt": "2026-12-19T08:23:30.202043+00:00",
-    "note": "Build63 is available in the same TestFlight groups. Waiting updates now leave navigation accessible, larger text has a readable status and full explanation, and Add has a larger tap target."
+    "build": 64,
+    "verifiedAt": "2026-12-19T09:53:55.067167+00:00",
+    "note": "Build64 is available in the same TestFlight groups. Go to my notes skips the long route through visit questions, and writing fields grow with larger text."
   },
-  "latestUpdate": "Build63 is ready in TestFlight. We checked both text-size layouts, saved-care navigation and retrying an inspection update. Broader accessibility checks remain open, including contrast findings on content behind the tab bar. The App Store review is unchanged; Georgia and Android remain paused.",
+  "latestUpdate": "Build64 is ready in TestFlight. Visit plans now have a direct notes shortcut and more room to write when using larger text. Saved-question preservation was checked through a guarded interruption and same-file readback. Broader accessibility checks remain open. The App Store review is unchanged; Georgia and Android remain paused.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -2466,5 +2466,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "6bebb2ea997b4fe93a52b3698eb1c2ebb0c61897e7787c85517305639c535bda"
+  "revision": "9b809a4a573185c6d8d5962930f12bc6d228c8ba036d8ae66951f80d651d4d8f"
 }
