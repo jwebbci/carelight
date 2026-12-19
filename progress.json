@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-19T12:42:43.388198+00:00",
-  "headline": "A quicker route to visit history.",
+  "updatedAt": "2026-12-19T13:12:20.896608+00:00",
+  "headline": "More room for the details.",
   "activeState": "NC",
   "nextStates": [],
   "lastState": "NY",
   "latestBeta": {
     "version": "1.2.0",
-    "build": 68,
-    "verifiedAt": "2026-12-19T12:41:49.445298+00:00",
-    "note": "Build 68 is available in the same TestFlight groups. View visit history moves from provider details to the existing visits and reports on that page."
+    "build": 69,
+    "verifiedAt": "2026-12-19T13:11:26.948342+00:00",
+    "note": "Build 69 is available in the same TestFlight groups. Larger-text search headings and result counts have separate space, with simpler provider wording."
   },
-  "latestUpdate": "Build 68 is ready in TestFlight. A new View visit history action brings a provider’s existing visits and reports closer, with the same filters and source explanations. Saved data, coverage and tester access are preserved. App Store review is unchanged; Georgia and Android remain paused.",
+  "latestUpdate": "Build 69 is ready in TestFlight. With larger text, the number of provider results now sits below its heading. Provider records and directory-only listings keep separate counts and explanations. Saved data, state coverage and tester access are preserved. App Store review is unchanged; Georgia and Android remain paused.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -63,7 +63,7 @@
           "key": "release",
           "label": "TestFlight release",
           "status": "verified",
-          "detail": "Build 68 is verified available in the existing TestFlight groups. This UX update does not expand the stated source coverage.",
+          "detail": "Build 69 is verified available in the existing TestFlight groups. This UX update does not expand the stated source coverage.",
           "nextAction": "Keep the accepted milestone and act on new evidence; broader device and accessibility observations remain separate."
         }
       ],
@@ -118,7 +118,7 @@
           "key": "release",
           "label": "TestFlight release",
           "status": "verified",
-          "detail": "Build 68 is verified available in the existing TestFlight groups. This UX update does not expand the stated source coverage.",
+          "detail": "Build 69 is verified available in the existing TestFlight groups. This UX update does not expand the stated source coverage.",
           "nextAction": "Keep the accepted milestone and act on new evidence; broader device and accessibility observations remain separate."
         }
       ],
@@ -173,7 +173,7 @@
           "key": "release",
           "label": "TestFlight release",
           "status": "verified",
-          "detail": "Build 68 is verified available in the existing TestFlight groups. This UX update does not expand the stated source coverage.",
+          "detail": "Build 69 is verified available in the existing TestFlight groups. This UX update does not expand the stated source coverage.",
           "nextAction": "Keep the accepted milestone and act on new evidence; broader device and accessibility observations remain separate."
         }
       ],
@@ -228,7 +228,7 @@
           "key": "release",
           "label": "TestFlight release",
           "status": "verified",
-          "detail": "Build 68 is verified available in the existing TestFlight groups. This UX update does not expand the stated source coverage.",
+          "detail": "Build 69 is verified available in the existing TestFlight groups. This UX update does not expand the stated source coverage.",
           "nextAction": "Keep the accepted milestone and act on new evidence; broader device and accessibility observations remain separate."
         }
       ],
@@ -283,7 +283,7 @@
           "key": "release",
           "label": "TestFlight release",
           "status": "verified",
-          "detail": "Build 68 is verified available in the existing TestFlight groups. This UX update does not expand the stated source coverage.",
+          "detail": "Build 69 is verified available in the existing TestFlight groups. This UX update does not expand the stated source coverage.",
           "nextAction": "Keep the accepted milestone and act on new evidence; broader device and accessibility observations remain separate."
         }
       ],
@@ -2466,5 +2466,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "8958deba8da7e1e7ca97729f0a0addcb55c9d5780401c61cee492ec99360c1d3"
+  "revision": "ef64d69f77f4683e20a294b36a38566a5ea88128249c9adb92111c7e0362ec6e"
 }
