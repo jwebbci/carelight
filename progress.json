@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T04:45:43.783225+00:00",
-  "headline": "A little easier to tap.",
+  "updatedAt": "2026-12-19T06:00:54.921787+00:00",
+  "headline": "Larger-text check passed.",
   "activeState": "NC",
   "nextStates": [],
   "lastState": "NY",
@@ -8,9 +8,9 @@
     "version": "1.2.0",
     "build": 60,
     "verifiedAt": "2026-12-19T04:45:05.948228+00:00",
-    "note": "Available in the same TestFlight groups. Evidence and question controls have larger tap areas; the iPhone edge-tap, source-context and Back checks passed. Broader accessibility and parent feedback remain separate."
+    "note": "Build60 remains available in the same TestFlight groups. A history-to-question journey also passes with actual simulator text-size changes, readable question text, discard and Back. VoiceOver and broader device checks remain separate."
   },
-  "latestUpdate": "Beta 60 is ready in TestFlight! The evidence and question controls in “Read this for me” give your tap more room. Supporting reports, question context and saved data are preserved. The App Store review is unchanged; Georgia and Android remain paused.",
+  "latestUpdate": "Build 60 is still the latest TestFlight update. We’ve now checked a history-to-question journey using the simulator’s actual text-size settings, including the largest size. This verifies the existing app; no new download is needed. The App Store review is unchanged, and Georgia and Android remain paused.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -2466,5 +2466,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "059463f84eddbc4780852caad3435d428c4d417af91f2c50ba536eaa880df725"
+  "revision": "0955392a0645491b213c1a9617aa745560c68b35b0085f92df95bf926ef16fd8"
 }
