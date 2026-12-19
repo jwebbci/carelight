@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-19T22:22:25.733103+00:00",
+  "updatedAt": "2026-12-19T23:46:14.167038+00:00",
   "headline": "Start with the records.",
   "activeState": "NC",
   "nextStates": [],
   "lastState": "NY",
   "latestBeta": {
     "version": "1.2.0",
-    "build": 74,
-    "verifiedAt": "2026-12-19T22:21:47.966458+00:00",
-    "note": "Build 74 is available in the same TestFlight groups. Read this for me makes a partial overview clear and links to every topic included in the saved brief. Beta tools remain unlocked."
+    "build": 75,
+    "verifiedAt": "2026-12-19T23:45:19.746805+00:00",
+    "note": "Build 75 is available in the same TestFlight groups. South Carolina briefs explain their category-only scope, and North Carolina’s Annual Comp Full label has a short explanation. Beta tools remain unlocked."
   },
-  "latestUpdate": "Build 74 is ready in TestFlight. Read this for me now offers a complete topic list when the overview shows only some findings. Findings without a plain-language title keep the state’s reference and a source excerpt. Saved records, notes, state coverage and the App Store submission are preserved. Georgia and Android remain paused.",
+  "latestUpdate": "Build 75 is ready in TestFlight. South Carolina summaries now make clear that linked full reports are not analyzed by this feature. North Carolina’s Annual Comp Full visit label has a plain-language explanation beside the original wording and result. Saved records, notes, state coverage and the App Store submission are preserved. Georgia and Android remain paused.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -2466,5 +2466,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "97ec0cde636ae2128ec6e57a1b50fc291388ece5abaf7ee7aa512356604d4410"
+  "revision": "6d6d7f57435edc36c16bf67e1b3f949ef821bab041c0a6266c4ce32f98870a3f"
 }
