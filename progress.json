@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-19T22:19:55.739149+00:00",
+  "updatedAt": "2026-12-19T22:22:25.733103+00:00",
   "headline": "Start with the records.",
   "activeState": "NC",
   "nextStates": [],
   "lastState": "NY",
   "latestBeta": {
     "version": "1.2.0",
-    "build": 73,
-    "verifiedAt": "2026-12-19T21:38:34.753175+00:00",
-    "note": "Build 73 is available in the same TestFlight groups. Read this for me shows the latest record dates beside the topics listed in its overview. Beta tools remain unlocked."
+    "build": 74,
+    "verifiedAt": "2026-12-19T22:21:47.966458+00:00",
+    "note": "Build 74 is available in the same TestFlight groups. Read this for me makes a partial overview clear and links to every topic included in the saved brief. Beta tools remain unlocked."
   },
-  "latestUpdate": "Build 74 has uploaded to Apple with an easier route to all finding topics in Read this for me. Apple processing is still pending, so build 73 remains the latest available TestFlight build. Beta tools remain unlocked; state coverage and the App Store submission are unchanged. Georgia and Android remain paused.",
+  "latestUpdate": "Build 74 is ready in TestFlight. Read this for me now offers a complete topic list when the overview shows only some findings. Findings without a plain-language title keep the state’s reference and a source excerpt. Saved records, notes, state coverage and the App Store submission are preserved. Georgia and Android remain paused.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -2466,5 +2466,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "1cfc82e6ab49cfcc71eaafbd5fbd97f15519866159e7642a54f3e754f297a118"
+  "revision": "97ec0cde636ae2128ec6e57a1b50fc291388ece5abaf7ee7aa512356604d4410"
 }
