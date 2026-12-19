@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-19T06:44:30.306214+00:00",
-  "headline": "Quiet-inbox check passed.",
+  "updatedAt": "2026-12-19T07:09:54.707292+00:00",
+  "headline": "A clearer way back to an alert.",
   "activeState": "NC",
   "nextStates": [],
   "lastState": "NY",
   "latestBeta": {
     "version": "1.2.0",
-    "build": 61,
-    "verifiedAt": "2026-12-19T06:31:36.978130+00:00",
-    "note": "Build61 remains available in the same TestFlight groups with clearer failed-search messages, saved matches and retry. A separate quiet-inbox journey and selected screen accessibility audit also pass; no new binary was needed."
+    "build": 62,
+    "verifiedAt": "2026-12-19T07:09:25.152202+00:00",
+    "note": "Build62 is available in the same TestFlight groups. A queued alert that cannot open yet now stays visible with a direct retry. Saved records remain available while you wait."
   },
-  "latestUpdate": "Build 61 is still the latest TestFlight update. We checked the quiet inbox, its link back to followed care and the expanded service-status screen on an iPhone simulator. The selected contrast and tap-target checks passed. This verifies existing behavior; no new download is needed. The App Store review is unchanged; Georgia and Android remain paused.",
+  "latestUpdate": "Build 62 is ready in TestFlight. If an inspection alert is waiting to open, Carelight now explains that and gives you a way to try again. The focused simulator check covers recovery and missing or mismatched updates. The App Store review is unchanged; Georgia and Android remain paused.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -2466,5 +2466,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "ae2c41fc968f784525d9954aab134fd7cb7c46e2ca26431486aeb4ad915e9c2f"
+  "revision": "31bb5df4b40bd6dc5dc2a45c8213fb24e9c323e763f2e14a9453bbbaeb8ec97e"
 }
