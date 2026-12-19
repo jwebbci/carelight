@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-19T07:09:54.707292+00:00",
-  "headline": "A clearer way back to an alert.",
+  "updatedAt": "2026-12-19T08:24:03.483306+00:00",
+  "headline": "A little easier to pick up where you left off.",
   "activeState": "NC",
   "nextStates": [],
   "lastState": "NY",
   "latestBeta": {
     "version": "1.2.0",
-    "build": 62,
-    "verifiedAt": "2026-12-19T07:09:25.152202+00:00",
-    "note": "Build62 is available in the same TestFlight groups. A queued alert that cannot open yet now stays visible with a direct retry. Saved records remain available while you wait."
+    "build": 63,
+    "verifiedAt": "2026-12-19T08:23:30.202043+00:00",
+    "note": "Build63 is available in the same TestFlight groups. Waiting updates now leave navigation accessible, larger text has a readable status and full explanation, and Add has a larger tap target."
   },
-  "latestUpdate": "Build 62 is ready in TestFlight. If an inspection alert is waiting to open, Carelight now explains that and gives you a way to try again. The focused simulator check covers recovery and missing or mismatched updates. The App Store review is unchanged; Georgia and Android remain paused.",
+  "latestUpdate": "Build63 is ready in TestFlight. We checked both text-size layouts, saved-care navigation and retrying an inspection update. Broader accessibility checks remain open, including contrast findings on content behind the tab bar. The App Store review is unchanged; Georgia and Android remain paused.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -2466,5 +2466,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "31bb5df4b40bd6dc5dc2a45c8213fb24e9c323e763f2e14a9453bbbaeb8ec97e"
+  "revision": "6bebb2ea997b4fe93a52b3698eb1c2ebb0c61897e7787c85517305639c535bda"
 }
