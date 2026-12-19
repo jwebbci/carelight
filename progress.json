@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-19T06:00:54.921787+00:00",
-  "headline": "Larger-text check passed.",
+  "updatedAt": "2026-12-19T06:32:09.363813+00:00",
+  "headline": "Clearer searches are in TestFlight.",
   "activeState": "NC",
   "nextStates": [],
   "lastState": "NY",
   "latestBeta": {
     "version": "1.2.0",
-    "build": 60,
-    "verifiedAt": "2026-12-19T04:45:05.948228+00:00",
-    "note": "Build60 remains available in the same TestFlight groups. A history-to-question journey also passes with actual simulator text-size changes, readable question text, discard and Back. VoiceOver and broader device checks remain separate."
+    "build": 61,
+    "verifiedAt": "2026-12-19T06:31:36.978130+00:00",
+    "note": "Build61 is available in the same TestFlight groups. Failed searches now explain what happened, keep available saved matches accessible and offer a retry. A failed search no longer also says No Results."
   },
-  "latestUpdate": "Build 60 is still the latest TestFlight update. We’ve now checked a history-to-question journey using the simulator’s actual text-size settings, including the largest size. This verifies the existing app; no new download is needed. The App Store review is unchanged, and Georgia and Android remain paused.",
+  "latestUpdate": "Build 61 is ready in TestFlight. Search failures are easier to understand, saved matches stay within reach, and you can try again directly. The focused iPhone search-state check passes. The App Store review is unchanged; Georgia and Android remain paused.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -2466,5 +2466,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "0955392a0645491b213c1a9617aa745560c68b35b0085f92df95bf926ef16fd8"
+  "revision": "6fe3b64407b221514dcf2eddad46e1c327541ba1ebf205a41346726bc53eb09a"
 }
