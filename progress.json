@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-18T23:33:33.427827+00:00",
+  "updatedAt": "2026-12-19T00:17:46.565328+00:00",
   "headline": "North Carolina is ready in the beta.",
   "activeState": "NC",
   "nextStates": [],
   "lastState": "NY",
   "latestBeta": {
     "version": "1.2.0",
-    "build": 55,
-    "verifiedAt": "2026-12-18T23:32:39.715708+00:00",
-    "note": "Available in the same TestFlight groups. Adds clearer North Carolina report forms, reachable wide-table columns and a clearer Refresh action, verified on the iPhone simulator. Broader accessibility and genuine source-change phone arrival remain separate observations."
+    "build": 56,
+    "verifiedAt": "2026-12-19T00:16:25.021157+00:00",
+    "note": "Available in the same TestFlight groups. Visit questions are easier to reach, optional setup comes later, and saved choices/notes passed iPhone simulator checks. Broader accessibility and genuine source-change phone arrival remain separate observations."
   },
-  "latestUpdate": "Beta 55 is ready in TestFlight! North Carolina report forms are easier to read, wide tables can scroll sideways, and the refresh button is clearer. The report journeys passed iPhone simulator checks, including a real captured report. NC monitoring continues, and the pending App Store review is unchanged.",
+  "latestUpdate": "Beta 56 is ready in TestFlight! Visit questions now come sooner, with a shorter introduction and optional family-fit setup below your questions and notes. Saved choices, note preservation and source details passed iPhone simulator checks. The pending App Store review is unchanged.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -28,7 +28,7 @@
       "name": "North Carolina",
       "status": "available",
       "completed": 6,
-      "scope": "North Carolina is available in TestFlight 55. Source records, automatic update recovery, iPhone report flows and beta access are verified within the published coverage limits.",
+      "scope": "North Carolina is available in TestFlight 56. Source records, automatic update recovery, iPhone report flows and beta access are verified within the published coverage limits.",
       "note": "The captured directory has 5,070 listings, plus two retained histories. The baseline contained 43,935 saved reports. Some refreshes need source review; their saved histories remain. Missing information never means a clean inspection.",
       "tracks": [
         {
@@ -63,11 +63,11 @@
           "key": "release",
           "label": "TestFlight release",
           "status": "verified",
-          "detail": "TestFlight55 is available in the existing groups with clearer NC report presentation. Public54 is uploaded and Apple VALID only; pending public38 stays unchanged.",
+          "detail": "TestFlight56 is available in the existing groups with clearer reports and question-first visit plans. Public54 is uploaded/VALID only; pending public38 stays unchanged.",
           "nextAction": "Keep usable beta improvements coming while preserving the pending public submission and existing testers."
         }
       ],
-      "workingOn": "Normal monitoring continues. The report-readability improvement is available in TestFlight55; further parent-focused iPhone polish is next.",
+      "workingOn": "Normal monitoring continues. Report readability and question-first visit plans are available in TestFlight56; parent-focused iPhone polish continues.",
       "partialMilestones": [],
       "verifiedMilestones": [
         0,
@@ -2466,5 +2466,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "2b6398fdfb1cb5cdd8b93904200a010bdbd0a3fc5f3c7b854e9c9b76015745f3"
+  "revision": "40647d0ba07149bb050dfb17b929c58b6d866e8fe4902594a9b807d76c0f9913"
 }
