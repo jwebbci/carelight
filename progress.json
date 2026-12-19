@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-19T00:17:46.565328+00:00",
+  "updatedAt": "2026-12-19T01:07:12.553798+00:00",
   "headline": "North Carolina is ready in the beta.",
   "activeState": "NC",
   "nextStates": [],
   "lastState": "NY",
   "latestBeta": {
     "version": "1.2.0",
-    "build": 56,
-    "verifiedAt": "2026-12-19T00:16:25.021157+00:00",
-    "note": "Available in the same TestFlight groups. Visit questions are easier to reach, optional setup comes later, and saved choices/notes passed iPhone simulator checks. Broader accessibility and genuine source-change phone arrival remain separate observations."
+    "build": 57,
+    "verifiedAt": "2026-12-19T01:06:45.727802+00:00",
+    "note": "Available in the same TestFlight groups. Saved-question labels are clearer, and a single saved plan no longer invites comparison. Older notes and question source/date survived iPhone simulator save, reopen and export checks. Broader accessibility remains a separate observation."
   },
-  "latestUpdate": "Beta 56 is ready in TestFlight! Visit questions now come sooner, with a shorter introduction and optional family-fit setup below your questions and notes. Saved choices, note preservation and source details passed iPhone simulator checks. The pending App Store review is unchanged.",
+  "latestUpdate": "Beta 57 is ready in TestFlight! Questions saved from reports have clearer labels, and your library stays simpler when you have one plan. Existing notes and question source details passed iPhone simulator checks. The pending App Store review is unchanged.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -2466,5 +2466,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "40647d0ba07149bb050dfb17b929c58b6d866e8fe4902594a9b807d76c0f9913"
+  "revision": "558bbd17917fc346901f778ebc643e195c4af524f5541c803c9bc3c7b6a8ca7c"
 }
