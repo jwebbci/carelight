@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T21:38:34.753175+00:00",
+  "updatedAt": "2026-12-19T22:19:55.739149+00:00",
   "headline": "Start with the records.",
   "activeState": "NC",
   "nextStates": [],
@@ -10,7 +10,7 @@
     "verifiedAt": "2026-12-19T21:38:34.753175+00:00",
     "note": "Build 73 is available in the same TestFlight groups. Read this for me shows the latest record dates beside the topics listed in its overview. Beta tools remain unlocked."
   },
-  "latestUpdate": "Build 73 is ready in TestFlight. The topic overview now includes latest-record dates and marks dates that need checking. Findings, original reports and tester access are preserved. Beta tools remain unlocked and the App Store submission is unchanged. Georgia and Android remain paused.",
+  "latestUpdate": "Build 74 has uploaded to Apple with an easier route to all finding topics in Read this for me. Apple processing is still pending, so build 73 remains the latest available TestFlight build. Beta tools remain unlocked; state coverage and the App Store submission are unchanged. Georgia and Android remain paused.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -2466,5 +2466,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "f3b58031084edbe5289350b1ae380460d8fcb5ad1c14a6e542cfaf3a145faf97"
+  "revision": "1cfc82e6ab49cfcc71eaafbd5fbd97f15519866159e7642a54f3e754f297a118"
 }
