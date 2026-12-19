@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-19T01:07:12.553798+00:00",
-  "headline": "North Carolina is ready in the beta.",
+  "updatedAt": "2026-12-19T02:08:15.716987+00:00",
+  "headline": "A clearer update is ready in TestFlight.",
   "activeState": "NC",
   "nextStates": [],
   "lastState": "NY",
   "latestBeta": {
     "version": "1.2.0",
-    "build": 57,
-    "verifiedAt": "2026-12-19T01:06:45.727802+00:00",
-    "note": "Available in the same TestFlight groups. Saved-question labels are clearer, and a single saved plan no longer invites comparison. Older notes and question source/date survived iPhone simulator save, reopen and export checks. Broader accessibility remains a separate observation."
+    "build": 58,
+    "verifiedAt": "2026-12-19T02:07:24.692812+00:00",
+    "note": "Available in the same TestFlight groups. A failed NC report refresh now clearly says the saved copy remains visible. Report preservation, retry and return navigation passed the focused iPhone check. Broader accessibility remains separate."
   },
-  "latestUpdate": "Beta 57 is ready in TestFlight! Questions saved from reports have clearer labels, and your library stays simpler when you have one plan. Existing notes and question source details passed iPhone simulator checks. The pending App Store review is unchanged.",
+  "latestUpdate": "Beta 58 is ready in TestFlight! When a North Carolina report can’t refresh, Carelight makes it clearer that you’re still reading the saved copy. Your report and its capture date stay on screen. The pending App Store review is unchanged; Georgia and Android remain paused.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -2466,5 +2466,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "558bbd17917fc346901f778ebc643e195c4af524f5541c803c9bc3c7b6a8ca7c"
+  "revision": "11eddaadef36f54bbe7b6f9c3d74fe349eb6fb437c433f24a36713b7d999e86d"
 }
