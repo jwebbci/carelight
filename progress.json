@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-19T02:08:15.716987+00:00",
-  "headline": "A clearer update is ready in TestFlight.",
+  "updatedAt": "2026-12-19T04:23:31.638080+00:00",
+  "headline": "Your history brief is easier to explore.",
   "activeState": "NC",
   "nextStates": [],
   "lastState": "NY",
   "latestBeta": {
     "version": "1.2.0",
-    "build": 58,
-    "verifiedAt": "2026-12-19T02:07:24.692812+00:00",
-    "note": "Available in the same TestFlight groups. A failed NC report refresh now clearly says the saved copy remains visible. Report preservation, retry and return navigation passed the focused iPhone check. Broader accessibility remains separate."
+    "build": 59,
+    "verifiedAt": "2026-12-19T04:19:56.515310+00:00",
+    "note": "Available in the same TestFlight groups. Open an overview topic on its own page with the provider, report counts, source context and question together. The iPhone opening, Back and question checks passed; broader accessibility and parent feedback remain separate."
   },
-  "latestUpdate": "Beta 58 is ready in TestFlight! When a North Carolina report can’t refresh, Carelight makes it clearer that you’re still reading the saved copy. Your report and its capture date stay on screen. The pending App Store review is unchanged; Georgia and Android remain paused.",
+  "latestUpdate": "Beta 59 is ready in TestFlight! Tap a topic in “Read this for me” to open its findings, supporting reports and question in one place. Back returns you to your brief. Saved data is preserved. The App Store review is unchanged; Georgia and Android remain paused.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -28,7 +28,7 @@
       "name": "North Carolina",
       "status": "available",
       "completed": 6,
-      "scope": "North Carolina is available in TestFlight 56. Source records, automatic update recovery, iPhone report flows and beta access are verified within the published coverage limits.",
+      "scope": "North Carolina is available in TestFlight 59. Source records, automatic update recovery, iPhone report flows and beta access are verified within the published coverage limits.",
       "note": "The captured directory has 5,070 listings, plus two retained histories. The baseline contained 43,935 saved reports. Some refreshes need source review; their saved histories remain. Missing information never means a clean inspection.",
       "tracks": [
         {
@@ -63,11 +63,11 @@
           "key": "release",
           "label": "TestFlight release",
           "status": "verified",
-          "detail": "TestFlight56 is available in the existing groups with clearer reports and question-first visit plans. Public54 is uploaded/VALID only; pending public38 stays unchanged.",
+          "detail": "TestFlight59 is available in the existing groups with focused history-topic pages and preserved source/question context. Public54 is uploaded/VALID only; pending public38 stays unchanged.",
           "nextAction": "Keep usable beta improvements coming while preserving the pending public submission and existing testers."
         }
       ],
-      "workingOn": "Normal monitoring continues. Report readability and question-first visit plans are available in TestFlight56; parent-focused iPhone polish continues.",
+      "workingOn": "Normal monitoring continues. Focused history-topic pages and source-linked questions are available in TestFlight59; parent-focused iPhone polish continues.",
       "partialMilestones": [],
       "verifiedMilestones": [
         0,
@@ -2466,5 +2466,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "11eddaadef36f54bbe7b6f9c3d74fe349eb6fb437c433f24a36713b7d999e86d"
+  "revision": "553d981c67c66d37c9a477b3670d1047b7544bf78466c08e124996fbf2fded2b"
 }
