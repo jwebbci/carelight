@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-19T20:34:58.359046+00:00",
+  "updatedAt": "2026-12-19T21:01:59.588914+00:00",
   "headline": "Start with the records.",
   "activeState": "NC",
   "nextStates": [],
   "lastState": "NY",
   "latestBeta": {
     "version": "1.2.0",
-    "build": 71,
-    "verifiedAt": "2026-12-19T20:34:58.359046+00:00",
-    "note": "Build 71 is available in the same TestFlight groups. Provider details stack clearly when larger accessibility text is used. All beta tools remain unlocked."
+    "build": 72,
+    "verifiedAt": "2026-12-19T21:01:59.588914+00:00",
+    "note": "Build 72 is available in the same TestFlight groups. The visit-preparation button gives larger text more room. All beta tools remain unlocked."
   },
-  "latestUpdate": "Build 71 is ready in TestFlight. License details and report counts are easier to read with larger text. Your records and tester access are preserved. All beta tools remain unlocked, and App Store review is unchanged. Georgia and Android remain paused.",
+  "latestUpdate": "Build 72 is ready in TestFlight. Prepare for your visit now gives larger text the full card width and still opens your visit plan. Your records and tester access are preserved. Beta tools remain unlocked and App Store review is unchanged. Georgia and Android remain paused.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -63,7 +63,7 @@
           "key": "release",
           "label": "TestFlight release",
           "status": "verified",
-          "detail": "Build 71 is verified available in the existing TestFlight groups. This UX update does not expand the stated source coverage.",
+          "detail": "Build 72 is verified available in the existing TestFlight groups. This UX update does not expand the stated source coverage.",
           "nextAction": "Keep the accepted milestone and act on new evidence; broader device and accessibility observations remain separate."
         }
       ],
@@ -118,7 +118,7 @@
           "key": "release",
           "label": "TestFlight release",
           "status": "verified",
-          "detail": "Build 71 is verified available in the existing TestFlight groups. This UX update does not expand the stated source coverage.",
+          "detail": "Build 72 is verified available in the existing TestFlight groups. This UX update does not expand the stated source coverage.",
           "nextAction": "Keep the accepted milestone and act on new evidence; broader device and accessibility observations remain separate."
         }
       ],
@@ -173,7 +173,7 @@
           "key": "release",
           "label": "TestFlight release",
           "status": "verified",
-          "detail": "Build 71 is verified available in the existing TestFlight groups. This UX update does not expand the stated source coverage.",
+          "detail": "Build 72 is verified available in the existing TestFlight groups. This UX update does not expand the stated source coverage.",
           "nextAction": "Keep the accepted milestone and act on new evidence; broader device and accessibility observations remain separate."
         }
       ],
@@ -228,7 +228,7 @@
           "key": "release",
           "label": "TestFlight release",
           "status": "verified",
-          "detail": "Build 71 is verified available in the existing TestFlight groups. This UX update does not expand the stated source coverage.",
+          "detail": "Build 72 is verified available in the existing TestFlight groups. This UX update does not expand the stated source coverage.",
           "nextAction": "Keep the accepted milestone and act on new evidence; broader device and accessibility observations remain separate."
         }
       ],
@@ -283,7 +283,7 @@
           "key": "release",
           "label": "TestFlight release",
           "status": "verified",
-          "detail": "Build 71 is verified available in the existing TestFlight groups. This UX update does not expand the stated source coverage.",
+          "detail": "Build 72 is verified available in the existing TestFlight groups. This UX update does not expand the stated source coverage.",
           "nextAction": "Keep the accepted milestone and act on new evidence; broader device and accessibility observations remain separate."
         }
       ],
@@ -2466,5 +2466,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "f9abcc3a6bb665e1a4e0f908e8965fca4a252f40059bb7f0ce3ef630a551fa27"
+  "revision": "2569b9b1c694c8f0d43e7d0cf2bc2758ffdc6e0e807cb3cfb0823fcfc8ecc17f"
 }
