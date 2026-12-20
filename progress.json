@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T14:51:26.462450+00:00",
+  "updatedAt": "2026-12-20T15:45:56.858248+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -31,14 +31,14 @@
       "status": "active",
       "completed": 0,
       "scope": "Georgia source integration in progress. Not available in the app.",
-      "note": "The saved 17-report center capture is preserved. Work has resumed on the five-report home-provider draft. Statewide collection, integration and release remain unfinished.",
+      "note": "Report capture is verified on three providers: 24 reports across a center, a home and another center. This is sample validation; statewide collection, app integration and release remain unfinished.",
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "The earlier center capture matched 17 documents and 83 pages. Home-provider draft review has resumed; this is not a statewide baseline.",
-          "nextAction": "Validate the draft on the worker and run the reviewed five-report capture after fresh resource/source admission."
+          "detail": "Three checked providers, 24 reports and 124 pages. Selected reports match the website entries and original PDFs; no statewide baseline or app availability is claimed.",
+          "nextAction": "Use the measured capture limits for a broader provider group, preserving explicit gaps and source identity checks."
         },
         {
           "key": "api",
@@ -69,7 +69,7 @@
           "nextAction": "Begin when this state reaches the active work queue."
         }
       ],
-      "workingOn": "Review the preserved home-provider draft, then verify one bounded source capture before broader collection.",
+      "workingOn": "Extend the verified capture flow to broader, bounded provider groups.",
       "partialMilestones": [
         0
       ],
@@ -2468,5 +2468,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "83ad6195bb89f59e74a79dcab0190e1579cf6865ec78004dc1a6874b386e5997"
+  "revision": "31f818852e8c4843e1f4af400ff0fd88f9dfc162474517865839c87c48a2ffe4"
 }
