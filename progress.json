@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T16:49:55.387402+00:00",
+  "updatedAt": "2026-12-20T17:36:51.859632+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-20T14:51:26.462450+00:00",
     "note": "Build 86 is available in the same TestFlight groups. Search is clearer with larger text; coverage and report-format limits are unchanged."
   },
-  "latestUpdate": "Build 86 is available with clearer search at larger text sizes. Georgia work has resumed from the saved source preparation; Georgia is not available in the app yet. Android remains paused.",
+  "latestUpdate": "Build 86 remains available with clearer search at larger text sizes. Georgia source checks now cover six provider examples, with attempted visits kept separate from completed inspections. Georgia is not in the app yet. Android remains paused.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,14 +31,14 @@
       "status": "active",
       "completed": 0,
       "scope": "Georgia source integration in progress. Not available in the app.",
-      "note": "Completed-report parsing has been checked on five provider examples: 37 reports and 193 pages. One attempted visit still needs separate handling. These samples do not establish statewide coverage or app availability.",
+      "note": "Saved-original parsing and database checks now cover six provider examples: 45 completed reports and 244 pages. Attempted visits and unavailable documents stay separate. These samples do not establish statewide coverage or app availability.",
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "Both newly downloaded report groups now pass saved-original and database checks. Current and published names stay distinct; deferred results and missing printed times stay explicit.",
-          "nextAction": "Capture and verify the one unprocessed attempted-visit document before continuing broader collection."
+          "detail": "The next center’s eight reports now pass original-file, row-matching and database checks. A separate home profile has not been matched yet; it is not counted as closed or complete.",
+          "nextAction": "Find the unmatched home’s actual link through the state’s public search, then continue measured collection."
         },
         {
           "key": "api",
@@ -69,7 +69,7 @@
           "nextAction": "Begin when this state reaches the active work queue."
         }
       ],
-      "workingOn": "Verify attempted-visit records separately from completed inspections, then expand collection.",
+      "workingOn": "Expand verified collection while keeping unmatched providers, attempted visits and unavailable documents explicit.",
       "partialMilestones": [
         0
       ],
@@ -2468,5 +2468,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "07848fa39943bff68319cc8627fb9f5fc911ed120a1b866377690b890bcdd054"
+  "revision": "3ef562a0d06d4b79ccca3ac3597e84ff0ed8d956dc1773e3f14f1df090bfaf2a"
 }
