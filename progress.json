@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-20T03:51:56.100867+00:00",
+  "updatedAt": "2026-12-20T05:03:17.672057+00:00",
   "headline": "Start with the records.",
   "activeState": "SC",
   "nextStates": [],
   "lastState": "NY",
   "latestBeta": {
     "version": "1.2.0",
-    "build": 76,
-    "verifiedAt": "2026-12-20T03:51:56.100867+00:00",
-    "note": "Build 76 is available in the same TestFlight groups. South Carolina briefs show correction steps where the state publishes them, with a limited correction-form reader and links to the original pages. Beta tools remain unlocked."
+    "build": 77,
+    "verifiedAt": "2026-12-20T05:03:17.672057+00:00",
+    "note": "Build 77 is available in the same TestFlight groups. History briefs start with a shorter heading, and South Carolina’s published correction steps appear before general category explanation. Beta tools remain unlocked."
   },
-  "latestUpdate": "South Carolina’s clearer correction steps and limited report reader are now in TestFlight 76. Not every scanned, handwritten or checklist report can be read yet. Repeatable processing for more reports is still being connected. Georgia and Android remain paused.",
+  "latestUpdate": "Build 77 brings South Carolina’s published correction steps forward while keeping dates, severity and original reports. The scanned-report reader is still limited; more formats and repeatable processing remain in progress. Georgia and Android are paused.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -29,7 +29,7 @@
       "status": "available",
       "completed": 6,
       "scope": "South Carolina public provider profiles and linked reports.",
-      "note": "Available in build 76 with category summaries, published correction steps where provided and a limited correction-form reader. Some scanned formats still need the original report.",
+      "note": "Available in build 77 with category summaries, published correction steps where provided and a limited correction-form reader. Some scanned formats still need the original report.",
       "tracks": [
         {
           "key": "records",
@@ -56,15 +56,15 @@
           "key": "iphone",
           "label": "iPhone experience",
           "status": "verified",
-          "detail": "Normal and largest text checks passed for the new published-step display; the limited reader retains its original-page and saved-detail checks. Broader device and accessibility limits remain.",
-          "nextAction": "Use new parent feedback and support the remaining source formats without guessing."
+          "detail": "Changed reading order passes normal/largest component checks and the system-largest provider/history/Back flow with two accessibility audits. Broader device and VoiceOver limits remain.",
+          "nextAction": "Use new parent feedback and source-format evidence; retain the accepted UI milestone."
         },
         {
           "key": "release",
           "label": "TestFlight release",
           "status": "verified",
-          "detail": "Build 76 is verified available in the unchanged TestFlight groups. This update does not expand the stated state coverage.",
-          "nextAction": "Continue verified usable updates; preserve the current public App Store review."
+          "detail": "Build 77 is verified available in the unchanged TestFlight groups. State coverage has not expanded in this UX update.",
+          "nextAction": "Continue verified usable improvements while preserving the current public App Store review."
         }
       ],
       "workingOn": "",
@@ -2466,5 +2466,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "e1631e45455b1249073d72a8f2667cbeb05e875cc604d511b13c8f8f0e45a156"
+  "revision": "17a6f5467b2cd4813e5446a0567d52985ee474354d5cca46f9b9b13960030e84"
 }
