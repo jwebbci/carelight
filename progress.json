@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-20T13:39:23.833055+00:00",
+  "updatedAt": "2026-12-20T14:16:03.155166+00:00",
   "headline": "Start with the records.",
   "activeState": "SC",
   "nextStates": [],
   "lastState": "NY",
   "latestBeta": {
     "version": "1.2.0",
-    "build": 84,
-    "verifiedAt": "2026-12-20T13:39:23.833055+00:00",
-    "note": "Build 84 is available in the same TestFlight groups. Home visit-plan and follow-up descriptions are easier to read with larger text. Coverage and report-format limits are unchanged."
+    "build": 85,
+    "verifiedAt": "2026-12-20T14:16:03.155166+00:00",
+    "note": "Build 85 is available in the same TestFlight groups. Home’s care-circle heading and Add have more room at larger text sizes. Coverage and report-format limits are unchanged."
   },
-  "latestUpdate": "Build 84 is available: Home visit-plan and follow-up cards give larger text more room. Existing records, alerts, saved work and report-format limits remain unchanged. Georgia and Android stay paused.",
+  "latestUpdate": "Build 85 is available: Home’s care-circle heading and Add are easier to read with larger text. Records, alerts, saved work and report-format limits are unchanged. Georgia and Android stay paused.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -2466,5 +2466,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "e1b9ed49fbf6b3941608831477c9e95a0e08be49fe8f6685ee45ebad0c171e90"
+  "revision": "fd47bb525885c4de65ce5679729de0764380ff36856d9ed4d3b572cb3677ecad"
 }
