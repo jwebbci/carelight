@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T15:45:56.858248+00:00",
+  "updatedAt": "2026-12-20T16:10:19.257633+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -31,14 +31,14 @@
       "status": "active",
       "completed": 0,
       "scope": "Georgia source integration in progress. Not available in the app.",
-      "note": "Report capture is verified on three providers: 24 reports across a center, a home and another center. This is sample validation; statewide collection, app integration and release remain unfinished.",
+      "note": "Three providers have verified report capture. Two additional providers downloaded in single visits; their reports are being checked for published-name differences and report layouts. Statewide collection, app integration and release remain unfinished.",
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "Three checked providers, 24 reports and 124 pages. Selected reports match the website entries and original PDFs; no statewide baseline or app availability is claimed.",
-          "nextAction": "Use the measured capture limits for a broader provider group, preserving explicit gaps and source identity checks."
+          "detail": "Verified controls remain three providers, 24 reports and 124 pages. Additional originals are retained while name, report-type and correction details are checked.",
+          "nextAction": "Resolve the specific held report layouts from the saved PDFs, then continue broader collection."
         },
         {
           "key": "api",
@@ -69,7 +69,7 @@
           "nextAction": "Begin when this state reaches the active work queue."
         }
       ],
-      "workingOn": "Extend the verified capture flow to broader, bounded provider groups.",
+      "workingOn": "Verify additional published report formats using saved originals.",
       "partialMilestones": [
         0
       ],
@@ -2468,5 +2468,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "31f818852e8c4843e1f4af400ff0fd88f9dfc162474517865839c87c48a2ffe4"
+  "revision": "fa9c4871cf92ec3923532e735d0445d10fd7693aa939ce39965b6b9a4ae91d91"
 }
