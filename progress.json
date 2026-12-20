@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T23:09:06.881121+00:00",
+  "updatedAt": "2026-12-20T23:27:26.910257+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-20T14:51:26.462450+00:00",
     "note": "Build 86 is available in the same TestFlight groups. Search is clearer with larger text; coverage and report-format limits are unchanged."
   },
-  "latestUpdate": "Latest verified beta: build 86. Georgia samples now include 24 provider examples and 205 verified report documents. The latest provider’s records and a previously unselected report passed their checks. Missing assessments stay unknown. Wider collection continues; Georgia is not in the app yet. Android remains paused.",
+  "latestUpdate": "Latest verified beta: build 86. Georgia samples now include 25 provider examples and 214 verified report documents. Nine more documents passed their checks, with the state’s conditions kept in context. Wider collection continues; Georgia is not in the app yet. Android remains paused.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,14 +31,14 @@
       "status": "active",
       "completed": 0,
       "scope": "Georgia source integration in progress. Not available in the app.",
-      "note": "Verified samples now cover 24 provider examples, 205 report documents and 1,193 pages. Source conditions and missing assessments stay visible. These samples do not establish statewide coverage or app availability.",
+      "note": "Verified samples now cover 25 provider examples, 214 report documents and 1,238 pages. Source conditions and missing assessments stay visible. These samples do not establish statewide coverage or app availability.",
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "Eleven more documents and one previously unselected report are verified. The preceding provider’s nine observed records now reconcile, with its missing assessment section still marked unknown.",
-          "nextAction": "Continue collecting the next qualified providers and review actual report differences before adding Georgia to the app."
+          "detail": "The next provider’s nine report documents are verified. Their correction details keep the published wording and conditions, without implying that the provider had a clean inspection.",
+          "nextAction": "Continue qualified-provider collection and resolve actual report differences before app integration."
         },
         {
           "key": "api",
@@ -2468,5 +2468,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "7fcf2f1807cf26e1e968abf1df5b180df09dceee6a20c76deeac96867a385f35"
+  "revision": "72a96297954f37418053a9547d1d448851ed4787af4154a14e2490874c5b5af8"
 }
