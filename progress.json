@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T23:36:54.220091+00:00",
+  "updatedAt": "2026-12-20T23:52:15.729464+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-20T14:51:26.462450+00:00",
     "note": "Build 86 is available in the same TestFlight groups. Search is clearer with larger text; coverage and report-format limits are unchanged."
   },
-  "latestUpdate": "Latest verified beta: build 86. Georgia samples now include 26 provider examples and 221 verified report documents. Seven more documents passed their checks. Staff-reported conditions remain distinct from what inspectors observed. Wider collection continues; Georgia is not in the app yet. Android remains paused.",
+  "latestUpdate": "Latest verified beta: build 86. Georgia samples now include 29 provider examples and 242 verified report documents. Twenty-one more documents passed capture and storage checks. Reports without published assessments stay clearly unknown. Wider collection continues; Georgia is not in the app yet. Android remains paused.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,13 +31,13 @@
       "status": "active",
       "completed": 0,
       "scope": "Georgia source integration in progress. Not available in the app.",
-      "note": "Verified samples now cover 26 provider examples, 221 report documents and 1,284 pages. Source conditions and missing assessments stay visible. These samples do not establish statewide coverage or app availability.",
+      "note": "Verified samples now cover 29 provider examples, 242 report documents and 1,403 pages. Source conditions and missing assessments stay visible. These samples do not establish statewide coverage or app availability.",
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "Seven more report documents are verified. The summary data preserves when an inspector relied on staff statements or an activity was not observed.",
+          "detail": "Twenty-one more report documents passed capture and storage checks. Staff statements, observed corrections, unresolved findings and reports without published assessments remain distinct.",
           "nextAction": "Continue qualified-provider collection and review the actual source context before app integration."
         },
         {
@@ -2468,5 +2468,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "992dbc156de154b2a1071ae358a5d540012f4ff93239d722b7d346bcfb9f9960"
+  "revision": "1cedd69a4da5d7e787d246e03e12400f9825ee3555bcf446528fef76e0172836"
 }
