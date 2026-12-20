@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T22:33:12.939553+00:00",
+  "updatedAt": "2026-12-20T22:44:16.907293+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-20T14:51:26.462450+00:00",
     "note": "Build 86 is available in the same TestFlight groups. Search is clearer with larger text; coverage and report-format limits are unchanged."
   },
-  "latestUpdate": "Build 86 remains available. Georgia checks now cover 22 provider examples and 185 completed reports. Attempted visits with unavailable documents stay separate from completed inspections. We are continuing wider collection; Georgia is not in the app yet. Android remains paused.",
+  "latestUpdate": "Latest verified beta: build 86. Georgia samples now include 23 provider examples and 193 verified report documents. When an official report leaves out assessments, we keep the result unknown. Wider collection continues; Georgia is not in the app yet. Android remains paused.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,14 +31,14 @@
       "status": "active",
       "completed": 0,
       "scope": "Georgia source integration in progress. Not available in the app.",
-      "note": "Verified samples now cover 22 provider examples, 185 completed reports and 1,084 pages. Source conditions stay visible, and attempted visits are kept separate. These samples do not establish statewide coverage or app availability.",
+      "note": "Verified samples now cover 23 provider examples, 193 report documents and 1,119 pages. Source conditions and missing assessments stay visible. These samples do not establish statewide coverage or app availability.",
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "The next provider’s 11 completed reports now pass file and database checks. Wider collection continues after resolving the source-format differences; previously accepted records are preserved.",
-          "nextAction": "Continue the next qualified providers, review actual source differences and verify saved records before app integration."
+          "detail": "Eight more report documents passed their file and database checks. One complete official PDF has no assessment section, so its result stays unknown.",
+          "nextAction": "Review additional report formats and continue wider collection before adding Georgia to the app."
         },
         {
           "key": "api",
@@ -2468,5 +2468,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "dc66045705e9c47bc20787bf926b66c1f45afd387a0ac0d3f82c167f94be55ef"
+  "revision": "83b46c56799a6ac4916734412d8185d3410386de19936700a6481d6aad0a253d"
 }
