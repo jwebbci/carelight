@@ -1,16 +1,18 @@
 {
-  "updatedAt": "2026-12-20T14:16:03.155166+00:00",
+  "updatedAt": "2026-12-20T14:51:26.462450+00:00",
   "headline": "Start with the records.",
-  "activeState": "SC",
-  "nextStates": [],
+  "activeState": "GA",
+  "nextStates": [
+    "FL"
+  ],
   "lastState": "NY",
   "latestBeta": {
     "version": "1.2.0",
-    "build": 85,
-    "verifiedAt": "2026-12-20T14:16:03.155166+00:00",
-    "note": "Build 85 is available in the same TestFlight groups. Home’s care-circle heading and Add have more room at larger text sizes. Coverage and report-format limits are unchanged."
+    "build": 86,
+    "verifiedAt": "2026-12-20T14:51:26.462450+00:00",
+    "note": "Build 86 is available in the same TestFlight groups. Search is clearer with larger text; coverage and report-format limits are unchanged."
   },
-  "latestUpdate": "Build 85 is available: Home’s care-circle heading and Add are easier to read with larger text. Records, alerts, saved work and report-format limits are unchanged. Georgia and Android stay paused.",
+  "latestUpdate": "Build 86 is available with clearer search at larger text sizes. Georgia work has resumed from the saved source preparation; Georgia is not available in the app yet. Android remains paused.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -24,59 +26,102 @@
   "expansionNote": "State expansion is paused while we polish the iPhone experience. Georgia and Android remain paused.",
   "states": [
     {
-      "code": "SC",
-      "name": "South Carolina",
-      "status": "available",
-      "completed": 6,
-      "scope": "South Carolina public provider profiles and linked reports.",
-      "note": "Available in build 80 with categories, published correction steps where provided and a limited correction-form reader. Eligible summaries link directly to the original licensing report. Some scanned formats still need the original.",
+      "code": "GA",
+      "name": "Georgia",
+      "status": "active",
+      "completed": 0,
+      "scope": "Georgia source integration in progress. Not available in the app.",
+      "note": "The saved 17-report center capture is preserved. Work has resumed on the five-report home-provider draft. Statewide collection, integration and release remain unfinished.",
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "One saved checklist now passes the crossing-mark and printed-label checks using the server’s OCR. Inspection identity/date verification and broader report layouts remain unfinished. No new findings were published.",
-          "nextAction": "Verify inspection identity and date with the worker-supported reader before admitting checklist findings; keep originals and existing source checks."
+          "detail": "The earlier center capture matched 17 documents and 83 pages. Home-provider draft review has resumed; this is not a statewide baseline.",
+          "nextAction": "Validate the draft on the worker and run the reviewed five-report capture after fresh resource/source admission."
         },
         {
           "key": "api",
           "label": "App connection",
-          "status": "waiting",
-          "detail": "The current report connection remains available for the checked correction form. Further automatic processing awaits its existing setup approval.",
-          "nextAction": "Finish the prepared setup after the pending access decision, then verify the source-to-report cycle."
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
         },
         {
           "key": "freshness",
           "label": "Daily checks",
-          "status": "working",
-          "detail": "The existing daily-check service restarted successfully and stayed running during follow-up observation.",
-          "nextAction": "Continue monitoring real checks; the original startup failure was not reproduced."
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
         },
         {
           "key": "iphone",
           "label": "iPhone experience",
-          "status": "verified",
-          "detail": "Normal/largest focused original-report shortcut, correct PDF and Done return pass; complaint context and accurate empty coverage preserved. Six screenshots reviewed. Full scanned-checklist reading and broader accessibility remain unfinished.",
-          "nextAction": "Use new parent feedback and source-format evidence; retain accepted UI checks."
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
         },
         {
           "key": "release",
           "label": "TestFlight release",
-          "status": "verified",
-          "detail": "Build 80 is Apple Testing in the unchanged existing groups, with human notes independently verified.",
-          "nextAction": "Continue verified improvements while preserving the current public App Store submission."
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        }
+      ],
+      "workingOn": "Review the preserved home-provider draft, then verify one bounded source capture before broader collection.",
+      "partialMilestones": [
+        0
+      ],
+      "verifiedMilestones": []
+    },
+    {
+      "code": "FL",
+      "name": "Florida",
+      "status": "queued",
+      "completed": 0,
+      "scope": "Not available in Carelight yet.",
+      "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "tracks": [
+        {
+          "key": "records",
+          "label": "Source records",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "api",
+          "label": "App connection",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "freshness",
+          "label": "Daily checks",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "iphone",
+          "label": "iPhone experience",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "release",
+          "label": "TestFlight release",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
         }
       ],
       "workingOn": "",
       "partialMilestones": [],
-      "verifiedMilestones": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5
-      ]
+      "verifiedMilestones": []
     },
     {
       "code": "VA",
@@ -230,6 +275,61 @@
           "status": "verified",
           "detail": "Build 73 is verified available in the existing TestFlight groups. This UX update does not expand the stated source coverage.",
           "nextAction": "Keep the accepted milestone and act on new evidence; broader device and accessibility observations remain separate."
+        }
+      ],
+      "workingOn": "",
+      "partialMilestones": [],
+      "verifiedMilestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "code": "SC",
+      "name": "South Carolina",
+      "status": "available",
+      "completed": 6,
+      "scope": "South Carolina public provider profiles and linked reports.",
+      "note": "Available in build 80 with categories, published correction steps where provided and a limited correction-form reader. Eligible summaries link directly to the original licensing report. Some scanned formats still need the original.",
+      "tracks": [
+        {
+          "key": "records",
+          "label": "Source records",
+          "status": "working",
+          "detail": "One saved checklist now passes the crossing-mark and printed-label checks using the server’s OCR. Inspection identity/date verification and broader report layouts remain unfinished. No new findings were published.",
+          "nextAction": "Verify inspection identity and date with the worker-supported reader before admitting checklist findings; keep originals and existing source checks."
+        },
+        {
+          "key": "api",
+          "label": "App connection",
+          "status": "waiting",
+          "detail": "The current report connection remains available for the checked correction form. Further automatic processing awaits its existing setup approval.",
+          "nextAction": "Finish the prepared setup after the pending access decision, then verify the source-to-report cycle."
+        },
+        {
+          "key": "freshness",
+          "label": "Daily checks",
+          "status": "working",
+          "detail": "The existing daily-check service restarted successfully and stayed running during follow-up observation.",
+          "nextAction": "Continue monitoring real checks; the original startup failure was not reproduced."
+        },
+        {
+          "key": "iphone",
+          "label": "iPhone experience",
+          "status": "verified",
+          "detail": "Normal/largest focused original-report shortcut, correct PDF and Done return pass; complaint context and accurate empty coverage preserved. Six screenshots reviewed. Full scanned-checklist reading and broader accessibility remain unfinished.",
+          "nextAction": "Use new parent feedback and source-format evidence; retain accepted UI checks."
+        },
+        {
+          "key": "release",
+          "label": "TestFlight release",
+          "status": "verified",
+          "detail": "Build 80 is Apple Testing in the unchanged existing groups, with human notes independently verified.",
+          "nextAction": "Continue verified improvements while preserving the current public App Store submission."
         }
       ],
       "workingOn": "",
@@ -577,104 +677,6 @@
       ],
       "workingOn": "",
       "partialMilestones": [],
-      "verifiedMilestones": []
-    },
-    {
-      "code": "FL",
-      "name": "Florida",
-      "status": "queued",
-      "completed": 0,
-      "scope": "Not available in Carelight yet.",
-      "note": "Integration has not started. A source link alone does not mean this state is supported.",
-      "tracks": [
-        {
-          "key": "records",
-          "label": "Source records",
-          "status": "not_started",
-          "detail": "This work has not started for this state.",
-          "nextAction": "Begin when this state reaches the active work queue."
-        },
-        {
-          "key": "api",
-          "label": "App connection",
-          "status": "not_started",
-          "detail": "This work has not started for this state.",
-          "nextAction": "Begin when this state reaches the active work queue."
-        },
-        {
-          "key": "freshness",
-          "label": "Daily checks",
-          "status": "not_started",
-          "detail": "This work has not started for this state.",
-          "nextAction": "Begin when this state reaches the active work queue."
-        },
-        {
-          "key": "iphone",
-          "label": "iPhone experience",
-          "status": "not_started",
-          "detail": "This work has not started for this state.",
-          "nextAction": "Begin when this state reaches the active work queue."
-        },
-        {
-          "key": "release",
-          "label": "TestFlight release",
-          "status": "not_started",
-          "detail": "This work has not started for this state.",
-          "nextAction": "Begin when this state reaches the active work queue."
-        }
-      ],
-      "workingOn": "",
-      "partialMilestones": [],
-      "verifiedMilestones": []
-    },
-    {
-      "code": "GA",
-      "name": "Georgia",
-      "status": "paused",
-      "completed": 0,
-      "scope": "Georgia preparation can proceed alongside North Carolina. Not available in the app.",
-      "note": "The public directory and a 17-report public-site capture are verified. Integration is paused while North Carolina and app usability take priority. Georgia is not available in the app.",
-      "tracks": [
-        {
-          "key": "records",
-          "label": "Source records",
-          "status": "waiting",
-          "detail": "Approved isolated browser setup and the 22-report replay passed. The first bounded public-site capture is being prepared.",
-          "nextAction": "Keep the verified work; resume only after renewed owner direction."
-        },
-        {
-          "key": "api",
-          "label": "App connection",
-          "status": "not_started",
-          "detail": "This work has not started for this state.",
-          "nextAction": "Begin when this state reaches the active work queue."
-        },
-        {
-          "key": "freshness",
-          "label": "Daily checks",
-          "status": "not_started",
-          "detail": "This work has not started for this state.",
-          "nextAction": "Begin when this state reaches the active work queue."
-        },
-        {
-          "key": "iphone",
-          "label": "iPhone experience",
-          "status": "not_started",
-          "detail": "This work has not started for this state.",
-          "nextAction": "Begin when this state reaches the active work queue."
-        },
-        {
-          "key": "release",
-          "label": "TestFlight release",
-          "status": "not_started",
-          "detail": "This work has not started for this state.",
-          "nextAction": "Begin when this state reaches the active work queue."
-        }
-      ],
-      "workingOn": "Paused by owner direction; retained source and capture work is preserved.",
-      "partialMilestones": [
-        0
-      ],
       "verifiedMilestones": []
     },
     {
@@ -2466,5 +2468,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "fd47bb525885c4de65ce5679729de0764380ff36856d9ed4d3b572cb3677ecad"
+  "revision": "83ad6195bb89f59e74a79dcab0190e1579cf6865ec78004dc1a6874b386e5997"
 }
