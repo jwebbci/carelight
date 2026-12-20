@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T01:26:19.245525+00:00",
+  "updatedAt": "2026-12-20T02:54:11.284197+00:00",
   "headline": "Start with the records.",
   "activeState": "SC",
   "nextStates": [],
@@ -10,7 +10,7 @@
     "verifiedAt": "2026-12-19T23:45:19.746805+00:00",
     "note": "Build 75 is available in the same TestFlight groups. South Carolina briefs explain their category-only scope, and North Carolina’s Annual Comp Full label has a short explanation. Beta tools remain unlocked."
   },
-  "latestUpdate": "We’re improving South Carolina’s “Read this for me.” The new reader can recover the actual correction details in one checked report. Other report formats still need work, and this improvement is not in TestFlight yet. Build75 remains available; your saved information and pending App Store review are unchanged. Georgia and Android are paused.",
+  "latestUpdate": "South Carolina’s report reader now serves the actual correction details from one checked report, and the iPhone client can use them. We’re connecting repeatable processing for more reports; handwritten and checklist formats still need work. This reader is not in TestFlight yet—build 75 remains available. Georgia and Android are paused.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -29,21 +29,21 @@
       "status": "available",
       "completed": 6,
       "scope": "South Carolina public provider profiles and linked reports.",
-      "note": "Launch scope accepted after the full 2,363-profile refresh. PDF-only edits are not monitored. Sustained automatic operation and a genuine SC-change phone opening remain unobserved.",
+      "note": "Available in build 75 with category summaries. A new correction-detail reader is being connected: one checked report is served by the service and accepted by the iPhone client, but the reader has not been released to TestFlight.",
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "Existing records and original PDFs remain available. The new reader recovered actual correction details from one checked scan; handwritten forms and checklist reports need more support.",
-          "nextAction": "Verify those report formats, then connect the details to the app. This improvement is not released yet."
+          "detail": "Existing category records remain available. Actual correction rows were recovered and checked in one report; handwritten and checklist forms remain incomplete.",
+          "nextAction": "Process additional supported reports and resolve the observed form differences without guessing missing findings."
         },
         {
           "key": "api",
           "label": "App connection",
-          "status": "verified",
-          "detail": "The existing app connection remains available. A separate guarded cache for new report details is prepared but not connected to the app yet.",
-          "nextAction": "Retain the accepted milestone and act on new evidence; see Daily checks for the current blocker."
+          "status": "working",
+          "detail": "The new correction-detail service passed its live connection check for one report. Existing record summaries are preserved.",
+          "nextAction": "Complete the repeatable worker-processing and publication connection for additional reports."
         },
         {
           "key": "freshness",
@@ -2466,5 +2466,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "6ffde96e8b95ff094a20b4e73afb6a43251d4058231d0052778e77bdd4ddb012"
+  "revision": "66dbcb7c8d312bc3c0aaf4ec371856dec3a3022691e30238ee5b79aba566923f"
 }
