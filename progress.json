@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T20:59:25.711527+00:00",
+  "updatedAt": "2026-12-20T21:19:05.771626+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-20T14:51:26.462450+00:00",
     "note": "Build 86 is available in the same TestFlight groups. Search is clearer with larger text; coverage and report-format limits are unchanged."
   },
-  "latestUpdate": "Build 86 remains available. Georgia checks now cover 17 provider examples and 125 completed reports. Broader collection continues, with additional published report formats still being verified. Georgia is not in the app yet. Android remains paused.",
+  "latestUpdate": "Build 86 remains available. Georgia checks now cover 19 provider examples and 145 completed reports. Broader collection continues, with additional published report formats still being verified. Georgia is not in the app yet. Android remains paused.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,14 +31,14 @@
       "status": "active",
       "completed": 0,
       "scope": "Georgia source integration in progress. Not available in the app.",
-      "note": "Original-file, report-row and database checks now cover 17 provider examples: 125 completed reports and 706 pages. Missing subsection numbers and important correction qualifications stay visible in the verified data. These samples do not establish statewide coverage or app availability.",
+      "note": "Original-file, report-row and database checks now cover 19 provider examples: 145 completed reports and 830 pages. Base-rule corrections, subsection corrections and earlier-visit references stay distinct; important source qualifications are preserved. These samples do not establish statewide coverage or app availability.",
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "Sixteen more saved reports pass their original-file and database checks. Collection continues with the remaining providers, keeping unprocessed source rows separate from accepted records.",
-          "nextAction": "Continue the next provider group and verify newly encountered published report types before inclusion."
+          "detail": "Twenty more saved reports pass their original-file and database checks. Collection continues with the prepared provider group, keeping unprocessed source rows separate from accepted records.",
+          "nextAction": "Verify the next saved-report formats, then finish the remaining provider group and its database checks."
         },
         {
           "key": "api",
@@ -2468,5 +2468,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "d8e6f653cb69d0fa90ce8a0ffa17d44945aa6062f416a13dff1879c19c33032d"
+  "revision": "bd03bdbe18ab96418590916fc68ad9c6e795ef47c8d121b8d6820062839ceba2"
 }
