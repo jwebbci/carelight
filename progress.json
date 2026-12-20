@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-20T07:38:52.866867+00:00",
+  "updatedAt": "2026-12-20T09:04:35.918562+00:00",
   "headline": "Start with the records.",
   "activeState": "SC",
   "nextStates": [],
   "lastState": "NY",
   "latestBeta": {
     "version": "1.2.0",
-    "build": 78,
-    "verifiedAt": "2026-12-20T05:47:27.029217+00:00",
-    "note": "Build 78 is available in the same TestFlight groups. South Carolina now explains when readable details are unavailable, separately from connection problems. Originals and saved details remain accessible; beta tools stay unlocked."
+    "build": 79,
+    "verifiedAt": "2026-12-20T09:04:35.918562+00:00",
+    "note": "Build 79 is available in the same TestFlight groups. South Carolina summaries now offer a direct original-report shortcut and clearer wording about missing full findings. Beta tools remain unlocked."
   },
-  "latestUpdate": "South Carolina’s offline scanner now reads the three checklist column labels on the server in one saved report, without needing the Mac. Inspection identity and date checks remain open, so no new findings were published. Build 78 remains available; Georgia and Android stay paused.",
+  "latestUpdate": "Build 79 is available in TestFlight: South Carolina original reports are easier to reach from summaries, with complaint context preserved. Full scanned-checklist reading remains unfinished; Georgia and Android stay paused.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -29,7 +29,7 @@
       "status": "available",
       "completed": 6,
       "scope": "South Carolina public provider profiles and linked reports.",
-      "note": "Available in build 78 with categories, published correction steps where provided and a limited correction-form reader. Some scanned formats still need the original report.",
+      "note": "Available in build 79 with categories, published correction steps where provided and a limited correction-form reader. Eligible summaries link directly to the original licensing report. Some scanned formats still need the original.",
       "tracks": [
         {
           "key": "records",
@@ -56,14 +56,14 @@
           "key": "iphone",
           "label": "iPhone experience",
           "status": "verified",
-          "detail": "Unavailable-versus-failed notices, original PDF return and cooldown pass normal/largest component checks. Six screenshots reviewed; broader accessibility and scanned-format limits remain.",
+          "detail": "Normal/largest focused original-report shortcut, correct PDF and Done return pass; complaint context and accurate empty coverage preserved. Six screenshots reviewed. Full scanned-checklist reading and broader accessibility remain unfinished.",
           "nextAction": "Use new parent feedback and source-format evidence; retain accepted UI checks."
         },
         {
           "key": "release",
           "label": "TestFlight release",
           "status": "verified",
-          "detail": "Build 78 is verified available in the unchanged TestFlight groups. State coverage has not expanded.",
+          "detail": "Build 79 is Apple Testing in the unchanged existing groups, with human notes independently verified.",
           "nextAction": "Continue verified improvements while preserving the current public App Store submission."
         }
       ],
@@ -2466,5 +2466,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "f01e25d7f5b27b776dece7bc5cb30dbf39ea61f07412d4cfd740cb71e10a9579"
+  "revision": "9bd7a6153a56eb2dbbdef1e0acab28ad1cd1d6f72995f82a8dc9aacd5e9ef987"
 }
