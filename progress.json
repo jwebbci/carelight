@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T21:19:05.771626+00:00",
+  "updatedAt": "2026-12-20T21:49:54.924080+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-20T14:51:26.462450+00:00",
     "note": "Build 86 is available in the same TestFlight groups. Search is clearer with larger text; coverage and report-format limits are unchanged."
   },
-  "latestUpdate": "Build 86 remains available. Georgia checks now cover 19 provider examples and 145 completed reports. Broader collection continues, with additional published report formats still being verified. Georgia is not in the app yet. Android remains paused.",
+  "latestUpdate": "Build 86 remains available. Georgia checks now cover 21 provider examples and 162 completed reports. An eight-provider sample passed its combined checks. We are checking additional published report labels before including those records. Georgia is not in the app yet. Android remains paused.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,14 +31,14 @@
       "status": "active",
       "completed": 0,
       "scope": "Georgia source integration in progress. Not available in the app.",
-      "note": "Original-file, report-row and database checks now cover 19 provider examples: 145 completed reports and 830 pages. Base-rule corrections, subsection corrections and earlier-visit references stay distinct; important source qualifications are preserved. These samples do not establish statewide coverage or app availability.",
+      "note": "Verified samples now cover 21 provider examples, 162 completed reports and 942 pages. Important source qualifications and missing explanations remain explicit. Other published records still need verification; these samples do not establish statewide coverage or app availability.",
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "Twenty more saved reports pass their original-file and database checks. Collection continues with the prepared provider group, keeping unprocessed source rows separate from accepted records.",
-          "nextAction": "Verify the next saved-report formats, then finish the remaining provider group and its database checks."
+          "detail": "All 67 selected reports from the eight-provider sample pass their combined file and database checks. Twelve other completed records use six additional labels and are next for original-report verification.",
+          "nextAction": "Read the original reports for those additional labels, verify how they should be represented, then continue wider collection."
         },
         {
           "key": "api",
@@ -2468,5 +2468,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "bd03bdbe18ab96418590916fc68ad9c6e795ef47c8d121b8d6820062839ceba2"
+  "revision": "62d4c78bee400b2f5753c0225576323dca462fdc254392ffa960e80f60297738"
 }
