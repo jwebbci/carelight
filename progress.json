@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T23:27:26.910257+00:00",
+  "updatedAt": "2026-12-20T23:36:54.220091+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-20T14:51:26.462450+00:00",
     "note": "Build 86 is available in the same TestFlight groups. Search is clearer with larger text; coverage and report-format limits are unchanged."
   },
-  "latestUpdate": "Latest verified beta: build 86. Georgia samples now include 25 provider examples and 214 verified report documents. Nine more documents passed their checks, with the state’s conditions kept in context. Wider collection continues; Georgia is not in the app yet. Android remains paused.",
+  "latestUpdate": "Latest verified beta: build 86. Georgia samples now include 26 provider examples and 221 verified report documents. Seven more documents passed their checks. Staff-reported conditions remain distinct from what inspectors observed. Wider collection continues; Georgia is not in the app yet. Android remains paused.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,14 +31,14 @@
       "status": "active",
       "completed": 0,
       "scope": "Georgia source integration in progress. Not available in the app.",
-      "note": "Verified samples now cover 25 provider examples, 214 report documents and 1,238 pages. Source conditions and missing assessments stay visible. These samples do not establish statewide coverage or app availability.",
+      "note": "Verified samples now cover 26 provider examples, 221 report documents and 1,284 pages. Source conditions and missing assessments stay visible. These samples do not establish statewide coverage or app availability.",
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "The next provider’s nine report documents are verified. Their correction details keep the published wording and conditions, without implying that the provider had a clean inspection.",
-          "nextAction": "Continue qualified-provider collection and resolve actual report differences before app integration."
+          "detail": "Seven more report documents are verified. The summary data preserves when an inspector relied on staff statements or an activity was not observed.",
+          "nextAction": "Continue qualified-provider collection and review the actual source context before app integration."
         },
         {
           "key": "api",
@@ -2468,5 +2468,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "72a96297954f37418053a9547d1d448851ed4787af4154a14e2490874c5b5af8"
+  "revision": "992dbc156de154b2a1071ae358a5d540012f4ff93239d722b7d346bcfb9f9960"
 }
