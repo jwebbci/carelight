@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T18:13:52.287569+00:00",
+  "updatedAt": "2026-12-20T18:33:38.027622+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-20T14:51:26.462450+00:00",
     "note": "Build 86 is available in the same TestFlight groups. Search is clearer with larger text; coverage and report-format limits are unchanged."
   },
-  "latestUpdate": "Build 86 remains available. Georgia provider matching now preserves license numbers separately from the state website’s internal profile numbers. Six more original reports are saved for verification; Georgia is not in the app yet. Android remains paused.",
+  "latestUpdate": "Build 86 remains available. Georgia checks now cover seven provider examples and 51 completed reports. The newest home reports keep earlier-visit references separate from actual inspection records. Georgia is not in the app yet. Android remains paused.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,14 +31,14 @@
       "status": "active",
       "completed": 0,
       "scope": "Georgia source integration in progress. Not available in the app.",
-      "note": "Saved-original parsing and database checks now cover six provider examples: 45 completed reports and 244 pages. Attempted visits and unavailable documents stay separate. These samples do not establish statewide coverage or app availability.",
+      "note": "Saved-original parsing and database checks now cover seven provider examples: 51 completed reports and 287 pages. Attempted visits and printed references to earlier visits stay separate. These samples do not establish statewide coverage or app availability.",
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "The previously unmatched home now has a verified state profile link. Its six original reports are saved; their correction and report-format details still need verification.",
-          "nextAction": "Verify the six saved home reports against their listings and source text, then continue collection."
+          "detail": "The previously unmatched home’s six reports now pass original-file, listing and database checks. The state’s “Prior Visits” dates remain references, not extra inspection records.",
+          "nextAction": "Expand verified collection using the tested report limits and exact provider identities."
         },
         {
           "key": "api",
@@ -69,7 +69,7 @@
           "nextAction": "Begin when this state reaches the active work queue."
         }
       ],
-      "workingOn": "Check the next saved report group while preserving exact provider identities and clear gaps.",
+      "workingOn": "Move from sample histories into broader verified collection, keeping incomplete records and coverage limits visible.",
       "partialMilestones": [
         0
       ],
@@ -2468,5 +2468,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "52634c4a562ac534ece9f482a423bc4a10b37ad2ef6490aa476d9194b3fe0f32"
+  "revision": "5fe410c6c40b697a2e5d149f5c842736f758670be7b60ae2f6f311f7a3420231"
 }
