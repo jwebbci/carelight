@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T05:47:27.029217+00:00",
+  "updatedAt": "2026-12-20T06:15:34.611500+00:00",
   "headline": "Start with the records.",
   "activeState": "SC",
   "nextStates": [],
@@ -10,7 +10,7 @@
     "verifiedAt": "2026-12-20T05:47:27.029217+00:00",
     "note": "Build 78 is available in the same TestFlight groups. South Carolina now explains when readable details are unavailable, separately from connection problems. Originals and saved details remain accessible; beta tools stay unlocked."
   },
-  "latestUpdate": "Build 78 makes South Carolina report availability clearer. It keeps original reports and saved details within reach. More scanned formats and repeatable processing are still in progress. Georgia and Android remain paused.",
+  "latestUpdate": "Offline work on South Carolina’s scanned checklists identified two reviewed mark candidates in one saved report. Automatic row placement and handwritten dates still need verification; no new findings were published. Build 78 remains available, and Georgia and Android stay paused.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -35,15 +35,15 @@
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "Existing category records remain available. Actual correction rows were recovered and checked in one report; handwritten and checklist forms remain incomplete.",
-          "nextAction": "Process additional supported reports and resolve the observed form differences without guessing missing findings."
+          "detail": "An offline checklist experiment found two reviewed N-mark candidates in one report. Row placement and handwritten dates remain unverified; no new findings were published. Existing summaries and limited correction-form details remain available.",
+          "nextAction": "Verify automatic table and row placement, preserving all uncertain and date/identity checks."
         },
         {
           "key": "api",
           "label": "App connection",
-          "status": "working",
-          "detail": "The new correction-detail service passed its live connection check for one report. Existing record summaries are preserved.",
-          "nextAction": "Complete the repeatable worker-processing and publication connection for additional reports."
+          "status": "waiting",
+          "detail": "The current report connection remains available for the checked correction form. Further automatic processing awaits its existing setup approval.",
+          "nextAction": "Finish the prepared setup after the pending access decision, then verify the source-to-report cycle."
         },
         {
           "key": "freshness",
@@ -2466,5 +2466,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "30ed1ba280d3d7f7a3e240f654d56ccdbcd359b0dc8275e54564a3c5b0a794b5"
+  "revision": "5d2e592f09ddc5ef90a22fe4c8e83b01ac58c9df22eca5ed970fd6d4f8051907"
 }
