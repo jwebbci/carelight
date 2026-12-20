@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-20T09:04:35.918562+00:00",
+  "updatedAt": "2026-12-20T09:47:09.147957+00:00",
   "headline": "Start with the records.",
   "activeState": "SC",
   "nextStates": [],
   "lastState": "NY",
   "latestBeta": {
     "version": "1.2.0",
-    "build": 79,
-    "verifiedAt": "2026-12-20T09:04:35.918562+00:00",
-    "note": "Build 79 is available in the same TestFlight groups. South Carolina summaries now offer a direct original-report shortcut and clearer wording about missing full findings. Beta tools remain unlocked."
+    "build": 80,
+    "verifiedAt": "2026-12-20T09:47:09.147957+00:00",
+    "note": "Build 80 is available in the same TestFlight groups. Updates now label the state-listed date and detection time separately, with an explanation for changes to existing records. Coverage and beta access are unchanged."
   },
-  "latestUpdate": "Build 79 is available in TestFlight: South Carolina original reports are easier to reach from summaries, with complaint context preserved. Full scanned-checklist reading remains unfinished; Georgia and Android stay paused.",
+  "latestUpdate": "Build 80 is available: the Updates inbox separates the state-listed date from detection time and explains changes to existing reports. Future amended phone alerts also label the record date. Coverage and scanned-report limits are unchanged; Georgia and Android stay paused.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -29,7 +29,7 @@
       "status": "available",
       "completed": 6,
       "scope": "South Carolina public provider profiles and linked reports.",
-      "note": "Available in build 79 with categories, published correction steps where provided and a limited correction-form reader. Eligible summaries link directly to the original licensing report. Some scanned formats still need the original.",
+      "note": "Available in build 80 with categories, published correction steps where provided and a limited correction-form reader. Eligible summaries link directly to the original licensing report. Some scanned formats still need the original.",
       "tracks": [
         {
           "key": "records",
@@ -63,7 +63,7 @@
           "key": "release",
           "label": "TestFlight release",
           "status": "verified",
-          "detail": "Build 79 is Apple Testing in the unchanged existing groups, with human notes independently verified.",
+          "detail": "Build 80 is Apple Testing in the unchanged existing groups, with human notes independently verified.",
           "nextAction": "Continue verified improvements while preserving the current public App Store submission."
         }
       ],
@@ -2466,5 +2466,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "9bd7a6153a56eb2dbbdef1e0acab28ad1cd1d6f72995f82a8dc9aacd5e9ef987"
+  "revision": "b7f74da48e5b8c00aaa71e33f74fc4d6dcbd70420d490406223eca35d70a379d"
 }
