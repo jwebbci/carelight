@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T22:44:16.907293+00:00",
+  "updatedAt": "2026-12-20T23:09:06.881121+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-20T14:51:26.462450+00:00",
     "note": "Build 86 is available in the same TestFlight groups. Search is clearer with larger text; coverage and report-format limits are unchanged."
   },
-  "latestUpdate": "Latest verified beta: build 86. Georgia samples now include 23 provider examples and 193 verified report documents. When an official report leaves out assessments, we keep the result unknown. Wider collection continues; Georgia is not in the app yet. Android remains paused.",
+  "latestUpdate": "Latest verified beta: build 86. Georgia samples now include 24 provider examples and 205 verified report documents. The latest provider’s records and a previously unselected report passed their checks. Missing assessments stay unknown. Wider collection continues; Georgia is not in the app yet. Android remains paused.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,14 +31,14 @@
       "status": "active",
       "completed": 0,
       "scope": "Georgia source integration in progress. Not available in the app.",
-      "note": "Verified samples now cover 23 provider examples, 193 report documents and 1,119 pages. Source conditions and missing assessments stay visible. These samples do not establish statewide coverage or app availability.",
+      "note": "Verified samples now cover 24 provider examples, 205 report documents and 1,193 pages. Source conditions and missing assessments stay visible. These samples do not establish statewide coverage or app availability.",
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "Eight more report documents passed their file and database checks. One complete official PDF has no assessment section, so its result stays unknown.",
-          "nextAction": "Review additional report formats and continue wider collection before adding Georgia to the app."
+          "detail": "Eleven more documents and one previously unselected report are verified. The preceding provider’s nine observed records now reconcile, with its missing assessment section still marked unknown.",
+          "nextAction": "Continue collecting the next qualified providers and review actual report differences before adding Georgia to the app."
         },
         {
           "key": "api",
@@ -2468,5 +2468,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "83b46c56799a6ac4916734412d8185d3410386de19936700a6481d6aad0a253d"
+  "revision": "7fcf2f1807cf26e1e968abf1df5b180df09dceee6a20c76deeac96867a385f35"
 }
