@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T06:44:52.432614+00:00",
+  "updatedAt": "2026-12-20T07:16:26.042013+00:00",
   "headline": "Start with the records.",
   "activeState": "SC",
   "nextStates": [],
@@ -10,7 +10,7 @@
     "verifiedAt": "2026-12-20T05:47:27.029217+00:00",
     "note": "Build 78 is available in the same TestFlight groups. South Carolina now explains when readable details are unavailable, separately from connection problems. Originals and saved details remain accessible; beta tools stay unlocked."
   },
-  "latestUpdate": "South Carolina’s offline scanning prototype now locates three checklist rows automatically in one saved report. The combined reader still misses a reviewed mark, so no new findings were published. Build 78 remains available; Georgia and Android stay paused.",
+  "latestUpdate": "South Carolina’s offline checklist reader now recovers the reviewed marks in one saved report, including a check that crosses a column divider. Dates and column meanings still need verification; no new findings were published. Build 78 remains available; Georgia and Android stay paused.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -35,8 +35,8 @@
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "The offline prototype locates three checklist rows without hand-selected positions in one saved report. It still misses one reviewed mark; dates and column meanings remain unverified. No new findings were published.",
-          "nextAction": "Fix the mark’s reading area before publication, retaining date, identity and column-label checks."
+          "detail": "The offline reader now traces a check across a printed divider and recovers the reviewed marks in one saved report, including four small image-shift checks. Dates and column meanings remain unverified. No new findings were published.",
+          "nextAction": "Verify the printed column labels and inspection identity before admitting checklist findings; preserve the original reports and existing source checks."
         },
         {
           "key": "api",
@@ -2466,5 +2466,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "287d7ce1085c405657a382580babc37605fc6c489e3d24da2e39f6b2994e027a"
+  "revision": "31929ca3397efaa660478051a691b12dab66bac488bda408fbe2f3bcbaa0a5d3"
 }
