@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-20T12:48:12.703891+00:00",
+  "updatedAt": "2026-12-20T13:13:46.317050+00:00",
   "headline": "Start with the records.",
   "activeState": "SC",
   "nextStates": [],
   "lastState": "NY",
   "latestBeta": {
     "version": "1.2.0",
-    "build": 82,
-    "verifiedAt": "2026-12-20T12:48:12.703891+00:00",
-    "note": "Build 82 is available in the same TestFlight groups. Supported South Carolina correction-form evidence removes repeated requested-work text while keeping source dates and correction context. Report-format limits and coverage are unchanged."
+    "build": 83,
+    "verifiedAt": "2026-12-20T13:13:46.317050+00:00",
+    "note": "Build 83 is available in the same TestFlight groups. Home update messages have more room at accessibility text sizes. Coverage and report-format limits are unchanged."
   },
-  "latestUpdate": "Build 82 is available: supported South Carolina correction-form evidence is easier to read, with duplicate work text removed. Some handwritten reports and checklists still need the original report. Coverage is unchanged; Georgia and Android remain paused.",
+  "latestUpdate": "Build 83 is available: Home update messages are easier to read with larger text. Existing records, alerts, coverage and scanned-report limits remain unchanged. Georgia and Android stay paused.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -2466,5 +2466,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "eb42d05f074e48816f424f75f6d7560734cabeb9612099790749b2c423620f49"
+  "revision": "4f4b93cd8665539fe738f68a27fb96b3bad6e2484e369f9fbcd0422b9eed0da6"
 }
