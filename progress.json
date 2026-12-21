@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T21:21:50.762591+00:00",
+  "updatedAt": "2026-12-21T21:36:12.247637+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-20T14:51:26.462450+00:00",
     "note": "Build 86 is available in the same TestFlight groups. Search is clearer with larger text; coverage and report-format limits are unchanged."
   },
-  "latestUpdate": "We verified four more Georgia reports and checked that each of their 75 entries points to the right page in testing. Georgia is still in development.",
+  "latestUpdate": "We verified six more Georgia reports and checked 120 page references. A date mentioned in advice stays separate from the inspection date. Georgia is still in development.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,20 +31,20 @@
       "status": "active",
       "completed": 1,
       "scope": "Official source verified. Georgia is still in development and isn’t available in the app yet.",
-      "note": "We’ve matched reports for 195 of Georgia’s 4,080 listed licenses. Some histories are incomplete.",
+      "note": "We’ve matched reports for 196 of Georgia’s 4,080 listed licenses. Some histories are incomplete.",
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "We matched 1,413 reports to their original files and state listings. The 47 attempted visits are listed separately.",
+          "detail": "We matched 1,419 reports to their original files and state listings. The 47 attempted visits are listed separately.",
           "nextAction": "Check more providers and keep incomplete visits separate from verified reports."
         },
         {
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "We checked results and page numbers for 23,838 entries across 1,413 reports from 195 Georgia providers.",
+          "detail": "We checked results and page numbers for 23,958 entries across 1,419 reports from 196 Georgia providers.",
           "nextAction": "Check more daycare histories and verify that parents can open the right state profile on iPhone."
         },
         {
@@ -2470,5 +2470,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "c7ddead65d641432c0812b3c8a5e845bd8630103e261d0a5aa59bb9413711b8b"
+  "revision": "d9dbb2b209f9e5ff86de82b7fefeeb647b97d5af2113bf54d8191cb8537bfdc5"
 }
