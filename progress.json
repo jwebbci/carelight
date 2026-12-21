@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T14:41:44.511520+00:00",
+  "updatedAt": "2026-12-21T14:47:44.951085+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-20T14:51:26.462450+00:00",
     "note": "Build 86 is available in the same TestFlight groups. Search is clearer with larger text; coverage and report-format limits are unchanged."
   },
-  "latestUpdate": "In testing, we matched 1,112 Georgia reports to the right provider and visit. We're checking the other 51 before showing links to parents.",
+  "latestUpdate": "We verified 33 more Georgia report links. In our sample, 1,145 of 1,163 reports now point to the right provider and visit in testing.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -37,8 +37,8 @@
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "We matched all 1,163 reports in this sample to their original files. We still need to verify 51 links across 20 providers.",
-          "nextAction": "Check the missing links against Georgia’s public listings for 17 centers and 3 licensed homes."
+          "detail": "18 links still need verification. We've matched all 1,163 reports to their original files.",
+          "nextAction": "Check Georgia’s listings for the remaining 11 centers and 3 licensed homes in this sample."
         },
         {
           "key": "api",
@@ -2470,5 +2470,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "7247e1abc56fcda8a5b153f1a3e0a7db0aecd5f2cf9ba63a8a085eb500163812"
+  "revision": "53ca8fa26544d5c0b479226acce7e10a01473f1e900f4934dd58748b9e028156"
 }
