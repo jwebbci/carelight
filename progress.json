@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T16:26:21.278269+00:00",
+  "updatedAt": "2026-12-21T16:47:23.115240+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-20T14:51:26.462450+00:00",
     "note": "Build 86 is available in the same TestFlight groups. Search is clearer with larger text; coverage and report-format limits are unchanged."
   },
-  "latestUpdate": "We verified eight more Georgia reports and one attempted visit. Georgia is still in development.",
+  "latestUpdate": "We checked 150 assessment entries across eight Georgia reports from two licensed homes. Georgia is still in development.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,21 +31,21 @@
       "status": "active",
       "completed": 1,
       "scope": "Official source verified. Georgia is still in development and isn’t available in the app yet.",
-      "note": "We’ve matched reports for 158 of Georgia’s 4,080 listed licenses. Some histories are incomplete.",
+      "note": "We’ve matched reports for 160 of Georgia’s 4,080 listed licenses. Some histories are incomplete.",
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "We matched 1,197 reports to their original files and state listings. The 37 attempted visits are listed separately.",
+          "detail": "We matched 1,205 reports to their original files and state listings. The 37 attempted visits are listed separately.",
           "nextAction": "Check more providers and review correction details that are hard to match to a specific rule."
         },
         {
           "key": "api",
           "label": "App connection",
-          "status": "not_started",
-          "detail": "This work has not started for this state.",
-          "nextAction": "Begin when this state reaches the active work queue."
+          "status": "working",
+          "detail": "In testing, all 150 entries matched the state results and page numbers in eight reports.",
+          "nextAction": "Verify more report formats before making these summaries available."
         },
         {
           "key": "freshness",
@@ -57,9 +57,9 @@
         {
           "key": "iphone",
           "label": "iPhone experience",
-          "status": "not_started",
-          "detail": "This work has not started for this state.",
-          "nextAction": "Begin when this state reaches the active work queue."
+          "status": "working",
+          "detail": "The iPhone preview now points to pages in the state report. We still need to check how it reads on screen.",
+          "nextAction": "Try the new assessment guide with large text and confirm the original report is easy to find."
         },
         {
           "key": "release",
@@ -2470,5 +2470,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "778195b117609f85e5751700fa47313d7055c11aed1eb9e763cc7cfa8c1a13c5"
+  "revision": "ac0900d3326574758f279f4367a26f312cbe7556575823149d24335efb9365e3"
 }
