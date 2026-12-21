@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T17:31:30.036079+00:00",
+  "updatedAt": "2026-12-21T18:09:41.932816+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-20T14:51:26.462450+00:00",
     "note": "Build 86 is available in the same TestFlight groups. Search is clearer with larger text; coverage and report-format limits are unchanged."
   },
-  "latestUpdate": "We matched another 14 Georgia reports to the original documents. We’re still checking incomplete histories before Georgia opens in the app.",
+  "latestUpdate": "We’ve matched 1,251 Georgia reports and tested a shortcut to inspection results with larger text in an offline iPhone preview. Georgia isn’t in the app yet.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,20 +31,20 @@
       "status": "active",
       "completed": 1,
       "scope": "Official source verified. Georgia is still in development and isn’t available in the app yet.",
-      "note": "We’ve matched reports for 166 of Georgia’s 4,080 listed licenses. Some histories are incomplete.",
+      "note": "We’ve matched reports for 167 of Georgia’s 4,080 listed licenses. Some histories are incomplete.",
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "We matched 1,244 reports to their original files and state listings. The 38 attempted visits are listed separately.",
+          "detail": "We matched 1,251 reports to their original files and state listings. The 38 attempted visits are listed separately.",
           "nextAction": "Check more providers and keep incomplete visits separate from verified reports."
         },
         {
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "We checked the results and page numbers of 926 entries across 47 reports from eight Georgia providers.",
+          "detail": "We checked the results and page numbers of 1,057 entries across 54 reports from nine Georgia providers.",
           "nextAction": "Verify more report formats before making these summaries available."
         },
         {
@@ -58,8 +58,8 @@
           "key": "iphone",
           "label": "iPhone experience",
           "status": "working",
-          "detail": "The offline iPhone preview passed checks for page references, attempted visits and getting back to the history.",
-          "nextAction": "Check that parents can reach each finding and return to the right report with larger text."
+          "detail": "In the offline iPhone preview, we tested jumping to Results and opening and closing the profile preview with larger text.",
+          "nextAction": "Check VoiceOver and opening the real state profile."
         },
         {
           "key": "release",
@@ -2470,5 +2470,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "649803d28720d31499113d9979f422faa966c98ccd466d05858d698da3ab5a30"
+  "revision": "fd548929cfe2460f1a5e3b748c5f697a7614f79564f3d5a40adf9b3d2373a441"
 }
