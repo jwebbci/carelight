@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T02:47:43.928521+00:00",
+  "updatedAt": "2026-12-21T02:53:54.164034+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-20T14:51:26.462450+00:00",
     "note": "Build 86 is available in the same TestFlight groups. Search is clearer with larger text; coverage and report-format limits are unchanged."
   },
-  "latestUpdate": "We’ve now checked 410 Georgia reports across 48 providers. We’re still testing Georgia records before they appear in the app.",
+  "latestUpdate": "We’ve now checked 416 Georgia reports across 49 providers. We’re still testing Georgia records before they appear in the app.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,13 +31,13 @@
       "status": "active",
       "completed": 1,
       "scope": "Official source verified. Georgia report preparation is underway; not available in the app.",
-      "note": "We checked 2,304 pages together and kept five attempted visits separate from completed inspections. This sample covers 48 of the 4,080 licenses on the state list.",
+      "note": "We checked 410 reports together and six more separately. This sample covers 49 of the 4,080 licenses on the state list.",
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "We checked all 410 reports for duplicates. An attempted visit without a report has no inspection result.",
+          "detail": "We kept six attempted visits separate from completed inspections. A missing document tells us nothing about whether a provider passed.",
           "nextAction": "Check the next group of providers and investigate listings that look identical without guessing which report belongs to which visit."
         },
         {
@@ -2470,5 +2470,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "e872b2f46cfc5acfbba1c6e7fb3736516c67567ad22d15356c63bee2b837b382"
+  "revision": "4f1723714b5e2fefc9e3efcd01b7b118899a82ca1d1fdd4845a93b93c039dcf4"
 }
