@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T13:47:20.765482+00:00",
+  "updatedAt": "2026-12-21T14:03:14.601842+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-20T14:51:26.462450+00:00",
     "note": "Build 86 is available in the same TestFlight groups. Search is clearer with larger text; coverage and report-format limits are unchanged."
   },
-  "latestUpdate": "We checked 12 Georgia reports against fresh copies. The findings matched, and we could confirm when we retrieved each report. Georgia is still in testing.",
+  "latestUpdate": "We matched 140 Georgia reports to their original files. We’ve now verified when we retrieved 1,032 of the 1,163 reports in our sample. Georgia is still in testing.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -37,8 +37,8 @@
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "35 attempted visits are separate from the report count. We still need to confirm when 271 reports were retrieved.",
-          "nextAction": "Check how Georgia describes past corrections and keep records with different license numbers separate."
+          "detail": "131 reports still need a verified retrieval date. We count 35 attempted visits separately from inspections.",
+          "nextAction": "Match the remaining reports to the right licenses and verify when we retrieved each one."
         },
         {
           "key": "api",
@@ -69,7 +69,7 @@
           "nextAction": "Begin when this state reaches the active work queue."
         }
       ],
-      "workingOn": "Make it easy to find a visit on Georgia’s website without mistaking a past correction for a clean inspection.",
+      "workingOn": "Checking that a change in how we read a correction date won’t look like a new finding.",
       "partialMilestones": [
         1
       ],
@@ -2470,5 +2470,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "1b5f3689ff6b59f1e84ee936f97dd5ab22b00d060f0d20a44abb1dcf76f3d87f"
+  "revision": "1247e51923bb4316884dc6dcb0591a9439a1ac983d3a35070bc5536a8f8af5ed"
 }
