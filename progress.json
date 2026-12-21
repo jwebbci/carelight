@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T13:26:57.726937+00:00",
+  "updatedAt": "2026-12-21T13:33:26.870761+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-20T14:51:26.462450+00:00",
     "note": "Build 86 is available in the same TestFlight groups. Search is clearer with larger text; coverage and report-format limits are unchanged."
   },
-  "latestUpdate": "We matched 1,150 Georgia reports to their original files. Two more providers now have a report for every visit on their state list. Georgia is still in testing.",
+  "latestUpdate": "We matched 1,157 Georgia reports to their original files. We also checked that dates mentioned in a report won’t count as extra inspections. Georgia is still in testing.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,7 +31,7 @@
       "status": "active",
       "completed": 1,
       "scope": "Official source verified. Georgia is still in development and isn’t available in the app yet.",
-      "note": "We’ve checked reports for 148 of Georgia’s 4,080 listed licenses. Some histories are incomplete.",
+      "note": "We’ve checked reports for 149 of Georgia’s 4,080 listed licenses. Some histories are incomplete.",
       "tracks": [
         {
           "key": "records",
@@ -2470,5 +2470,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "235f0757801f1e2b99a7d7ba984fde52354feb7899cd30fb6cc2942639766216"
+  "revision": "ed4c00c2a5ec2b5465dfbc8facc1f57df37e24c6b4ce171796cc97c461509dfc"
 }
