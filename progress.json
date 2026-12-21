@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T12:59:37.900645+00:00",
+  "updatedAt": "2026-12-21T13:13:22.327164+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-20T14:51:26.462450+00:00",
     "note": "Build 86 is available in the same TestFlight groups. Search is clearer with larger text; coverage and report-format limits are unchanged."
   },
-  "latestUpdate": "We matched 1,114 Georgia reports to their originals. In an iPhone simulator, we checked that parents could find the license, visit date and arrival time for both a center and a home.",
+  "latestUpdate": "We matched 1,140 Georgia reports to their originals. We also checked that when a report mentions a past correction, our records preserve the current finding.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,7 +31,7 @@
       "status": "active",
       "completed": 1,
       "scope": "Official source verified. Georgia is still in development and isn’t available in the app yet.",
-      "note": "We’ve checked reports for 141 of Georgia’s 4,080 listed licenses. Some histories are incomplete.",
+      "note": "We’ve checked reports for 146 of Georgia’s 4,080 listed licenses. Some histories are incomplete.",
       "tracks": [
         {
           "key": "records",
@@ -2470,5 +2470,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "aad897cbd5c3c9a790d42d58bc165e77093cca6ff30d65339cb6c452314c0204"
+  "revision": "b1aebd9861c02005b885bb3350697884f1542fc3eeda1389a0749b2e6a4d844f"
 }
