@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T14:29:22.980947+00:00",
+  "updatedAt": "2026-12-21T14:41:44.511520+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-20T14:51:26.462450+00:00",
     "note": "Build 86 is available in the same TestFlight groups. Search is clearer with larger text; coverage and report-format limits are unchanged."
   },
-  "latestUpdate": "We’ve confirmed when we retrieved all 1,163 Georgia reports in our sample. We also caught seven files that listed a different license and kept them out of those providers’ histories.",
+  "latestUpdate": "In testing, we matched 1,112 Georgia reports to the right provider and visit. We're checking the other 51 before showing links to parents.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -37,8 +37,8 @@
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "The sample covers 150 licenses. We list 35 attempted visits separately from the 1,163 reports.",
-          "nextAction": "Check that each report points parents to the right provider and visit on Georgia’s website."
+          "detail": "We matched all 1,163 reports in this sample to their original files. We still need to verify 51 links across 20 providers.",
+          "nextAction": "Check the missing links against Georgia’s public listings for 17 centers and 3 licensed homes."
         },
         {
           "key": "api",
@@ -69,7 +69,7 @@
           "nextAction": "Begin when this state reaches the active work queue."
         }
       ],
-      "workingOn": "Making sure each report belongs to the right daycare before we expand beyond the sample.",
+      "workingOn": "Checking that the visit you choose matches the report you’ll find on Georgia’s website.",
       "partialMilestones": [
         1
       ],
@@ -2470,5 +2470,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "b011b3ba43fd60662218836d1fb273c42336a239f8953262b9f5efdbed31d28c"
+  "revision": "7247e1abc56fcda8a5b153f1a3e0a7db0aecd5f2cf9ba63a8a085eb500163812"
 }
