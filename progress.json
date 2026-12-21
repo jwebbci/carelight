@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T12:17:40.867382+00:00",
+  "updatedAt": "2026-12-21T12:45:45.242507+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-20T14:51:26.462450+00:00",
     "note": "Build 86 is available in the same TestFlight groups. Search is clearer with larger text; coverage and report-format limits are unchanged."
   },
-  "latestUpdate": "We matched 1,098 Georgia reports to original files in testing. We also tested how the iPhone screen separates attempted visits from inspections.",
+  "latestUpdate": "We matched 1,108 Georgia reports to their original files. In testing, Carelight found all ten reports for two centers and rejected links tied to the wrong license.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,14 +31,14 @@
       "status": "active",
       "completed": 1,
       "scope": "Official source verified. Georgia is still in development and isn’t available in the app yet.",
-      "note": "We’ve checked reports for 138 of Georgia’s 4,080 listed licenses. Some histories are incomplete.",
+      "note": "We’ve checked reports for 140 of Georgia’s 4,080 listed licenses. Some histories are incomplete.",
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
           "detail": "34 attempted visits are separate from the report count. We still need to confirm when 283 reports were retrieved.",
-          "nextAction": "Review reports with unfamiliar wording and check the next group of providers."
+          "nextAction": "Check how Georgia describes past corrections and keep records with different license numbers separate."
         },
         {
           "key": "api",
@@ -2470,5 +2470,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "167043079112872f5789325e19efc49050fe5c5632ade3778ca0c4904ed8de97"
+  "revision": "42aeab687a3d739b44ba3ca06b77c8613dde37f5ebc7ca65916e5ebf4ba10106"
 }
