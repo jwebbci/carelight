@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T19:12:10.852111+00:00",
+  "updatedAt": "2026-12-21T19:24:23.413651+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-20T14:51:26.462450+00:00",
     "note": "Build 86 is available in the same TestFlight groups. Search is clearer with larger text; coverage and report-format limits are unchanged."
   },
-  "latestUpdate": "We verified 20 more Georgia reports and checked that repeated dates in a report don’t count as extra visits. Georgia is still in testing.",
+  "latestUpdate": "We checked how Carelight matches each of 1,330 saved Georgia reports to the right daycare and visit. Georgia is still in testing.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -44,8 +44,8 @@
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "We checked the results and page numbers of 2,565 entries across 133 reports from 21 Georgia providers.",
-          "nextAction": "Check that the saved histories still open correctly when brought together."
+          "detail": "We checked results and page numbers for 22,346 entries across 1,330 reports from 179 Georgia providers.",
+          "nextAction": "Check more daycare histories and verify that parents can open the right state profile on iPhone."
         },
         {
           "key": "freshness",
@@ -2470,5 +2470,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "1c3e25298ec3a5bb607c80be5b94c1db535824264283c0999e354d6c107a89d6"
+  "revision": "10a081c7e693d71af79faae0740c83788e51ec0191505748d58e3ffa8ae6c64f"
 }
