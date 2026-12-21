@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T00:26:11.581607+00:00",
+  "updatedAt": "2026-12-21T00:32:39.028683+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-20T14:51:26.462450+00:00",
     "note": "Build 86 is available in the same TestFlight groups. Search is clearer with larger text; coverage and report-format limits are unchanged."
   },
-  "latestUpdate": "Latest verified beta: build 86. Georgia samples now include 33 provider examples and 280 verified report documents. Twenty-seven more documents passed report and storage checks. Unselected records, missing assessments and different-license source records remain explicit. Georgia is not in the app yet. Android remains paused.",
+  "latestUpdate": "Latest verified beta: build 86. Georgia samples now include 34 provider examples and 287 verified report documents. Thirty-four more documents passed report and storage checks. All 16 providers in this batch have saved captures; remaining interpretation and uncollected source rows stay explicit. Georgia is not in the app yet. Android remains paused.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,14 +31,14 @@
       "status": "active",
       "completed": 0,
       "scope": "Georgia source integration in progress. Not available in the app.",
-      "note": "Verified samples now cover 33 provider examples, 280 report documents and 1,593 pages. Some visible rows remain unselected; different-license documents remain unresolved and were not imported into the requested daycare’s history. Samples do not establish complete histories, statewide coverage or app availability.",
+      "note": "Verified samples now cover 34 provider examples, 287 report documents and 1,631 pages. Some source rows remain unselected or pending interpretation; different-license documents remain separate and unresolved. Samples do not establish complete histories, statewide coverage or app availability.",
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "Twenty-seven more documents passed report and storage checks. Closure dates, correction conditions, unknown assessments and unselected source rows stay explicit.",
-          "nextAction": "Continue qualified-provider collection and review the actual source context before app integration."
+          "detail": "Thirty-four more documents passed report and storage checks. All original providers in this batch have saved captures; remaining report formats are grouped for one implementation pass.",
+          "nextAction": "Apply and verify the grouped report-format changes, preserving identity holds and source-row gaps."
         },
         {
           "key": "api",
@@ -2468,5 +2468,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "16ec644390ec28dd0e94b116459660951b7fdec9d9e1e02eb5b1ea76b735bb98"
+  "revision": "3b5de8e8984148ad4df986ce68cf340bc94f30beac4a82e51f71b6720b9c2a01"
 }
