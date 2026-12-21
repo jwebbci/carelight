@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T18:53:11.565472+00:00",
+  "updatedAt": "2026-12-21T19:12:10.852111+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-20T14:51:26.462450+00:00",
     "note": "Build 86 is available in the same TestFlight groups. Search is clearer with larger text; coverage and report-format limits are unchanged."
   },
-  "latestUpdate": "We checked that two attempted visits at the same Georgia daycare stay separate from its eight inspection reports. Georgia is still in testing.",
+  "latestUpdate": "We verified 20 more Georgia reports and checked that repeated dates in a report don’t count as extra visits. Georgia is still in testing.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,21 +31,21 @@
       "status": "active",
       "completed": 1,
       "scope": "Official source verified. Georgia is still in development and isn’t available in the app yet.",
-      "note": "We’ve matched reports for 176 of Georgia’s 4,080 listed licenses. Some histories are incomplete.",
+      "note": "We’ve matched reports for 179 of Georgia’s 4,080 listed licenses. Some histories are incomplete.",
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "We matched 1,310 reports to their original files and state listings. The 43 attempted visits are listed separately.",
+          "detail": "We matched 1,330 reports to their original files and state listings. The 46 attempted visits are listed separately.",
           "nextAction": "Check more providers and keep incomplete visits separate from verified reports."
         },
         {
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "We checked the results and page numbers of 2,191 entries across 113 reports from 18 Georgia providers.",
-          "nextAction": "Verify more report formats before making these summaries available."
+          "detail": "We checked the results and page numbers of 2,565 entries across 133 reports from 21 Georgia providers.",
+          "nextAction": "Check that the saved histories still open correctly when brought together."
         },
         {
           "key": "freshness",
@@ -2470,5 +2470,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "1048559f77f9497685bf75064babac0d56b063a5c39e9e5706ea976acfef358b"
+  "revision": "1c3e25298ec3a5bb607c80be5b94c1db535824264283c0999e354d6c107a89d6"
 }
