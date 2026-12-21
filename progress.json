@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T00:32:39.028683+00:00",
+  "updatedAt": "2026-12-21T01:19:31.579401+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-20T14:51:26.462450+00:00",
     "note": "Build 86 is available in the same TestFlight groups. Search is clearer with larger text; coverage and report-format limits are unchanged."
   },
-  "latestUpdate": "Latest verified beta: build 86. Georgia samples now include 34 provider examples and 287 verified report documents. Thirty-four more documents passed report and storage checks. All 16 providers in this batch have saved captures; remaining interpretation and uncollected source rows stay explicit. Georgia is not in the app yet. Android remains paused.",
+  "latestUpdate": "Georgia’s official source is verified—the first of six launch milestones. The verified sample now has 37 provider examples and 322 report documents, with explicit identity and attempted-visit limits. Georgia is not in the app yet. Latest verified beta: build 86.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -29,16 +29,16 @@
       "code": "GA",
       "name": "Georgia",
       "status": "active",
-      "completed": 0,
-      "scope": "Georgia source integration in progress. Not available in the app.",
-      "note": "Verified samples now cover 34 provider examples, 287 report documents and 1,631 pages. Some source rows remain unselected or pending interpretation; different-license documents remain separate and unresolved. Samples do not establish complete histories, statewide coverage or app availability.",
+      "completed": 1,
+      "scope": "Official source verified. Georgia report preparation is underway; not available in the app.",
+      "note": "Verified samples cover 37 provider examples, 322 report documents and 1,810 pages. Different-license records and attempted visits remain separate. These samples do not establish complete histories or statewide app coverage.",
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "Thirty-four more documents passed report and storage checks. All original providers in this batch have saved captures; remaining report formats are grouped for one implementation pass.",
-          "nextAction": "Apply and verify the grouped report-format changes, preserving identity holds and source-row gaps."
+          "detail": "Eight additional saved originals now pass report and saved-record checks. Two attempted visits remain to be observed; seven different-license records stay separate.",
+          "nextAction": "Check the two attempted visits, then reconcile the changed sample without counting attempts as completed inspections."
         },
         {
           "key": "api",
@@ -69,11 +69,13 @@
           "nextAction": "Begin when this state reaches the active work queue."
         }
       ],
-      "workingOn": "Broaden verified Georgia collection, keeping incomplete records and coverage limits visible.",
+      "workingOn": "Prepare faithful Georgia records and reports, keeping missing details and source limits visible.",
       "partialMilestones": [
-        0
+        1
       ],
-      "verifiedMilestones": []
+      "verifiedMilestones": [
+        0
+      ]
     },
     {
       "code": "FL",
@@ -2468,5 +2470,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "3b5de8e8984148ad4df986ce68cf340bc94f30beac4a82e51f71b6720b9c2a01"
+  "revision": "68f2f737e1c021832a2b8fbc30285b924bc8223d8ffb55fa561c9fdc1246e48d"
 }
