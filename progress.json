@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T10:40:02.010838+00:00",
+  "updatedAt": "2026-12-21T10:49:24.666840+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-20T14:51:26.462450+00:00",
     "note": "Build 86 is available in the same TestFlight groups. Search is clearer with larger text; coverage and report-format limits are unchanged."
   },
-  "latestUpdate": "We’ve checked 1,066 reports from 132 Georgia providers. Georgia is still in testing.",
+  "latestUpdate": "We opened all 1,066 saved Georgia reports in our test sample. We’ll download 283 again because their original retrieval dates couldn’t be verified.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -37,8 +37,8 @@
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "We kept 30 attempted visits separate from completed inspections. We also left out records we couldn’t confidently match to a provider.",
-          "nextAction": "Match the next group of reports to the right provider and visit. Keep attempted visits separate from completed inspections."
+          "detail": "We verified retrieval times for 783 of the 1,066 reports. The other 283 have only a test date. The report count excludes 30 attempted visits.",
+          "nextAction": "Check the next 16 providers and revisit the 34 providers whose histories need updated retrieval dates."
         },
         {
           "key": "api",
@@ -69,7 +69,7 @@
           "nextAction": "Begin when this state reaches the active work queue."
         }
       ],
-      "workingOn": "Verify Georgia report lists and keep earlier corrections separate from current findings.",
+      "workingOn": "Match each report to the right provider and verify when it was retrieved.",
       "partialMilestones": [
         1
       ],
@@ -2470,5 +2470,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "03fdd6794b02f2f0e69a34184c2b1ac974b5986e59401267fe6bf2bf8140c1cb"
+  "revision": "fb1f1f83921f5313e5f7641ba94697babcd4997497194d97e71b19933fdfd910"
 }
