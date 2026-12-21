@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T04:10:50.656345+00:00",
+  "updatedAt": "2026-12-21T04:24:22.790290+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-20T14:51:26.462450+00:00",
     "note": "Build 86 is available in the same TestFlight groups. Search is clearer with larger text; coverage and report-format limits are unchanged."
   },
-  "latestUpdate": "We’ve checked 551 Georgia reports from 65 providers so far. One history is partial. Georgia is still in development.",
+  "latestUpdate": "Georgia testing now covers 569 reports from 68 providers, including one partial history. Georgia is still in development.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,13 +31,13 @@
       "status": "active",
       "completed": 1,
       "scope": "Official source verified. Georgia report preparation is underway; not available in the app.",
-      "note": "We checked 471 reports together from 55 providers and 80 separately from 10 more providers. One of those histories is partial. Georgia lists 4,080 licenses.",
+      "note": "We checked 565 reports together from 67 providers and four more from one partial history. Georgia lists 4,080 licenses.",
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "One follow-up has three pages but no findings section. We keep the document and mark its outcome as unknown.",
+          "detail": "We kept seven attempted visits separate from inspections. One had no accessible report, so we left its outcome unknown.",
           "nextAction": "Match the next group of reports to the right provider and visit. Keep attempted visits separate from completed inspections."
         },
         {
@@ -2470,5 +2470,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "c801221259684846fa6af9c1b9a3d32c58763efc8a31309d7617f393043e0382"
+  "revision": "94e712ed418835a1a40bbca9c9127a21fb9ce4050ebc942895848a7f91fbf213"
 }
