@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T02:24:09.721548+00:00",
+  "updatedAt": "2026-12-21T02:31:01.911366+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-20T14:51:26.462450+00:00",
     "note": "Build 86 is available in the same TestFlight groups. Search is clearer with larger text; coverage and report-format limits are unchanged."
   },
-  "latestUpdate": "We’ve now checked 380 Georgia reports across 43 providers. We’re still testing Georgia records before they appear in the app.",
+  "latestUpdate": "We’ve now checked 388 Georgia reports across 45 providers. We’re still testing Georgia records before they appear in the app.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,13 +31,13 @@
       "status": "active",
       "completed": 1,
       "scope": "Official source verified. Georgia report preparation is underway; not available in the app.",
-      "note": "We checked 322 documents from 37 providers together and another 58 from six providers separately. These samples do not establish statewide coverage.",
+      "note": "We checked 322 documents from 37 providers together and another 66 from eight providers separately. These samples do not establish statewide coverage.",
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "All seven reports for the latest provider matched the state listings. We also checked that a correction from an earlier visit is described as an earlier correction.",
+          "detail": "We checked 12 correction notes against the state reports, including notes that continue on the next page.",
           "nextAction": "Check the next group of providers and investigate listings that look identical without guessing which report belongs to which visit."
         },
         {
@@ -2470,5 +2470,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "8aa24800179b008e5381e2d3ea1a1602ef55a99971be87c0f0eac753e2367fa3"
+  "revision": "1657279828f0f6eef6ed3eef98eec08ecdd1ec4204eddae1b5f8e1c1168418fa"
 }
