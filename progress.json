@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T03:33:23.157295+00:00",
+  "updatedAt": "2026-12-21T03:39:16.742900+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -31,13 +31,13 @@
       "status": "active",
       "completed": 1,
       "scope": "Official source verified. Georgia report preparation is underway; not available in the app.",
-      "note": "We checked 450 reports together from 53 providers. Eleven more reports passed separately, bringing the sample to 55 of Georgia’s 4,080 licenses. One history is partial.",
+      "note": "We checked 471 reports together from 55 providers. Four more reports passed separately from a 56th provider whose history is partial. Georgia lists 4,080 licenses.",
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "We verified that a licensing study also involved an incident investigation by checking the printed report. A visit type alone doesn’t tell us what inspectors found.",
+          "detail": "We confirmed that two reports listed at the same time were separate records. When a document has no findings section, we leave the result unknown.",
           "nextAction": "Match the next group of reports to the right provider and visit. Keep attempted visits separate from completed inspections."
         },
         {
@@ -2470,5 +2470,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "4734d7107b66d44d774d559373069599affb70f076812e6eb6be431b07cf6e51"
+  "revision": "2d40d8195aaaa2dc52707adddeafd456510e9e16c59cdb922e232f08ab927c38"
 }
