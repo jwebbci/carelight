@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T03:54:28.835042+00:00",
+  "updatedAt": "2026-12-21T04:02:55.405276+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-20T14:51:26.462450+00:00",
     "note": "Build 86 is available in the same TestFlight groups. Search is clearer with larger text; coverage and report-format limits are unchanged."
   },
-  "latestUpdate": "We’ve checked 507 Georgia reports from 60 providers so far. One history is partial. Georgia is still in development.",
+  "latestUpdate": "We’ve checked 526 Georgia reports from 62 providers so far. One history is partial. Georgia is still in development.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,13 +31,13 @@
       "status": "active",
       "completed": 1,
       "scope": "Official source verified. Georgia report preparation is underway; not available in the app.",
-      "note": "We checked 471 reports together from 55 providers and 36 separately from five more providers. One of those histories is partial. Georgia lists 4,080 licenses.",
+      "note": "We checked 471 reports together from 55 providers and 55 separately from 7 more providers. One of those histories is partial. Georgia lists 4,080 licenses.",
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "Some reports print an earlier visit and a correction deadline on the same line. We keep the dates separate and avoid counting an extra inspection.",
+          "detail": "An inspector can confirm an earlier correction and still flag a concern in the same report. We keep both findings visible in our checks.",
           "nextAction": "Match the next group of reports to the right provider and visit. Keep attempted visits separate from completed inspections."
         },
         {
@@ -2470,5 +2470,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "6d987334b2bd069928cc04fed8bce843ca139fecb515bdf57d909aeb5fa4304a"
+  "revision": "814f59ea25af1fca4f88195e0d03c1e05b68229e2a58bd9fd2be6b69a68e844c"
 }
