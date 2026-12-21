@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T03:07:59.583809+00:00",
+  "updatedAt": "2026-12-21T03:09:18.648307+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -31,7 +31,7 @@
       "status": "active",
       "completed": 1,
       "scope": "Official source verified. Georgia report preparation is underway; not available in the app.",
-      "note": "We checked 416 reports together and 16 more separately. The sample covers 51 of the 4,080 licenses on Georgia’s list.",
+      "note": "We checked 432 reports together. The sample covers 51 of the 4,080 licenses on Georgia’s list.",
       "tracks": [
         {
           "key": "records",
@@ -2470,5 +2470,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "e144afd00ddf2c00f82594a1282a9186470712c860f3b0d2d00f106db4bd2c7b"
+  "revision": "6444707be368f01b66945cac4773336999d8f10e390f69217a6b201c6f7b64e2"
 }
