@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T02:38:41.653690+00:00",
+  "updatedAt": "2026-12-21T02:47:43.928521+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-20T14:51:26.462450+00:00",
     "note": "Build 86 is available in the same TestFlight groups. Search is clearer with larger text; coverage and report-format limits are unchanged."
   },
-  "latestUpdate": "We’ve now checked 403 Georgia reports across 47 providers. We’re still testing Georgia records before they appear in the app.",
+  "latestUpdate": "We’ve now checked 410 Georgia reports across 48 providers. We’re still testing Georgia records before they appear in the app.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,13 +31,13 @@
       "status": "active",
       "completed": 1,
       "scope": "Official source verified. Georgia report preparation is underway; not available in the app.",
-      "note": "We checked 322 documents from 37 providers together and another 81 from ten providers separately. These samples do not establish statewide coverage.",
+      "note": "We checked 2,304 pages together and kept five attempted visits separate from completed inspections. This sample covers 48 of the 4,080 licenses on the state list.",
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "We checked that a note about an earlier repair keeps the current inspection result visible.",
+          "detail": "We checked all 410 reports for duplicates. An attempted visit without a report has no inspection result.",
           "nextAction": "Check the next group of providers and investigate listings that look identical without guessing which report belongs to which visit."
         },
         {
@@ -2470,5 +2470,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "4940903c5f037afc13d49956b0ae685e2ea46ed08031e8f41a48d656669802d2"
+  "revision": "e872b2f46cfc5acfbba1c6e7fb3736516c67567ad22d15356c63bee2b837b382"
 }
