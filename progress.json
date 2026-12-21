@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T11:17:41.028640+00:00",
+  "updatedAt": "2026-12-21T11:33:34.109737+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-20T14:51:26.462450+00:00",
     "note": "Build 86 is available in the same TestFlight groups. Search is clearer with larger text; coverage and report-format limits are unchanged."
   },
-  "latestUpdate": "Our Georgia sample now includes 1,072 reports. We checked that 13 reports point to the right state profile and visit in testing.",
+  "latestUpdate": "In testing, we checked 1,083 Georgia inspection reports. We counted 33 attempted visits separately.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,14 +31,14 @@
       "status": "active",
       "completed": 1,
       "scope": "Official source verified. Georgia is still in development and isn’t available in the app yet.",
-      "note": "We’ve checked reports from 133 of Georgia’s 4,080 listed licenses. Some histories are incomplete.",
+      "note": "We’ve checked reports for 135 of Georgia’s 4,080 listed licenses. Some histories are incomplete.",
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "We counted 30 attempted visits separately. We still need to confirm when 283 reports were retrieved.",
-          "nextAction": "Check three more attempted visits and review correction wording before adding more reports."
+          "detail": "33 attempted visits are listed separately from completed inspections. We still need to confirm when 283 reports were retrieved.",
+          "nextAction": "Check more providers and verify that parents can open the right record on iPhone."
         },
         {
           "key": "api",
@@ -2470,5 +2470,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "7c77108250ef5f43705df72704dbbd792cd894f0a39a77229aa048b6421adafe"
+  "revision": "c13758d9fad39e398983b736a34ce7357dd77911445b73d07de3dd1326f7ba9f"
 }
