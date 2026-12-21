@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T13:33:26.870761+00:00",
+  "updatedAt": "2026-12-21T13:40:32.299318+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-20T14:51:26.462450+00:00",
     "note": "Build 86 is available in the same TestFlight groups. Search is clearer with larger text; coverage and report-format limits are unchanged."
   },
-  "latestUpdate": "We matched 1,157 Georgia reports to their original files. We also checked that dates mentioned in a report won’t count as extra inspections. Georgia is still in testing.",
+  "latestUpdate": "We matched 1,163 Georgia inspection reports to their originals. We also checked that an attempted visit with no report stays separate from completed inspections. Georgia is still in testing.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,13 +31,13 @@
       "status": "active",
       "completed": 1,
       "scope": "Official source verified. Georgia is still in development and isn’t available in the app yet.",
-      "note": "We’ve checked reports for 149 of Georgia’s 4,080 listed licenses. Some histories are incomplete.",
+      "note": "We’ve checked reports for 150 of Georgia’s 4,080 listed licenses. Some histories are incomplete.",
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "34 attempted visits are separate from the report count. We still need to confirm when 283 reports were retrieved.",
+          "detail": "35 attempted visits are separate from the report count. We still need to confirm when 283 reports were retrieved.",
           "nextAction": "Check how Georgia describes past corrections and keep records with different license numbers separate."
         },
         {
@@ -2470,5 +2470,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "ed4c00c2a5ec2b5465dfbc8facc1f57df37e24c6b4ce171796cc97c461509dfc"
+  "revision": "7e55f3c18ff6fbc02aa2338c975f329f884be3d45b1f242d78f34a254c3c94e8"
 }
