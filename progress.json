@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T22:02:56.902307+00:00",
+  "updatedAt": "2026-12-21T22:17:09.694672+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-20T14:51:26.462450+00:00",
     "note": "Build 86 is available in the same TestFlight groups. Search is clearer with larger text; coverage and report-format limits are unchanged."
   },
-  "latestUpdate": "We checked six more Georgia reports and verified that 121 entries point to the right pages. Georgia is still in development.",
+  "latestUpdate": "We reached 200 Georgia daycare histories in testing. We checked both licensing forms against the original reports. Georgia is still in development.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,20 +31,20 @@
       "status": "active",
       "completed": 1,
       "scope": "Official source verified. Georgia is still in development and isn’t available in the app yet.",
-      "note": "We’ve matched reports for 199 of Georgia’s 4,080 listed licenses. Some histories are incomplete.",
+      "note": "We’ve matched reports for 200 of Georgia’s 4,080 listed licenses. Some histories are incomplete.",
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "We matched 1,438 reports to their original files and state listings. The 47 attempted visits are listed separately.",
+          "detail": "We matched 1,440 reports to their original files and state listings. The 47 attempted visits are listed separately.",
           "nextAction": "Check more providers and keep incomplete visits separate from verified reports."
         },
         {
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "We checked results and page numbers for 24,314 entries across 1,438 reports from 199 Georgia providers.",
+          "detail": "We checked results and page numbers for 24,334 entries across 1,440 reports from 200 Georgia providers.",
           "nextAction": "Check more daycare histories and verify that parents can open the right state profile on iPhone."
         },
         {
@@ -2470,5 +2470,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "e703422ee7bec4a18ac850af49ccd0b76dde2c9553a9cfe4b031974055b56811"
+  "revision": "1e7779de515f9dade6a2ac02a8fa0fcff99b6d695c42009dfcbe80752b014fcb"
 }
