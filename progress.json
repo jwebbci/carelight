@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T01:19:31.579401+00:00",
+  "updatedAt": "2026-12-21T01:28:13.450779+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-20T14:51:26.462450+00:00",
     "note": "Build 86 is available in the same TestFlight groups. Search is clearer with larger text; coverage and report-format limits are unchanged."
   },
-  "latestUpdate": "Georgia’s official source is verified—the first of six launch milestones. The verified sample now has 37 provider examples and 322 report documents, with explicit identity and attempted-visit limits. Georgia is not in the app yet. Latest verified beta: build 86.",
+  "latestUpdate": "Georgia’s sixteen-provider sample is reconciled, including two attempted visits and seven reports under different licenses kept separate. The broader verified sample has 37 provider examples and 322 report documents. Georgia is not in the app yet; source verification is 1 of 6 launch milestones. Latest verified beta: build 86.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -37,8 +37,8 @@
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "Eight additional saved originals now pass report and saved-record checks. Two attempted visits remain to be observed; seven different-license records stay separate.",
-          "nextAction": "Check the two attempted visits, then reconcile the changed sample without counting attempts as completed inspections."
+          "detail": "The sixteen-provider sample is reconciled: 148 report documents, seven reports under different licenses, and two attempted visits with unavailable documents. Broader directory-backed preparation is next.",
+          "nextAction": "Prepare collection against the verified licensed-provider directory, preserving source limits and home privacy."
         },
         {
           "key": "api",
@@ -69,7 +69,7 @@
           "nextAction": "Begin when this state reaches the active work queue."
         }
       ],
-      "workingOn": "Prepare faithful Georgia records and reports, keeping missing details and source limits visible.",
+      "workingOn": "Prepare broader Georgia collection and saved-record coverage from the official directory.",
       "partialMilestones": [
         1
       ],
@@ -2470,5 +2470,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "68f2f737e1c021832a2b8fbc30285b924bc8223d8ffb55fa561c9fdc1246e48d"
+  "revision": "70087a3f59131403a8b328f9a200972b828b4d4e02251748ec8ffa372c5ed9e8"
 }
