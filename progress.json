@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T06:10:50.869422+00:00",
+  "updatedAt": "2026-12-21T06:16:36.733085+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-20T14:51:26.462450+00:00",
     "note": "Build 86 is available in the same TestFlight groups. Search is clearer with larger text; coverage and report-format limits are unchanged."
   },
-  "latestUpdate": "Georgia testing now covers 721 reports from 93 providers, including three partial histories. Georgia is still in development.",
+  "latestUpdate": "Georgia testing now covers 737 reports from 95 providers, including three partial histories. Georgia is still in development.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,13 +31,13 @@
       "status": "active",
       "completed": 1,
       "scope": "Official source verified. Georgia report preparation is underway; not available in the app.",
-      "note": "We checked 710 reports together from 90 providers and 11 more from three partial histories. Georgia lists 4,080 licenses.",
+      "note": "We checked 726 reports together from 92 providers and 11 more from three partial histories. Georgia lists 4,080 licenses.",
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "We kept nine attempted visits separate. We left out histories with unresolved entries, including five attempted visits we’re checking separately.",
+          "detail": "We kept ten attempted visits separate. We left out histories with unresolved entries, including six attempted visits we’re checking separately.",
           "nextAction": "Match the next group of reports to the right provider and visit. Keep attempted visits separate from completed inspections."
         },
         {
@@ -2470,5 +2470,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "cfd43fb650db95f6c147f7b6e98c38735b047c3c4ec081985ac5e56477bb48f5"
+  "revision": "c8d57a79cc8fc1e433257f7ad0cb9f09d4a94ef5b07a7da222f498ffe2f4e59d"
 }
