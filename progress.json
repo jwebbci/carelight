@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T15:57:41.486786+00:00",
+  "updatedAt": "2026-12-21T16:26:21.278269+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -31,13 +31,13 @@
       "status": "active",
       "completed": 1,
       "scope": "Official source verified. Georgia is still in development and isn’t available in the app yet.",
-      "note": "We’ve matched reports for 155 of Georgia’s 4,080 listed licenses. Some histories are incomplete.",
+      "note": "We’ve matched reports for 158 of Georgia’s 4,080 listed licenses. Some histories are incomplete.",
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "We matched 1,181 reports to their original files and state listings. The 37 attempted visits are listed separately.",
+          "detail": "We matched 1,197 reports to their original files and state listings. The 37 attempted visits are listed separately.",
           "nextAction": "Check more providers and review correction details that are hard to match to a specific rule."
         },
         {
@@ -2470,5 +2470,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "0dc2a0f314252270416a9065ae023f4d3d0deedd1924ec62fbef257dbf0716ba"
+  "revision": "778195b117609f85e5751700fa47313d7055c11aed1eb9e763cc7cfa8c1a13c5"
 }
