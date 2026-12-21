@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T09:57:52.855584+00:00",
+  "updatedAt": "2026-12-21T10:09:47.481016+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-20T14:51:26.462450+00:00",
     "note": "Build 86 is available in the same TestFlight groups. Search is clearer with larger text; coverage and report-format limits are unchanged."
   },
-  "latestUpdate": "Georgia testing now covers a sample of 976 reports from 122 providers. Georgia isn’t in the app yet.",
+  "latestUpdate": "Georgia testing now covers a sample of 990 reports from 124 providers. Georgia isn’t in the app yet.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,7 +31,7 @@
       "status": "active",
       "completed": 1,
       "scope": "Official source verified. Georgia report preparation is underway; not available in the app.",
-      "note": "Our sample covers 122 of Georgia’s 4,080 listed licenses. We checked another 54 reports from nine incomplete histories separately.",
+      "note": "Our sample covers 124 of Georgia’s 4,080 listed licenses. We checked another 54 reports from nine incomplete histories separately.",
       "tracks": [
         {
           "key": "records",
@@ -2470,5 +2470,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "cc61bab7fb211b5bd95c693f7b9ea8f0d2566a474e75a3dbbdd8bbef7b84dfb1"
+  "revision": "957a2644d6798f3ec4ac9354c2a18ad273bdacfb728d67ef78070cb9893307b5"
 }
