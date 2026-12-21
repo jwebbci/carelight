@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T01:44:32.744546+00:00",
+  "updatedAt": "2026-12-21T02:03:07.143758+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-20T14:51:26.462450+00:00",
     "note": "Build 86 is available in the same TestFlight groups. Search is clearer with larger text; coverage and report-format limits are unchanged."
   },
-  "latestUpdate": "Georgia’s reader now keeps earlier corrections separate from current findings. Seven more reports passed verification. Georgia is still in testing outside the app.",
+  "latestUpdate": "Georgia testing now covers 352 reports across 41 providers. We’re checking that earlier corrections and current findings stay distinct. Georgia isn’t available in the app yet.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,14 +31,14 @@
       "status": "active",
       "completed": 1,
       "scope": "Official source verified. Georgia report preparation is underway; not available in the app.",
-      "note": "We checked 322 documents from 37 providers together, then verified seven more reports from another provider. These samples do not establish statewide coverage.",
+      "note": "We verified 322 reports from 37 providers together and another 30 reports from four providers separately. These samples do not establish statewide coverage.",
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "The next provider’s report list could not be verified. No reports from that provider were added.",
-          "nextAction": "Check the report list against the state website and continue with the remaining providers in this group."
+          "detail": "Two more providers passed report checks. A different provider has identical listing details for multiple reports, so we’ve held those back while we check which document belongs to each entry.",
+          "nextAction": "Check the next 11 providers and review an attempted visit separately from completed inspections."
         },
         {
           "key": "api",
@@ -2470,5 +2470,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "ceb82657807abe091548976b644c7c631993e3eff7854b62cda31fea9172643d"
+  "revision": "de516ea01df030c3b1fb7c389611996709c0783326fe45374b71bbd968dddf3a"
 }
