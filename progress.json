@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T14:47:44.951085+00:00",
+  "updatedAt": "2026-12-21T15:00:22.048039+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-20T14:51:26.462450+00:00",
     "note": "Build 86 is available in the same TestFlight groups. Search is clearer with larger text; coverage and report-format limits are unchanged."
   },
-  "latestUpdate": "We verified 33 more Georgia report links. In our sample, 1,145 of 1,163 reports now point to the right provider and visit in testing.",
+  "latestUpdate": "We matched all 1,163 reports in our Georgia sample to the right state listing and visit. Georgia isn’t in the app yet.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -37,8 +37,8 @@
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "18 links still need verification. We've matched all 1,163 reports to their original files.",
-          "nextAction": "Check Georgia’s listings for the remaining 11 centers and 3 licensed homes in this sample."
+          "detail": "All 1,163 reports in the sample matched their original files and state listings. We counted 35 attempted visits separately.",
+          "nextAction": "Check the next 15 centers and one licensed home. Keep reports with a different license number out of the history."
         },
         {
           "key": "api",
@@ -69,7 +69,7 @@
           "nextAction": "Begin when this state reaches the active work queue."
         }
       ],
-      "workingOn": "Checking that the visit you choose matches the report you’ll find on Georgia’s website.",
+      "workingOn": "Checking more Georgia daycares and making sure each report belongs to the right location.",
       "partialMilestones": [
         1
       ],
@@ -2470,5 +2470,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "53ca8fa26544d5c0b479226acce7e10a01473f1e900f4934dd58748b9e028156"
+  "revision": "28dc437eecebdf1b9f6de5af12c61c64a37d4d2034f8821f1d0a0382818f0501"
 }
