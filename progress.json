@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T00:54:14.232156+00:00",
+  "updatedAt": "2026-12-22T01:01:33.485801+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-20T14:51:26.462450+00:00",
     "note": "Build 86 is available in the same TestFlight groups. Search is clearer with larger text; coverage and report-format limits are unchanged."
   },
-  "latestUpdate": "We verified 13 more Georgia reports and checked that each entry points to the right page. Georgia is still in development.",
+  "latestUpdate": "We verified 15 more Georgia reports, including notes that continue onto a second page. Georgia is still in development.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,20 +31,20 @@
       "status": "active",
       "completed": 1,
       "scope": "Official source verified. Georgia is still in development and isn’t available in the app yet.",
-      "note": "We’ve matched reports for 208 of Georgia’s 4,080 listed licenses. Some histories are incomplete.",
+      "note": "We’ve matched reports for 209 of Georgia’s 4,080 listed licenses. Some histories are incomplete.",
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "We matched 1,520 reports to their original files and state listings. The 52 attempted visits are listed separately.",
+          "detail": "We matched 1,535 reports to their original files and state listings. The 52 attempted visits are listed separately.",
           "nextAction": "Check more providers and keep incomplete visits separate from verified reports."
         },
         {
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "We verified the original report and page references for 25,407 entries across 208 providers in our test collection.",
+          "detail": "We verified the original report and page references for 25,552 entries across 209 providers in our test collection.",
           "nextAction": "Check more daycare histories and verify that parents can open the right state profile on iPhone."
         },
         {
@@ -2470,5 +2470,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "5e3b3671a6d1777543ad343a5370a21a982827600482e7f01fd80eca45476ae9"
+  "revision": "40d67f574263ce632a6ce684032a8895d3ccf1cc97cf905c2dc493f5433d5024"
 }
