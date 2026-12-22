@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T03:08:55.886789+00:00",
+  "updatedAt": "2026-12-22T03:14:17.952340+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-20T14:51:26.462450+00:00",
     "note": "Build 86 is available in the same TestFlight groups. Search is clearer with larger text; coverage and report-format limits are unchanged."
   },
-  "latestUpdate": "We rechecked 14 reports from three Georgia centers after at least 24 hours. All 14 stayed the same. Georgia is still in development.",
+  "latestUpdate": "We rechecked 21 reports from three Georgia centers and one home provider. The home appeared in county and license searches without exposing its address. Georgia is still in development.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -51,8 +51,8 @@
           "key": "freshness",
           "label": "Daily checks",
           "status": "working",
-          "detail": "Three centers passed a second check against the state site. We reopened all 14 reports in the test service. No false alerts were created.",
-          "nextAction": "Check home providers and verify how a changed report reaches the app."
+          "detail": "All 21 reports were unchanged on a second check. The test service generated no false alerts. We still need a faster way to check the whole state.",
+          "nextAction": "Test a faster way to load provider profiles while keeping the same checks on every report."
         },
         {
           "key": "iphone",
@@ -2470,5 +2470,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "e940d6e52dd8cd4e05fe7e923ad6b213436b274781f2e34ee566d6e67429469d"
+  "revision": "f4746bfcbdb908e7d71d4ed85154cdd7b8f62176174047ffcb9646c60e7fb91a"
 }
