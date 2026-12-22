@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T05:20:02.741382+00:00",
+  "updatedAt": "2026-12-22T06:31:05.044722+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-20T14:51:26.462450+00:00",
     "note": "Build 86 is available in the same TestFlight groups. Search is clearer with larger text; coverage and report-format limits are unchanged."
   },
-  "latestUpdate": "We found all seven Georgia reports we were looking for. Each shows a different license number from the listing, so we’re keeping them separate.",
+  "latestUpdate": "Georgia search now keeps your search terms if the list changes while you browse. We tested this in an iPhone simulator. Georgia isn’t in TestFlight yet.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -44,21 +44,21 @@
           "key": "api",
           "label": "App connection",
           "status": "waiting",
-          "detail": "The live connection still needs approval. The first transfer test will check 21 reports for one provider.",
-          "nextAction": "Once approved, test the connection using one verified history."
+          "detail": "Connecting Georgia records to the app is waiting on approval. We’ve tested search and report links separately.",
+          "nextAction": "After approval, check that all 21 reports for one daycare open under the right license."
         },
         {
           "key": "freshness",
           "label": "Daily checks",
           "status": "working",
-          "detail": "We rechecked 23 reports from four centers and one home provider. All were unchanged. The test service generated no false alerts.",
-          "nextAction": "Reduce the time spent loading each profile before checking reports statewide."
+          "detail": "We rechecked 25 reports at two centers. The latest center took 28 seconds. We need to average about 21 seconds or less per provider to finish in a day.",
+          "nextAction": "Test the update schedule with the live connection. In a simulation, followed daycares took turns with other providers waiting for a check."
         },
         {
           "key": "iphone",
           "label": "iPhone experience",
           "status": "working",
-          "detail": "In the iPhone simulator, yesterday’s update opened the right visit after a daily check. The alert date stayed the same, even when two visits shared a date.",
+          "detail": "In our iPhone test, a search went from 24 matches to 19. The first page was one tap away, and the county stayed in the search box.",
           "nextAction": "Check VoiceOver and opening a real state profile once connected."
         },
         {
@@ -69,7 +69,7 @@
           "nextAction": "Begin when this state reaches the active work queue."
         }
       ],
-      "workingOn": "Making sure Georgia reports reach the right daycare and stay readable after updates.",
+      "workingOn": "Checking how quickly we can refresh Georgia records and keep the daycares you follow up to date.",
       "partialMilestones": [
         1
       ],
@@ -2470,5 +2470,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "2a2075c81fe351db8d96e1589cef81005786bc75dfe01a7159a9010241a58a5c"
+  "revision": "60f7d7150812fca5d9f7306291c039589967bf47bea504aeac5a9ba59034887d"
 }
