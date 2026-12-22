@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T02:07:45.232850+00:00",
+  "updatedAt": "2026-12-22T02:52:54.725300+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-20T14:51:26.462450+00:00",
     "note": "Build 86 is available in the same TestFlight groups. Search is clearer with larger text; coverage and report-format limits are unchanged."
   },
-  "latestUpdate": "In a Georgia test, all 21 reports for one daycare stayed readable after a failed update. Georgia is still in development.",
+  "latestUpdate": "In an offline iPhone test, we searched a Georgia county, opened a report and came back to the same results. Georgia is still in development.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -58,8 +58,8 @@
           "key": "iphone",
           "label": "iPhone experience",
           "status": "working",
-          "detail": "In our offline iPhone test, a completed report opened even when another visit had no report. The two visits stayed separate.",
-          "nextAction": "Check VoiceOver and opening the real state profile."
+          "detail": "Using sample records, we found a center and a home in the same county. When nothing matched, the app suggested another way to search.",
+          "nextAction": "Check VoiceOver and opening a real state profile once connected."
         },
         {
           "key": "release",
@@ -2470,5 +2470,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "9da9d991c9d05afbfa45033d6bf9d0288ffe26a2cf5f1cf1f6b8cb6e2db3941b"
+  "revision": "0678c33074b528ecad43fe59b146d8ed9601c997a7c367188ea2b311b245c30a"
 }
