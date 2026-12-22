@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T05:16:57.900959+00:00",
+  "updatedAt": "2026-12-22T05:20:02.741382+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-20T14:51:26.462450+00:00",
     "note": "Build 86 is available in the same TestFlight groups. Search is clearer with larger text; coverage and report-format limits are unchanged."
   },
-  "latestUpdate": "We checked 211 Georgia histories against the state’s saved visit lists. All rows matched for 209 providers. Two histories still have gaps.",
+  "latestUpdate": "We found all seven Georgia reports we were looking for. Each shows a different license number from the listing, so we’re keeping them separate.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,14 +31,14 @@
       "status": "active",
       "completed": 1,
       "scope": "Official source verified. Georgia is still in development and isn’t available in the app yet.",
-      "note": "We’ve checked records for 211 of Georgia’s 4,080 listed licenses. We’re keeping two incomplete histories out of the next test.",
+      "note": "We’ve checked records for 211 of Georgia’s 4,080 listed licenses. Two histories are on hold because the license numbers don’t match.",
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "For 209 providers, we matched 1,551 reports and 52 attempted visits to the state’s visit lists. Seven reports are missing across the other two histories.",
-          "nextAction": "Check the seven gaps against the original listings before including either history."
+          "detail": "For 209 providers, we matched 1,551 reports and 52 attempted visits to the state’s visit lists. Seven other reports match the visit times but show different licenses.",
+          "nextAction": "Keep the two histories on hold until state records clarify which license each report belongs to."
         },
         {
           "key": "api",
@@ -2470,5 +2470,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "38f53fb4fd16101ddad79dd1acfc60a27be004c8e410b845fd217e71a8e29820"
+  "revision": "2a2075c81fe351db8d96e1589cef81005786bc75dfe01a7159a9010241a58a5c"
 }
