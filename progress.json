@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T01:14:30.018186+00:00",
+  "updatedAt": "2026-12-22T01:21:11.507261+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-20T14:51:26.462450+00:00",
     "note": "Build 86 is available in the same TestFlight groups. Search is clearer with larger text; coverage and report-format limits are unchanged."
   },
-  "latestUpdate": "We verified 21 more Georgia reports. One follow-up had no published assessment, so we left its result unknown. Georgia is still in development.",
+  "latestUpdate": "We tested what happens when a Georgia report disappears from a later list. All 21 saved reports stayed in the test history. Georgia is still in development.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -50,9 +50,9 @@
         {
           "key": "freshness",
           "label": "Daily checks",
-          "status": "not_started",
-          "detail": "This work has not started for this state.",
-          "nextAction": "Begin when this state reaches the active work queue."
+          "status": "working",
+          "detail": "In a test, all 21 saved reports stayed available when an update left one out.",
+          "nextAction": "Verify that parents can still open each report after an incomplete update."
         },
         {
           "key": "iphone",
@@ -69,7 +69,7 @@
           "nextAction": "Begin when this state reaches the active work queue."
         }
       ],
-      "workingOn": "Checking more Georgia daycares and making sure each report belongs to the right location.",
+      "workingOn": "Checking that families can still read saved reports when an update is incomplete.",
       "partialMilestones": [
         1
       ],
@@ -2470,5 +2470,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "2fb1d16171946d5ce80b1808fae2361641cd05f97dc8c75810c1400902108874"
+  "revision": "df0b2bd50e6b40b895940627437f85fcf483205c69f5781c29cf1fba69d97915"
 }
