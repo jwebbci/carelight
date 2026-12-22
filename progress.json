@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T03:52:27.709351+00:00",
+  "updatedAt": "2026-12-22T05:16:57.900959+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-20T14:51:26.462450+00:00",
     "note": "Build 86 is available in the same TestFlight groups. Search is clearer with larger text; coverage and report-format limits are unchanged."
   },
-  "latestUpdate": "We matched nine more Georgia reports. Four correction notes now point to the page where parents can read the exact wording.",
+  "latestUpdate": "We checked 211 Georgia histories against the state’s saved visit lists. All rows matched for 209 providers. Two histories still have gaps.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,20 +31,20 @@
       "status": "active",
       "completed": 1,
       "scope": "Official source verified. Georgia is still in development and isn’t available in the app yet.",
-      "note": "We’ve matched reports for 211 of Georgia’s 4,080 listed licenses. Some histories are incomplete.",
+      "note": "We’ve checked records for 211 of Georgia’s 4,080 listed licenses. We’re keeping two incomplete histories out of the next test.",
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "We matched 1,565 reports to their original files and state listings. The 52 attempted visits are listed separately.",
-          "nextAction": "Check more providers and keep incomplete visits separate from verified reports."
+          "detail": "For 209 providers, we matched 1,551 reports and 52 attempted visits to the state’s visit lists. Seven reports are missing across the other two histories.",
+          "nextAction": "Check the seven gaps against the original listings before including either history."
         },
         {
           "key": "api",
           "label": "App connection",
           "status": "waiting",
-          "detail": "In testing, all nine reports for another center opened with the right page references. The live connection still needs approval.",
+          "detail": "The live connection still needs approval. The first transfer test will check 21 reports for one provider.",
           "nextAction": "Once approved, test the connection using one verified history."
         },
         {
@@ -58,7 +58,7 @@
           "key": "iphone",
           "label": "iPhone experience",
           "status": "working",
-          "detail": "In an iPhone simulator, long report titles appeared once in the list. Opening a report showed the full state label, and going back kept the search results.",
+          "detail": "In the iPhone simulator, yesterday’s update opened the right visit after a daily check. The alert date stayed the same, even when two visits shared a date.",
           "nextAction": "Check VoiceOver and opening a real state profile once connected."
         },
         {
@@ -2470,5 +2470,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "db0abe848210674e5d89e811ccb009a28fcf1425f05d969c68efa2adf36dc4c1"
+  "revision": "38f53fb4fd16101ddad79dd1acfc60a27be004c8e410b845fd217e71a8e29820"
 }
