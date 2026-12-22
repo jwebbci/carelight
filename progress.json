@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T01:29:36.106411+00:00",
+  "updatedAt": "2026-12-22T01:51:25.224696+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-20T14:51:26.462450+00:00",
     "note": "Build 86 is available in the same TestFlight groups. Search is clearer with larger text; coverage and report-format limits are unchanged."
   },
-  "latestUpdate": "We reopened our Georgia test database and checked all 21 report links for one daycare. Every link still matched its inspection. Georgia is still in development.",
+  "latestUpdate": "We fixed a Georgia preview issue that could hide a daycare’s reports when an inspector also tried to visit. Georgia is still in development.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -58,7 +58,7 @@
           "key": "iphone",
           "label": "iPhone experience",
           "status": "working",
-          "detail": "In the offline iPhone preview, we tested jumping to Results and opening and closing the profile preview with larger text.",
+          "detail": "In our offline iPhone test, a completed report opened even when another visit had no report. The two visits stayed separate.",
           "nextAction": "Check VoiceOver and opening the real state profile."
         },
         {
@@ -2470,5 +2470,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "e29f44c0e6f1fa1d771f235cf3ace896f264f7da374efcb964f02480e5dea401"
+  "revision": "cb1be8db5f616b83ca52690e0c3a68368240df4cb61df2b992fdc847953363b4"
 }
