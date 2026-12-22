@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T01:51:25.224696+00:00",
+  "updatedAt": "2026-12-22T02:07:45.232850+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-20T14:51:26.462450+00:00",
     "note": "Build 86 is available in the same TestFlight groups. Search is clearer with larger text; coverage and report-format limits are unchanged."
   },
-  "latestUpdate": "We fixed a Georgia preview issue that could hide a daycare’s reports when an inspector also tried to visit. Georgia is still in development.",
+  "latestUpdate": "In a Georgia test, all 21 reports for one daycare stayed readable after a failed update. Georgia is still in development.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -44,15 +44,15 @@
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "All 21 links for one daycare still matched the right reports after a test restart. We also checked 153 entries against their original pages.",
+          "detail": "We verified all 21 links and 153 report entries for one daycare. When a replacement failed verification, the earlier reports stayed available in the test service.",
           "nextAction": "Test the connection that sends verified Georgia records to Carelight."
         },
         {
           "key": "freshness",
           "label": "Daily checks",
           "status": "working",
-          "detail": "In a test, all 21 saved reports stayed available when an update left one out.",
-          "nextAction": "Verify that parents can still open each report after an incomplete update."
+          "detail": "In an offline test, reopening saved reports kept the last failed check visible to the service. A different daycare could still be checked on schedule.",
+          "nextAction": "Verify a daily check with fresh records from Georgia."
         },
         {
           "key": "iphone",
@@ -2470,5 +2470,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "cb1be8db5f616b83ca52690e0c3a68368240df4cb61df2b992fdc847953363b4"
+  "revision": "9da9d991c9d05afbfa45033d6bf9d0288ffe26a2cf5f1cf1f6b8cb6e2db3941b"
 }
