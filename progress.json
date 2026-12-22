@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T03:19:52.681605+00:00",
+  "updatedAt": "2026-12-22T03:52:27.709351+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-20T14:51:26.462450+00:00",
     "note": "Build 86 is available in the same TestFlight groups. Search is clearer with larger text; coverage and report-format limits are unchanged."
   },
-  "latestUpdate": "Georgia’s site let us download two reports together. Both matched the originals we’d saved separately. Georgia is still in development.",
+  "latestUpdate": "We matched nine more Georgia reports. Four correction notes now point to the page where parents can read the exact wording.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,21 +31,21 @@
       "status": "active",
       "completed": 1,
       "scope": "Official source verified. Georgia is still in development and isn’t available in the app yet.",
-      "note": "We’ve matched reports for 210 of Georgia’s 4,080 listed licenses. Some histories are incomplete.",
+      "note": "We’ve matched reports for 211 of Georgia’s 4,080 listed licenses. Some histories are incomplete.",
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "We matched 1,556 reports to their original files and state listings. The 52 attempted visits are listed separately.",
+          "detail": "We matched 1,565 reports to their original files and state listings. The 52 attempted visits are listed separately.",
           "nextAction": "Check more providers and keep incomplete visits separate from verified reports."
         },
         {
           "key": "api",
           "label": "App connection",
-          "status": "working",
-          "detail": "We verified all 21 links and 153 report entries for one daycare. When a replacement failed verification, the earlier reports stayed available in the test service.",
-          "nextAction": "Test the connection that sends verified Georgia records to Carelight."
+          "status": "waiting",
+          "detail": "In testing, all nine reports for another center opened with the right page references. The live connection still needs approval.",
+          "nextAction": "Once approved, test the connection using one verified history."
         },
         {
           "key": "freshness",
@@ -58,7 +58,7 @@
           "key": "iphone",
           "label": "iPhone experience",
           "status": "working",
-          "detail": "Using sample records, we found a center and a home in the same county. When nothing matched, the app suggested another way to search.",
+          "detail": "In an iPhone simulator, long report titles appeared once in the list. Opening a report showed the full state label, and going back kept the search results.",
           "nextAction": "Check VoiceOver and opening a real state profile once connected."
         },
         {
@@ -2470,5 +2470,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "a9b7f901fdb35b70809831fe87dd5ba0c50f782ab9a09683a3880b6c503546cd"
+  "revision": "db0abe848210674e5d89e811ccb009a28fcf1425f05d969c68efa2adf36dc4c1"
 }
