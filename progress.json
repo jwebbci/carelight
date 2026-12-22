@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T03:00:47.527389+00:00",
+  "updatedAt": "2026-12-22T03:08:55.886789+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-20T14:51:26.462450+00:00",
     "note": "Build 86 is available in the same TestFlight groups. Search is clearer with larger text; coverage and report-format limits are unchanged."
   },
-  "latestUpdate": "We checked one Georgia center again after 24 hours. Both reports were unchanged, and our test produced no false alert. Georgia is still in development.",
+  "latestUpdate": "We rechecked 14 reports from three Georgia centers after at least 24 hours. All 14 stayed the same. Georgia is still in development.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -51,8 +51,8 @@
           "key": "freshness",
           "label": "Daily checks",
           "status": "working",
-          "detail": "We checked two reports against the state site on consecutive days. Both still opened in our test service. This was one center.",
-          "nextAction": "Verify scheduled checks for more providers and how a real report change reaches the app."
+          "detail": "Three centers passed a second check against the state site. We reopened all 14 reports in the test service. No false alerts were created.",
+          "nextAction": "Check home providers and verify how a changed report reaches the app."
         },
         {
           "key": "iphone",
@@ -2470,5 +2470,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "c63c372744c8674a883957290e41ca006e8717fda99c150d83b869ce66a80d55"
+  "revision": "e940d6e52dd8cd4e05fe7e923ad6b213436b274781f2e34ee566d6e67429469d"
 }
