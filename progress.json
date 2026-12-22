@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T01:21:11.507261+00:00",
+  "updatedAt": "2026-12-22T01:29:36.106411+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-20T14:51:26.462450+00:00",
     "note": "Build 86 is available in the same TestFlight groups. Search is clearer with larger text; coverage and report-format limits are unchanged."
   },
-  "latestUpdate": "We tested what happens when a Georgia report disappears from a later list. All 21 saved reports stayed in the test history. Georgia is still in development.",
+  "latestUpdate": "We reopened our Georgia test database and checked all 21 report links for one daycare. Every link still matched its inspection. Georgia is still in development.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -44,8 +44,8 @@
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "We verified the original report and page references for 25,705 entries across 210 providers in our test collection.",
-          "nextAction": "Check more daycare histories and verify that parents can open the right state profile on iPhone."
+          "detail": "All 21 links for one daycare still matched the right reports after a test restart. We also checked 153 entries against their original pages.",
+          "nextAction": "Test the connection that sends verified Georgia records to Carelight."
         },
         {
           "key": "freshness",
@@ -69,7 +69,7 @@
           "nextAction": "Begin when this state reaches the active work queue."
         }
       ],
-      "workingOn": "Checking that families can still read saved reports when an update is incomplete.",
+      "workingOn": "Making sure Georgia reports reach the right daycare and stay readable after updates.",
       "partialMilestones": [
         1
       ],
@@ -2470,5 +2470,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "df0b2bd50e6b40b895940627437f85fcf483205c69f5781c29cf1fba69d97915"
+  "revision": "e29f44c0e6f1fa1d771f235cf3ace896f264f7da374efcb964f02480e5dea401"
 }
