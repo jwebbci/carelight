@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T21:07:24.985228+00:00",
+  "updatedAt": "2026-12-26T21:22:17.221038+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [],
@@ -10,7 +10,7 @@
     "verifiedAt": "2026-12-26T19:07:42+00:00",
     "note": "Georgia follow preview with clearer, compatible checking status. Automatic Georgia checks and phone alerts are still unfinished."
   },
-  "latestUpdate": "Virginia, Texas and California checking is running again with successful source work. South Carolina’s collector is also running; its first completed refresh is still being observed. Georgia’s verified preview and TestFlight build 91 remain available while automatic updates are finished.",
+  "latestUpdate": "Checking is running again in Virginia, Texas, California and South Carolina, with successful source work observed in each. Georgia’s 16-provider batch admission passed on the secondary server; recurring automatic updates are still being connected. Build 91 remains available.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -49,8 +49,8 @@
           "key": "freshness",
           "label": "Daily checks",
           "status": "working",
-          "detail": "The finite secondary-server check and app publication pass. This is not yet automatic daily monitoring or proof of Georgia phone delivery.",
-          "nextAction": "Connect automatic scheduling, safe failure handling and limited retained versions, then verify Georgia alerts."
+          "detail": "The finite source-to-app update passed. Admission for a 16-provider batch also passed against saved histories on the secondary server. Recurring automatic monitoring and Georgia phone delivery remain unfinished.",
+          "nextAction": "Connect the restricted server trigger and recoverable batch handoff to recurring scheduling, then verify failure handling and Georgia alerts."
         },
         {
           "key": "iphone",
@@ -105,8 +105,8 @@
           "key": "freshness",
           "label": "Daily checks",
           "status": "working",
-          "detail": "The regular collector is running again and has completed successful source work. Some source checks can still fail; retries remain in place. This is not a claim that every provider is up to date.",
-          "nextAction": "Watch ongoing checking and retained source errors; confirm sustained freshness without repeating accepted recovery probes."
+          "detail": "The regular collector is running again and has completed successful source work. Some source checks can still fail; retries remain in place. This does not mean every provider is up to date.",
+          "nextAction": "Watch sustained checking and source errors; preserve accepted recovery and existing retry limits."
         },
         {
           "key": "iphone",
@@ -160,8 +160,8 @@
           "key": "freshness",
           "label": "Daily checks",
           "status": "working",
-          "detail": "The regular collector is running again and has completed successful source work. Some source checks can still fail; retries remain in place. This is not a claim that every provider is up to date.",
-          "nextAction": "Watch ongoing checking and retained source errors; confirm sustained freshness without repeating accepted recovery probes."
+          "detail": "The regular collector is running again and has completed successful source work. Some source checks can still fail; retries remain in place. This does not mean every provider is up to date.",
+          "nextAction": "Watch sustained checking and source errors; preserve accepted recovery and existing retry limits."
         },
         {
           "key": "iphone",
@@ -215,8 +215,8 @@
           "key": "freshness",
           "label": "Daily checks",
           "status": "working",
-          "detail": "The regular collector is running again and has completed successful source work. Some source checks can still fail; retries remain in place. This is not a claim that every provider is up to date.",
-          "nextAction": "Watch ongoing checking and retained source errors; confirm sustained freshness without repeating accepted recovery probes."
+          "detail": "The regular collector is running again and has completed successful source work. Some source checks can still fail; retries remain in place. This does not mean every provider is up to date.",
+          "nextAction": "Watch sustained checking and source errors; preserve accepted recovery and existing retry limits."
         },
         {
           "key": "iphone",
@@ -270,8 +270,8 @@
           "key": "freshness",
           "label": "Daily checks",
           "status": "working",
-          "detail": "The regular collector is running again after a clean startup check. A completed source refresh has not yet been observed; saved records remain available.",
-          "nextAction": "Observe the first completed source refresh without bypassing source waiting or retry limits."
+          "detail": "The regular collector is running again and has completed successful source work. Some source checks can still fail; retries remain in place. This does not mean every provider is up to date.",
+          "nextAction": "Watch sustained checking and source errors; preserve accepted recovery and existing retry limits."
         },
         {
           "key": "iphone",
@@ -2472,5 +2472,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "fdef9d0d74877efd20e57fb7a6614be63b159f516460048d4102365320c3e43c"
+  "revision": "a85f207ac84b104f9858061a5f9a66c936a72ea98545854d659b6f9a63bab8e5"
 }
