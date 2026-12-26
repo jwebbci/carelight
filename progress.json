@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T14:45:42.230832+00:00",
+  "updatedAt": "2026-12-26T15:24:43.867503+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-26T07:45:11.184280+00:00",
     "note": "Build 89 is available in the existing TestFlight groups. Explore Georgia records in Discover: 248 providers and 1,825 verified reports."
   },
-  "latestUpdate": "Georgia’s preview now has 248 providers and 1,825 reports. We’re continuing broader coverage and Georgia monitoring.",
+  "latestUpdate": "Georgia’s preview has 248 providers and 1,825 reports. The private follow-and-update connection has passed backend checks; the iPhone connection is next. These features are not live yet.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -44,8 +44,8 @@
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "The preview serves 248 providers and 1,825 reports. All 43 reports in the seven newest histories passed live checks.",
-          "nextAction": "Complete the guarded follow-and-alert connection while keeping public records and private account data separate."
+          "detail": "The private follow-and-update connection has passed backend checks. The current TestFlight preview still browses saved reports only.",
+          "nextAction": "Connect the authenticated iPhone follow and inbox flow before enabling it for testers."
         },
         {
           "key": "freshness",
@@ -2474,5 +2474,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "4c742adaa672c1a17ae4b3a925338ee48224ce750d394301954b07fb7579267d"
+  "revision": "ac9520b952b0212bf83e2cc1e253266e91d13beb88aa7af6cf9933d146e7e53a"
 }
