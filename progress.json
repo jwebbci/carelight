@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T17:48:32+00:00",
+  "updatedAt": "2026-12-26T18:34:42+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [],
@@ -10,7 +10,7 @@
     "verifiedAt": "2026-12-26T16:59:06.736277+00:00",
     "note": "Build 90 is available in the existing TestFlight groups. Georgia’s limited preview now includes follows and a source-linked update inbox; automatic Georgia monitoring is not ready yet."
   },
-  "latestUpdate": "Georgia’s report reader and private report confirmation now share one verified report version. Build90 remains available. Automatic Georgia checks and phone alerts are still unfinished.",
+  "latestUpdate": "Georgia passed its first live source-to-inbox refresh check: six reports were checked, published and safely retried. Their facts were unchanged, so no alert was sent. Automatic daily checks and Georgia phone alerts are still being completed.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -42,15 +42,15 @@
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "Georgia follows are live, and the report reader and private confirmation now use the same verified version. Automatic update publication is not running yet.",
-          "nextAction": "Connect completed source batches to the private inbox, preserving quiet baselines and safe retries."
+          "detail": "A real six-report refresh reached the published reports and private admission. Exact retries stayed quiet; ordinary app services remained available.",
+          "nextAction": "Connect this verified path to supervised daily batches and keep report versions aligned."
         },
         {
           "key": "freshness",
           "label": "Daily checks",
           "status": "working",
-          "detail": "An earlier 16-provider daily check and saved-record recovery check passed. Statewide daily monitoring and Georgia alerts are still being completed.",
-          "nextAction": "Establish broader rolling daily capacity and Georgia alerts; the limited check does not prove statewide monitoring."
+          "detail": "One live six-report source-to-app cycle passed. This is a manual canary, not statewide automatic monitoring or proof of phone delivery.",
+          "nextAction": "Complete supervised daily operation and compatible client status, then verify rolling capacity and Georgia alerts."
         },
         {
           "key": "iphone",
@@ -67,7 +67,7 @@
           "nextAction": "Keep this preview available while finishing full-state launch gates. Public App Store review is unchanged."
         }
       ],
-      "workingOn": "Connecting completed source checks to Georgia inbox updates; further state expansion is on hold afterward.",
+      "workingOn": "Connecting supervised daily Georgia checks and compatible monitoring status; broader coverage and phone delivery remain unfinished.",
       "partialMilestones": [
         1,
         2,
@@ -2472,5 +2472,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "ae26bf66c6f6e548d09c4901859bb40d9c3d83238cffb13cd2239669b38ee389"
+  "revision": "5b2bd030f48f0574b3b4606ab7b4411b08b2756d449f0733830a3c7c661f3871"
 }
