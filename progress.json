@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T21:22:17.221038+00:00",
+  "updatedAt": "2026-12-26T21:53:04.003608+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [],
@@ -10,7 +10,7 @@
     "verifiedAt": "2026-12-26T19:07:42+00:00",
     "note": "Georgia follow preview with clearer, compatible checking status. Automatic Georgia checks and phone alerts are still unfinished."
   },
-  "latestUpdate": "Checking is running again in Virginia, Texas, California and South Carolina, with successful source work observed in each. Georgia’s 16-provider batch admission passed on the secondary server; recurring automatic updates are still being connected. Build 91 remains available.",
+  "latestUpdate": "Georgia’s restricted server trigger passed its Linux checks. Its deployment needs one specific server-access approval. Existing records and TestFlight build 91 remain available.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -48,9 +48,9 @@
         {
           "key": "freshness",
           "label": "Daily checks",
-          "status": "working",
-          "detail": "The finite source-to-app update passed. Admission for a 16-provider batch also passed against saved histories on the secondary server. Recurring automatic monitoring and Georgia phone delivery remain unfinished.",
-          "nextAction": "Connect the restricted server trigger and recoverable batch handoff to recurring scheduling, then verify failure handling and Georgia alerts."
+          "status": "blocked",
+          "detail": "The verified batch connection and restricted server trigger are prepared. The next server-access change needs owner approval; recurring checks and Georgia phone delivery remain unfinished.",
+          "nextAction": "Approve the prepared restricted server connection, then finish scheduled handoff, failure recovery and Georgia alert checks."
         },
         {
           "key": "iphone",
@@ -2472,5 +2472,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "a85f207ac84b104f9858061a5f9a66c936a72ea98545854d659b6f9a63bab8e5"
+  "revision": "9a76401e6d5629ad5c1013bb3ad1916d9ca4a3d257f7686a5d5b0bd74a0a23e4"
 }
