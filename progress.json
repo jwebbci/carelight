@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T19:11:56+00:00",
+  "updatedAt": "2026-12-26T20:29:16+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [],
@@ -10,7 +10,7 @@
     "verifiedAt": "2026-12-26T19:07:42+00:00",
     "note": "Georgia follow preview with clearer, compatible checking status. Automatic Georgia checks and phone alerts are still unfinished."
   },
-  "latestUpdate": "Build 91 is now available in TestFlight with clearer Georgia checking status. The first live six-report refresh passed without false alerts. Automatic checks, Georgia phone alerts and broader coverage are still in progress.",
+  "latestUpdate": "Georgia’s finite server-run update passed, with original inspection dates preserved and no duplicate alerts. We’re reviewing daily-check reliability in the existing states before unattended scheduling. Saved records and TestFlight build 91 remain available.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -36,21 +36,21 @@
           "label": "Source records",
           "status": "working",
           "detail": "248 verified histories are published. Unpublished outcomes stay unknown, with original reports available.",
-          "nextAction": "Expand verified histories from the official directory, keeping earlier attempts and unavailable documents separate."
+          "nextAction": "Finish the automatic checking path, then expand verified histories from the official directory without hiding unavailable records."
         },
         {
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "A real six-report refresh reached the published reports and private admission. Exact retries stayed quiet; ordinary app services remained available.",
-          "nextAction": "Connect this verified path to supervised daily batches and keep report versions aligned."
+          "detail": "A server-run nine-report check reached the published records and saved follow record. Exact retries stayed quiet, and the ordinary app services remained available.",
+          "nextAction": "Connect this verified path to automatic daily scheduling and keep saved report versions bounded."
         },
         {
           "key": "freshness",
           "label": "Daily checks",
           "status": "working",
-          "detail": "One live six-report source-to-app cycle passed. This is a manual canary, not statewide automatic monitoring or proof of phone delivery.",
-          "nextAction": "Complete supervised daily operation and compatible client status, then verify rolling capacity and Georgia alerts."
+          "detail": "The finite secondary-server check and app publication pass. This is not yet automatic daily monitoring or proof of Georgia phone delivery.",
+          "nextAction": "Connect automatic scheduling, safe failure handling and limited retained versions, then verify Georgia alerts."
         },
         {
           "key": "iphone",
@@ -67,7 +67,7 @@
           "nextAction": "Keep this preview available while finishing full-state launch gates. Public App Store review is unchanged."
         }
       ],
-      "workingOn": "Connecting supervised daily Georgia checks and compatible monitoring status; broader coverage and phone delivery remain unfinished.",
+      "workingOn": "Connecting automatic daily checks to the verified server-to-app path; broader coverage and Georgia phone delivery remain unfinished.",
       "partialMilestones": [
         1,
         2,
@@ -104,9 +104,9 @@
         {
           "key": "freshness",
           "label": "Daily checks",
-          "status": "working",
-          "detail": "The existing daily-check service restarted successfully and stayed running during follow-up observation.",
-          "nextAction": "Continue monitoring real checks; the original startup failure was not reproduced."
+          "status": "blocked",
+          "detail": "The existing collector service is marked failed and its recorded runtime is no longer current. Saved records remain available; daily checking needs attention.",
+          "nextAction": "Review the recorded startup failure and recover checking with the existing source and safety limits."
         },
         {
           "key": "iphone",
@@ -159,9 +159,9 @@
         {
           "key": "freshness",
           "label": "Daily checks",
-          "status": "working",
-          "detail": "The existing daily-check service restarted successfully and stayed running during follow-up observation.",
-          "nextAction": "Continue monitoring real checks; the original startup failure was not reproduced."
+          "status": "blocked",
+          "detail": "The existing collector service is marked failed and its recorded runtime is no longer current. Saved records remain available; daily checking needs attention.",
+          "nextAction": "Review the recorded startup failure and recover checking with the existing source and safety limits."
         },
         {
           "key": "iphone",
@@ -214,9 +214,9 @@
         {
           "key": "freshness",
           "label": "Daily checks",
-          "status": "working",
-          "detail": "The existing daily-check service restarted successfully and stayed running during follow-up observation.",
-          "nextAction": "Continue monitoring real checks; the original startup failure was not reproduced."
+          "status": "blocked",
+          "detail": "The existing collector service is marked failed and its recorded runtime is no longer current. Saved records remain available; daily checking needs attention.",
+          "nextAction": "Review the recorded startup failure and recover checking with the existing source and safety limits."
         },
         {
           "key": "iphone",
@@ -269,9 +269,9 @@
         {
           "key": "freshness",
           "label": "Daily checks",
-          "status": "working",
-          "detail": "The existing daily-check service restarted successfully and stayed running during follow-up observation.",
-          "nextAction": "Continue monitoring real checks; the original startup failure was not reproduced."
+          "status": "blocked",
+          "detail": "The existing collector service is marked failed and its recorded runtime is no longer current. Saved records remain available; daily checking needs attention.",
+          "nextAction": "Review the recorded startup failure and recover checking with the existing source and safety limits."
         },
         {
           "key": "iphone",
@@ -2472,5 +2472,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "205a45a7a96a545c57fa6b54647c401d9d04a034cc636697674869e4520e2e38"
+  "revision": "a91e4e6f41c384f5b1337c1424706aae47549ff2e7325c02cd56bd9d64946ef6"
 }
