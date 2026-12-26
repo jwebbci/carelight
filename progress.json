@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T08:23:11.503862+00:00",
+  "updatedAt": "2026-12-26T09:06:29.175285+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -10,9 +10,9 @@
     "version": "1.2.0",
     "build": 89,
     "verifiedAt": "2026-12-26T07:45:11.184280+00:00",
-    "note": "Build 89 is available in the existing TestFlight groups. Explore Georgia records in Discover to browse 219 providers and 1,604 verified reports."
+    "note": "Build 89 is available in the existing TestFlight groups. Explore Georgia records in Discover to browse 221 providers and 1,634 verified reports."
   },
-  "latestUpdate": "Georgia’s preview now includes 219 providers and 1,604 reports. A recurring cover-page format is supported while keeping unavailable assessment results clearly unknown. Broader coverage and Georgia-wide daily alerts are still in development.",
+  "latestUpdate": "Georgia’s preview now includes 221 providers and 1,634 reports. Another complete history is available, with missing printed times clearly distinguished from state listing times. Broader coverage and Georgia-wide daily alerts are still in development.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -30,14 +30,14 @@
       "name": "Georgia",
       "status": "active",
       "completed": 1,
-      "scope": "Limited Georgia preview available in TestFlight build 89 with 219 providers and 1,604 reports. Statewide coverage remains unfinished.",
+      "scope": "Limited Georgia preview available in TestFlight build 89 with 221 providers and 1,634 reports. Statewide coverage remains unfinished.",
       "note": "The current official export lists 4,078 licenses. Some histories remain held for printed-license mismatches.",
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "219 verified histories are published. Complete cover copies remain unknown results, with original records available.",
+          "detail": "221 verified histories are published. Complete cover copies remain unknown results, with original records available.",
           "nextAction": "Support the remaining verified source formats and preserve records whose license does not match."
         },
         {
@@ -2473,5 +2473,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "02680150714fd906aedb6447c85d693ea4068bad35a24c583d420c30e3d7fb89"
+  "revision": "af4f7d5a385a1dfa0126fdceb300f797d09de1dc30f89f527941ccd7b6bd6217"
 }
