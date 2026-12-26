@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T03:36:17.201696+00:00",
+  "updatedAt": "2026-12-26T04:35:15.448126+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -8,11 +8,11 @@
   "lastState": "NY",
   "latestBeta": {
     "version": "1.2.0",
-    "build": 87,
-    "verifiedAt": "2026-12-26T03:36:17.201696+00:00",
-    "note": "Build 87 is available in the existing TestFlight groups. Discover now has a Georgia preview with one daycare and 21 verified reports. Search CCLC-55312 to try it."
+    "build": 88,
+    "verifiedAt": "2026-12-26T04:35:15.448126+00:00",
+    "note": "Build 88 is available in the existing TestFlight groups. Explore Georgia records in Discover to browse 209 providers and 1,551 verified reports."
   },
-  "latestUpdate": "Georgia’s first connected preview is in TestFlight. Coverage is limited to one daycare. Wider coverage and Georgia daily alerts are still in development.",
+  "latestUpdate": "Georgia’s preview now includes 209 providers and 1,551 reports. We’re collecting more histories from the current 4,078-license export. Georgia-wide daily alerts remain in development.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -30,22 +30,22 @@
       "name": "Georgia",
       "status": "active",
       "completed": 1,
-      "scope": "Limited Georgia preview available in TestFlight build 87. One provider with 21 reports; statewide coverage remains unfinished.",
-      "note": "We’ve checked records for 211 of Georgia’s 4,080 listed licenses. Two histories are on hold because the license numbers don’t match.",
+      "scope": "Limited Georgia preview available in TestFlight build 88 with 209 providers and 1,551 reports. Statewide coverage remains unfinished.",
+      "note": "The current official export lists 4,078 licenses. Two saved histories remain on hold for license mismatches.",
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "For 209 providers, we matched 1,551 reports and 52 attempted visits to the state’s visit lists. Seven other reports match the visit times but show different licenses.",
-          "nextAction": "Keep the two histories on hold until state records clarify which license each report belongs to."
+          "detail": "209 verified histories are published. The latest directory export has 4,078 licenses. Directory differences are being kept separate from inspection outcomes.",
+          "nextAction": "Review the next finite collection order and publish only histories that pass source and identity checks."
         },
         {
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "The live Georgia service returned all 21 report links and 153 assessment entries. The existing states remain on their service.",
-          "nextAction": "Publish additional independently verified histories from the secondary worker."
+          "detail": "All 209 published history counts match their verified source packets. Full report links and assessment guides are served by the separate Georgia reader.",
+          "nextAction": "Continue publishing verified compact results while keeping original PDFs and heavy processing on the secondary."
         },
         {
           "key": "freshness",
@@ -58,8 +58,8 @@
           "key": "iphone",
           "label": "iPhone experience",
           "status": "working",
-          "detail": "Live iPhone search, report opening and return passed. Build 87 is Testing in both existing groups.",
-          "nextAction": "Verify broader coverage and follow/alert behavior before claiming Georgia support is complete."
+          "detail": "Connected search, report opening and return passed. Build 88 is available in both existing TestFlight groups.",
+          "nextAction": "Keep the current preview usable while completing broader coverage and Georgia follow/alert integration."
         },
         {
           "key": "release",
@@ -69,7 +69,7 @@
           "nextAction": "Begin when this state reaches the active work queue."
         }
       ],
-      "workingOn": "Expanding beyond the first live Georgia provider while keeping daily checks, identity holds and server storage honest.",
+      "workingOn": "Collecting histories for previously unrequested providers on the secondary server and preparing Georgia daily updates.",
       "partialMilestones": [
         1
       ],
@@ -2470,5 +2470,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "55c3373d87b9e4044d30af47c0f0e06f0a31aa8e213caabbf4a23b0cc8d41701"
+  "revision": "daca3cbdf541518f195a00161516839e6b51c10055c65ca89d3bc6787f9af010"
 }
