@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T06:31:05.044722+00:00",
+  "updatedAt": "2026-12-26T03:36:17.201696+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -8,11 +8,11 @@
   "lastState": "NY",
   "latestBeta": {
     "version": "1.2.0",
-    "build": 86,
-    "verifiedAt": "2026-12-20T14:51:26.462450+00:00",
-    "note": "Build 86 is available in the same TestFlight groups. Search is clearer with larger text; coverage and report-format limits are unchanged."
+    "build": 87,
+    "verifiedAt": "2026-12-26T03:36:17.201696+00:00",
+    "note": "Build 87 is available in the existing TestFlight groups. Discover now has a Georgia preview with one daycare and 21 verified reports. Search CCLC-55312 to try it."
   },
-  "latestUpdate": "Georgia search now keeps your search terms if the list changes while you browse. We tested this in an iPhone simulator. Georgia isn’t in TestFlight yet.",
+  "latestUpdate": "Georgia’s first connected preview is in TestFlight. Coverage is limited to one daycare. Wider coverage and Georgia daily alerts are still in development.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -30,7 +30,7 @@
       "name": "Georgia",
       "status": "active",
       "completed": 1,
-      "scope": "Official source verified. Georgia is still in development and isn’t available in the app yet.",
+      "scope": "Limited Georgia preview available in TestFlight build 87. One provider with 21 reports; statewide coverage remains unfinished.",
       "note": "We’ve checked records for 211 of Georgia’s 4,080 listed licenses. Two histories are on hold because the license numbers don’t match.",
       "tracks": [
         {
@@ -43,9 +43,9 @@
         {
           "key": "api",
           "label": "App connection",
-          "status": "waiting",
-          "detail": "Connecting Georgia records to the app is waiting on approval. We’ve tested search and report links separately.",
-          "nextAction": "After approval, check that all 21 reports for one daycare open under the right license."
+          "status": "working",
+          "detail": "The live Georgia service returned all 21 report links and 153 assessment entries. The existing states remain on their service.",
+          "nextAction": "Publish additional independently verified histories from the secondary worker."
         },
         {
           "key": "freshness",
@@ -58,8 +58,8 @@
           "key": "iphone",
           "label": "iPhone experience",
           "status": "working",
-          "detail": "In our iPhone test, a search went from 24 matches to 19. The first page was one tap away, and the county stayed in the search box.",
-          "nextAction": "Check VoiceOver and opening a real state profile once connected."
+          "detail": "Live iPhone search, report opening and return passed. Build 87 is Testing in both existing groups.",
+          "nextAction": "Verify broader coverage and follow/alert behavior before claiming Georgia support is complete."
         },
         {
           "key": "release",
@@ -69,7 +69,7 @@
           "nextAction": "Begin when this state reaches the active work queue."
         }
       ],
-      "workingOn": "Checking how quickly we can refresh Georgia records and keep the daycares you follow up to date.",
+      "workingOn": "Expanding beyond the first live Georgia provider while keeping daily checks, identity holds and server storage honest.",
       "partialMilestones": [
         1
       ],
@@ -2470,5 +2470,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "60f7d7150812fca5d9f7306291c039589967bf47bea504aeac5a9ba59034887d"
+  "revision": "55c3373d87b9e4044d30af47c0f0e06f0a31aa8e213caabbf4a23b0cc8d41701"
 }
