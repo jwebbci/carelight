@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T12:55:02.888388+00:00",
+  "updatedAt": "2026-12-26T14:04:24.921428+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -10,9 +10,9 @@
     "version": "1.2.0",
     "build": 89,
     "verifiedAt": "2026-12-26T07:45:11.184280+00:00",
-    "note": "Build 89 is available in the existing TestFlight groups. Explore Georgia records in Discover: 231 providers and 1,704 verified reports."
+    "note": "Build 89 is available in the existing TestFlight groups. Explore Georgia records in Discover: 237 providers and 1,753 verified reports."
   },
-  "latestUpdate": "Georgia’s preview now has 231 providers and 1,704 reports. We’re continuing broader coverage and Georgia monitoring.",
+  "latestUpdate": "Georgia’s preview now has 237 providers and 1,753 reports. We’re continuing broader coverage and Georgia monitoring.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -30,21 +30,21 @@
       "name": "Georgia",
       "status": "active",
       "completed": 1,
-      "scope": "Limited Georgia preview in TestFlight 89: 231 providers and 1,704 reports. Statewide coverage is unfinished.",
+      "scope": "Limited Georgia preview in TestFlight 89: 237 providers and 1,753 reports. Statewide coverage is unfinished.",
       "note": "Explore Georgia records in Discover. Attempted visits and unavailable documents stay separate from completed inspection results.",
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "231 verified histories are published. Unpublished outcomes stay unknown, with original reports available.",
-          "nextAction": "Support the remaining verified source formats and preserve records whose license does not match."
+          "detail": "237 verified histories are published. Unpublished outcomes stay unknown, with original reports available.",
+          "nextAction": "Expand verified histories from the official directory, keeping earlier attempts and unavailable documents separate."
         },
         {
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "The preview serves 231 providers and 1,704 reports. All 11 reports in the newest history passed live checks.",
+          "detail": "The preview serves 237 providers and 1,753 reports. All 17 reports in the newest history passed live checks.",
           "nextAction": "Continue publishing verified compact results while keeping original PDFs and heavy processing on the secondary."
         },
         {
@@ -2474,5 +2474,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "62caf5e834cea4862a52bec3d1298c68e268d7909834adbdb41cfa752b49f9d6"
+  "revision": "c6a49a7780187945f678250a07f8f707960035015197da6e3cacc2893a1761ec"
 }
