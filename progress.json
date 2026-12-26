@@ -1,10 +1,8 @@
 {
-  "updatedAt": "2026-12-26T17:04:44.372935+00:00",
+  "updatedAt": "2026-12-26T17:48:32+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
-  "nextStates": [
-    "FL"
-  ],
+  "nextStates": [],
   "lastState": "NY",
   "latestBeta": {
     "version": "1.2.0",
@@ -12,7 +10,7 @@
     "verifiedAt": "2026-12-26T16:59:06.736277+00:00",
     "note": "Build 90 is available in the existing TestFlight groups. Georgia’s limited preview now includes follows and a source-linked update inbox; automatic Georgia monitoring is not ready yet."
   },
-  "latestUpdate": "Georgia’s follow preview is now live in TestFlight 90, with 248 providers and 1,825 saved reports. The iPhone flow and real-service follow/unfollow check passed. Wider coverage and automatic updates remain in progress.",
+  "latestUpdate": "Georgia’s report reader and private report confirmation now share one verified report version. Build90 remains available. Automatic Georgia checks and phone alerts are still unfinished.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -23,7 +21,7 @@
   ],
   "progressMeaning": "Bars count six launch milestones, not hours remaining or the share of every inspection collected. Each milestone needs its own verification. Available states have different source limits; ongoing monitoring is not a promise of perfect reliability.",
   "refreshMeaning": "This page checks for published updates every minute. The timestamp changes only when a progress update is published; it is not a live activity feed.",
-  "expansionNote": "Georgia is in progress. Florida is next, and New York will be last. Android remains paused.",
+  "expansionNote": "We’re finishing Georgia, then focusing on reliability and the app experience. Further state expansion is on hold for now. Android remains paused.",
   "states": [
     {
       "code": "GA",
@@ -44,8 +42,8 @@
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "Saving and removing Georgia follows is live. The inbox and source-linked report opening are connected; automatic update publication is not yet running.",
-          "nextAction": "Connect fresh state checks to published updates, then verify monitoring and alert behaviour."
+          "detail": "Georgia follows are live, and the report reader and private confirmation now use the same verified version. Automatic update publication is not running yet.",
+          "nextAction": "Connect completed source batches to the private inbox, preserving quiet baselines and safe retries."
         },
         {
           "key": "freshness",
@@ -69,7 +67,7 @@
           "nextAction": "Keep this preview available while finishing full-state launch gates. Public App Store review is unchanged."
         }
       ],
-      "workingOn": "Connecting automatic updates and expanding verified Georgia histories.",
+      "workingOn": "Connecting completed source checks to Georgia inbox updates; further state expansion is on hold afterward.",
       "partialMilestones": [
         1,
         2,
@@ -80,54 +78,6 @@
       "verifiedMilestones": [
         0
       ]
-    },
-    {
-      "code": "FL",
-      "name": "Florida",
-      "status": "queued",
-      "completed": 0,
-      "scope": "Not available in Carelight yet.",
-      "note": "Integration has not started. A source link alone does not mean this state is supported.",
-      "tracks": [
-        {
-          "key": "records",
-          "label": "Source records",
-          "status": "not_started",
-          "detail": "This work has not started for this state.",
-          "nextAction": "Begin when this state reaches the active work queue."
-        },
-        {
-          "key": "api",
-          "label": "App connection",
-          "status": "not_started",
-          "detail": "This work has not started for this state.",
-          "nextAction": "Begin when this state reaches the active work queue."
-        },
-        {
-          "key": "freshness",
-          "label": "Daily checks",
-          "status": "not_started",
-          "detail": "This work has not started for this state.",
-          "nextAction": "Begin when this state reaches the active work queue."
-        },
-        {
-          "key": "iphone",
-          "label": "iPhone experience",
-          "status": "not_started",
-          "detail": "This work has not started for this state.",
-          "nextAction": "Begin when this state reaches the active work queue."
-        },
-        {
-          "key": "release",
-          "label": "TestFlight release",
-          "status": "not_started",
-          "detail": "This work has not started for this state.",
-          "nextAction": "Begin when this state reaches the active work queue."
-        }
-      ],
-      "workingOn": "",
-      "partialMilestones": [],
-      "verifiedMilestones": []
     },
     {
       "code": "VA",
@@ -640,6 +590,54 @@
     {
       "code": "DE",
       "name": "Delaware",
+      "status": "queued",
+      "completed": 0,
+      "scope": "Not available in Carelight yet.",
+      "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "tracks": [
+        {
+          "key": "records",
+          "label": "Source records",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "api",
+          "label": "App connection",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "freshness",
+          "label": "Daily checks",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "iphone",
+          "label": "iPhone experience",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "release",
+          "label": "TestFlight release",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        }
+      ],
+      "workingOn": "",
+      "partialMilestones": [],
+      "verifiedMilestones": []
+    },
+    {
+      "code": "FL",
+      "name": "Florida",
       "status": "queued",
       "completed": 0,
       "scope": "Not available in Carelight yet.",
@@ -2474,5 +2472,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "f253afc25f0149c58a001e06e87e361dc46992eb36e0ed7f9ef6c2bf568b97c5"
+  "revision": "ae26bf66c6f6e548d09c4901859bb40d9c3d83238cffb13cd2239669b38ee389"
 }
