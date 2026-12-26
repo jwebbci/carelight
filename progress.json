@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T09:06:29.175285+00:00",
+  "updatedAt": "2026-12-26T09:33:20.257588+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-26T07:45:11.184280+00:00",
     "note": "Build 89 is available in the existing TestFlight groups. Explore Georgia records in Discover to browse 221 providers and 1,634 verified reports."
   },
-  "latestUpdate": "Georgia’s preview now includes 221 providers and 1,634 reports. Another complete history is available, with missing printed times clearly distinguished from state listing times. Broader coverage and Georgia-wide daily alerts are still in development.",
+  "latestUpdate": "Georgia’s preview includes 221 providers and 1,634 reports. Four fresh history checks have reached the live app without false alerts. Broader coverage and Georgia-wide daily alerts are still in development.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -44,15 +44,15 @@
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "All earlier 218 histories retain the same public responses. The seven newly published report links and guides pass live checks.",
+          "detail": "The preview has 221 providers and 1,634 reports. New histories and refreshed report links pass live checks before publication.",
           "nextAction": "Continue publishing verified compact results while keeping original PDFs and heavy processing on the secondary."
         },
         {
           "key": "freshness",
           "label": "Daily checks",
           "status": "working",
-          "detail": "We rechecked 25 reports at two centers. The latest center took 28 seconds. We need to average about 21 seconds or less per provider to finish in a day.",
-          "nextAction": "Test the update schedule with the live connection. In a simulation, followed daycares took turns with other providers waiting for a check."
+          "detail": "Four provider histories have been checked against Georgia again and verified in the live app. Attempted visits remain separate from completed inspections.",
+          "nextAction": "Finish the current finite update order, compare the saved histories and publish verified changes. Statewide daily capacity and alerts remain unfinished."
         },
         {
           "key": "iphone",
@@ -69,7 +69,7 @@
           "nextAction": "Begin when this state reaches the active work queue."
         }
       ],
-      "workingOn": "Completing remaining source formats from saved originals, while expanding verified Georgia coverage.",
+      "workingOn": "Expanding verified histories and testing complete source-to-app daily updates.",
       "partialMilestones": [
         1,
         2,
@@ -2473,5 +2473,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "af4f7d5a385a1dfa0126fdceb300f797d09de1dc30f89f527941ccd7b6bd6217"
+  "revision": "65f666fe0872cace2480f1b3c9250339f7f53ca318bed32dedd480ef0ec0d878"
 }
