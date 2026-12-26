@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T04:47:53.033154+00:00",
+  "updatedAt": "2026-12-26T05:09:12.534276+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -10,9 +10,9 @@
     "version": "1.2.0",
     "build": 88,
     "verifiedAt": "2026-12-26T04:35:15.448126+00:00",
-    "note": "Build 88 is available in the existing TestFlight groups. Explore Georgia records in Discover to browse 210 providers and 1,554 verified reports."
+    "note": "Build 88 is available in the existing TestFlight groups. Explore Georgia records in Discover to browse 212 providers and 1,567 verified reports."
   },
-  "latestUpdate": "Georgia’s preview now includes 210 providers and 1,554 reports. We’re collecting more histories from the current 4,078-license export. Georgia-wide daily alerts remain in development.",
+  "latestUpdate": "Georgia’s preview now includes 212 providers and 1,567 reports. We’re collecting more histories from the current 4,078-license export. Georgia-wide daily alerts remain in development.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -30,21 +30,21 @@
       "name": "Georgia",
       "status": "active",
       "completed": 1,
-      "scope": "Limited Georgia preview available in TestFlight build 88 with 210 providers and 1,554 reports. Statewide coverage remains unfinished.",
+      "scope": "Limited Georgia preview available in TestFlight build 88 with 212 providers and 1,567 reports. Statewide coverage remains unfinished.",
       "note": "The current official export lists 4,078 licenses. Two saved histories remain on hold for license mismatches.",
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "210 verified histories are published. The latest directory export has 4,078 licenses. Directory differences are being kept separate from inspection outcomes.",
+          "detail": "212 verified histories are published. The latest directory export has 4,078 licenses. Directory differences are being kept separate from inspection outcomes.",
           "nextAction": "Review the next finite collection order and publish only histories that pass source and identity checks."
         },
         {
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "All 210 published history counts match their verified source packets. Full report links and assessment guides are served by the separate Georgia reader.",
+          "detail": "All 212 published history counts match their verified source packets. Full report links and assessment guides are served by the separate Georgia reader.",
           "nextAction": "Continue publishing verified compact results while keeping original PDFs and heavy processing on the secondary."
         },
         {
@@ -2470,5 +2470,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "9d68f46fa0bee8b641565ff717fd7cf7082d46b6c6e58e2705775a1b385de925"
+  "revision": "b979485901fa8049d3be4ed36f08a349e3168295b0eae2bee3e45ded79d13681"
 }
