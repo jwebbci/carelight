@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T10:28:05.493624+00:00",
+  "updatedAt": "2026-12-26T10:47:43.070011+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -10,9 +10,9 @@
     "version": "1.2.0",
     "build": 89,
     "verifiedAt": "2026-12-26T07:45:11.184280+00:00",
-    "note": "Build 89 is available in the existing TestFlight groups. Explore Georgia records in Discover to browse 221 providers and 1,634 verified reports."
+    "note": "Build 89 is available in the existing TestFlight groups. Explore Georgia records in Discover to browse 222 providers and 1,639 verified reports."
   },
-  "latestUpdate": "Georgia’s preview includes 221 providers and 1,634 reports. Sixteen history refreshes and a saved-record recovery check are verified. We’re expanding coverage; Georgia-wide monitoring and alerts are still in development.",
+  "latestUpdate": "Georgia’s preview now has 222 providers and 1,639 reports. Sixteen history refreshes and a saved-record recovery check are verified. We’re continuing broader coverage and Georgia monitoring.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -30,21 +30,21 @@
       "name": "Georgia",
       "status": "active",
       "completed": 1,
-      "scope": "Limited Georgia preview available in TestFlight build 89 with 221 providers and 1,634 reports. Statewide coverage remains unfinished.",
-      "note": "Georgia’s preview includes 221 providers and 1,634 reports. Sixteen history refreshes and a saved-record recovery check are verified. We’re expanding coverage; Georgia-wide monitoring and alerts are still in development.",
+      "scope": "Limited Georgia preview in TestFlight89:222providers/1639reports. Statewide coverage is unfinished.",
+      "note": "Georgia’s preview now has 222 providers and 1,639 reports. Sixteen history refreshes and a saved-record recovery check are verified. We’re continuing broader coverage and Georgia monitoring.",
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "221 verified histories are published. Complete cover copies remain unknown results, with original records available.",
+          "detail": "222 verified histories are published. Reports without a published outcome stay unknown, with originals available.",
           "nextAction": "Support the remaining verified source formats and preserve records whose license does not match."
         },
         {
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "The preview has 221 providers and 1,634 reports. New histories and refreshed report links pass live checks before publication.",
+          "detail": "The preview serves222providers/1639reports; the latest complete five-report history and all its report links pass live checks.",
           "nextAction": "Continue publishing verified compact results while keeping original PDFs and heavy processing on the secondary."
         },
         {
@@ -69,7 +69,7 @@
           "nextAction": "Begin when this state reaches the active work queue."
         }
       ],
-      "workingOn": "Expanding verified coverage and reviewing two retained report-format holds.",
+      "workingOn": "Expanding verified coverage and checking two older correction declarations.",
       "partialMilestones": [
         1,
         2,
@@ -2474,5 +2474,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "63ebeed200c4ebd63bd6b40cc20d876ec99d1fcd635303291e2d2984471b4e49"
+  "revision": "0497dc8fe9c97d452051f76a2d4baabedbc78767cd2ca8205f5d5bb10a208c70"
 }
