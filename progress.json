@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T06:04:24.608616+00:00",
+  "updatedAt": "2026-12-26T06:20:17.692256+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -10,9 +10,9 @@
     "version": "1.2.0",
     "build": 88,
     "verifiedAt": "2026-12-26T04:35:15.448126+00:00",
-    "note": "Build 88 is available in the existing TestFlight groups. Explore Georgia records in Discover to browse 214 providers and 1,578 verified reports."
+    "note": "Build 88 is available in the existing TestFlight groups. Explore Georgia records in Discover to browse 215 providers and 1,584 verified reports."
   },
-  "latestUpdate": "Georgia’s preview now includes 214 providers and 1,578 reports. Attempted visits stay separate from completed inspections. We’re continuing broader coverage; Georgia-wide daily alerts remain in development.",
+  "latestUpdate": "Georgia’s preview now includes 215 providers and 1,584 reports. Original reports stay available, and unknown outcomes stay unknown. We’re continuing broader coverage; Georgia-wide daily alerts remain in development.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -30,21 +30,21 @@
       "name": "Georgia",
       "status": "active",
       "completed": 1,
-      "scope": "Limited Georgia preview available in TestFlight build 88 with 214 providers and 1,578 reports. Statewide coverage remains unfinished.",
+      "scope": "Limited Georgia preview available in TestFlight build 88 with 215 providers and 1,584 reports. Statewide coverage remains unfinished.",
       "note": "The current official export lists 4,078 licenses. Some histories remain held for printed-license mismatches.",
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "214 verified histories are published. Two attempted visits in the latest history are shown separately with their observed document availability.",
+          "detail": "215 verified histories are published. Some newly captured reports use an additional room-space worksheet; we’re checking that format before including them.",
           "nextAction": "Review the next finite collection order and publish only histories that pass source and identity checks."
         },
         {
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "All 214 published history counts match their verified source packets. The latest five original-report links and assessment guides pass live verification.",
+          "detail": "All 215 published history counts match their verified source packets. The latest six report links and guides pass live verification, with an unknown cover kept separate from a clean result.",
           "nextAction": "Continue publishing verified compact results while keeping original PDFs and heavy processing on the secondary."
         },
         {
@@ -2473,5 +2473,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "21336cd811ac8009b890b99d966f188bf2d8f01cf7fce14ee85e2f3b8c8275bf"
+  "revision": "154ce359498db05d990cc045d95ee9658d9afb41f3aa45742957b5a173155c4c"
 }
