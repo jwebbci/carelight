@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T19:10:53+00:00",
+  "updatedAt": "2026-12-26T19:11:56+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [],
@@ -10,7 +10,7 @@
     "verifiedAt": "2026-12-26T19:07:42+00:00",
     "note": "Georgia follow preview with clearer, compatible checking status. Automatic Georgia checks and phone alerts are still unfinished."
   },
-  "latestUpdate": "Build91is available in TestFlight with clearer Georgia checking status. The live six-report refresh and safe retry passed; automatic daily checks, phone alerts and broader Georgia coverage remain in progress.",
+  "latestUpdate": "Build 91 is now available in TestFlight with clearer Georgia checking status. The first live six-report refresh passed without false alerts. Automatic checks, Georgia phone alerts and broader coverage are still in progress.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -56,14 +56,14 @@
           "key": "iphone",
           "label": "iPhone experience",
           "status": "working",
-          "detail": "Build91is available with clearer checking status and support for future active/inactive service flags. Earlier follow, inbox, exact-report and return checks remain accepted.",
+          "detail": "Build 91 is available with clearer checking status. The follow, inbox and report-opening flow remains unchanged; broader monitoring and phone checks are next.",
           "nextAction": "Verify the remaining monitoring and Georgia phone-routing rollout before enabling those services."
         },
         {
           "key": "release",
           "label": "TestFlight release",
           "status": "verified",
-          "detail": "The limited preview in build91is Apple Testing in the unchanged approved groups, with exact notes and memberships verified.",
+          "detail": "Build 91 is available to the existing test groups. The notes, access and Apple Testing status are verified.",
           "nextAction": "Keep this preview available while finishing full-state launch gates. Public App Store review is unchanged."
         }
       ],
@@ -2472,5 +2472,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "f185940efe8b0660dbf57c054505ba7a22156bf3cd7c7e398381145b5dd069fd"
+  "revision": "205a45a7a96a545c57fa6b54647c401d9d04a034cc636697674869e4520e2e38"
 }
