@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T23:17:25.004244+00:00",
+  "updatedAt": "2026-12-26T23:59:24.174852+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [],
@@ -10,7 +10,7 @@
     "verifiedAt": "2026-12-26T19:07:42+00:00",
     "note": "Georgia follow preview with clearer, compatible checking status. Automatic Georgia checks and phone alerts are still unfinished."
   },
-  "latestUpdate": "Georgia’s secure server connection is installed and verified. Next we’re connecting accepted report batches to daily updates. Build 91 remains available while monitoring and broader coverage are finished.",
+  "latestUpdate": "Georgia’s secure server trigger is working. The next read-only batch-result update is tested and prepared, with one separate access approval pending. Existing records and build 91 remain available.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -48,9 +48,9 @@
         {
           "key": "freshness",
           "label": "Daily checks",
-          "status": "working",
-          "detail": "The restricted server trigger is installed and its connection is verified. Scheduled updates and Georgia phone delivery are still unfinished.",
-          "nextAction": "Finish the accepted-report handoff and verify a complete daily update before enabling recurring checks."
+          "status": "blocked",
+          "detail": "The secure server trigger is installed. A separate approval is pending for the tested read-only batch-result update; recurring checks and Georgia phone alerts remain unfinished.",
+          "nextAction": "Approve the prepared result-mode update, then verify a complete daily update before enabling recurring checks."
         },
         {
           "key": "iphone",
@@ -2472,5 +2472,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "cf1525ec81cdfcd0b5c41b58bba47c5e733215acf9c8ab9c773be69222e02c31"
+  "revision": "926e8b4cd7d344016231b573acd8914794eff6b18c6ad649bc01f5685d4b676d"
 }
