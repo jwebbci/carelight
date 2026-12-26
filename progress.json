@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-26T18:34:42+00:00",
+  "updatedAt": "2026-12-26T19:10:53+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [],
   "lastState": "NY",
   "latestBeta": {
     "version": "1.2.0",
-    "build": 90,
-    "verifiedAt": "2026-12-26T16:59:06.736277+00:00",
-    "note": "Build 90 is available in the existing TestFlight groups. Georgia’s limited preview now includes follows and a source-linked update inbox; automatic Georgia monitoring is not ready yet."
+    "build": 91,
+    "verifiedAt": "2026-12-26T19:07:42+00:00",
+    "note": "Georgia follow preview with clearer, compatible checking status. Automatic Georgia checks and phone alerts are still unfinished."
   },
-  "latestUpdate": "Georgia passed its first live source-to-inbox refresh check: six reports were checked, published and safely retried. Their facts were unchanged, so no alert was sent. Automatic daily checks and Georgia phone alerts are still being completed.",
+  "latestUpdate": "Build91is available in TestFlight with clearer Georgia checking status. The live six-report refresh and safe retry passed; automatic daily checks, phone alerts and broader Georgia coverage remain in progress.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -28,7 +28,7 @@
       "name": "Georgia",
       "status": "active",
       "completed": 1,
-      "scope": "Limited Georgia preview in TestFlight 90: 248 providers and 1,825 reports. Statewide coverage and automatic monitoring are unfinished.",
+      "scope": "Limited Georgia preview in TestFlight 91: 248 providers and 1,825 reports. Statewide coverage and automatic monitoring are unfinished.",
       "note": "Open Explore Georgia records in Discover. Follows and the Georgia inbox are preview features; automatic checks and phone alerts are not available for Georgia yet.",
       "tracks": [
         {
@@ -56,14 +56,14 @@
           "key": "iphone",
           "label": "iPhone experience",
           "status": "working",
-          "detail": "Build 90 is available. Follow, inbox, exact saved report, return and unfollow passed in the iPhone test; a separate live guest-identity check passed too.",
-          "nextAction": "Complete broader Georgia integration and monitoring while keeping the current preview usable."
+          "detail": "Build91is available with clearer checking status and support for future active/inactive service flags. Earlier follow, inbox, exact-report and return checks remain accepted.",
+          "nextAction": "Verify the remaining monitoring and Georgia phone-routing rollout before enabling those services."
         },
         {
           "key": "release",
           "label": "TestFlight release",
           "status": "verified",
-          "detail": "The limited follow preview in build 90 is Apple Testing in the existing groups, with current notes and unchanged memberships verified.",
+          "detail": "The limited preview in build91is Apple Testing in the unchanged approved groups, with exact notes and memberships verified.",
           "nextAction": "Keep this preview available while finishing full-state launch gates. Public App Store review is unchanged."
         }
       ],
@@ -2472,5 +2472,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "5b2bd030f48f0574b3b4606ab7b4411b08b2756d449f0733830a3c7c661f3871"
+  "revision": "f185940efe8b0660dbf57c054505ba7a22156bf3cd7c7e398381145b5dd069fd"
 }
