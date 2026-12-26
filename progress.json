@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T15:24:43.867503+00:00",
+  "updatedAt": "2026-12-26T17:04:44.372935+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -8,11 +8,11 @@
   "lastState": "NY",
   "latestBeta": {
     "version": "1.2.0",
-    "build": 89,
-    "verifiedAt": "2026-12-26T07:45:11.184280+00:00",
-    "note": "Build 89 is available in the existing TestFlight groups. Explore Georgia records in Discover: 248 providers and 1,825 verified reports."
+    "build": 90,
+    "verifiedAt": "2026-12-26T16:59:06.736277+00:00",
+    "note": "Build 90 is available in the existing TestFlight groups. Georgia’s limited preview now includes follows and a source-linked update inbox; automatic Georgia monitoring is not ready yet."
   },
-  "latestUpdate": "Georgia’s preview has 248 providers and 1,825 reports. The private follow-and-update connection has passed backend checks; the iPhone connection is next. These features are not live yet.",
+  "latestUpdate": "Georgia’s follow preview is now live in TestFlight 90, with 248 providers and 1,825 saved reports. The iPhone flow and real-service follow/unfollow check passed. Wider coverage and automatic updates remain in progress.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -30,8 +30,8 @@
       "name": "Georgia",
       "status": "active",
       "completed": 1,
-      "scope": "Limited Georgia preview in TestFlight 89: 248 providers and 1,825 reports. Statewide coverage is unfinished.",
-      "note": "Explore Georgia records in Discover. Attempted visits and unavailable documents stay separate from completed inspection results.",
+      "scope": "Limited Georgia preview in TestFlight 90: 248 providers and 1,825 reports. Statewide coverage and automatic monitoring are unfinished.",
+      "note": "Open Explore Georgia records in Discover. Follows and the Georgia inbox are preview features; automatic checks and phone alerts are not available for Georgia yet.",
       "tracks": [
         {
           "key": "records",
@@ -44,8 +44,8 @@
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "The private follow-and-update connection has passed backend checks. The current TestFlight preview still browses saved reports only.",
-          "nextAction": "Connect the authenticated iPhone follow and inbox flow before enabling it for testers."
+          "detail": "Saving and removing Georgia follows is live. The inbox and source-linked report opening are connected; automatic update publication is not yet running.",
+          "nextAction": "Connect fresh state checks to published updates, then verify monitoring and alert behaviour."
         },
         {
           "key": "freshness",
@@ -58,18 +58,18 @@
           "key": "iphone",
           "label": "iPhone experience",
           "status": "working",
-          "detail": "The correction-note explanation, original-profile link and return passed at normal and largest text sizes. Build 89 is available in both existing TestFlight groups.",
-          "nextAction": "Keep the current preview usable while completing broader coverage and Georgia follow/alert integration."
+          "detail": "Build 90 is available. Follow, inbox, exact saved report, return and unfollow passed in the iPhone test; a separate live guest-identity check passed too.",
+          "nextAction": "Complete broader Georgia integration and monitoring while keeping the current preview usable."
         },
         {
           "key": "release",
           "label": "TestFlight release",
-          "status": "not_started",
-          "detail": "This work has not started for this state.",
-          "nextAction": "Begin when this state reaches the active work queue."
+          "status": "verified",
+          "detail": "The limited follow preview in build 90 is Apple Testing in the existing groups, with current notes and unchanged memberships verified.",
+          "nextAction": "Keep this preview available while finishing full-state launch gates. Public App Store review is unchanged."
         }
       ],
-      "workingOn": "Expanding verified histories and completing Georgia monitoring and alerts.",
+      "workingOn": "Connecting automatic updates and expanding verified Georgia histories.",
       "partialMilestones": [
         1,
         2,
@@ -2474,5 +2474,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "ac9520b952b0212bf83e2cc1e253266e91d13beb88aa7af6cf9933d146e7e53a"
+  "revision": "f253afc25f0149c58a001e06e87e361dc46992eb36e0ed7f9ef6c2bf568b97c5"
 }
