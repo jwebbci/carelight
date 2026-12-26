@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T06:46:45.307924+00:00",
+  "updatedAt": "2026-12-26T07:45:11.184280+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -8,11 +8,11 @@
   "lastState": "NY",
   "latestBeta": {
     "version": "1.2.0",
-    "build": 88,
-    "verifiedAt": "2026-12-26T04:35:15.448126+00:00",
-    "note": "Build 88 is available in the existing TestFlight groups. Explore Georgia records in Discover to browse 216 providers and 1,587 verified reports."
+    "build": 89,
+    "verifiedAt": "2026-12-26T07:45:11.184280+00:00",
+    "note": "Build 89 is available in the existing TestFlight groups. Explore Georgia records in Discover to browse 217 providers and 1,597 verified reports."
   },
-  "latestUpdate": "Georgia’s preview now includes 216 providers and 1,587 reports. Licensing paperwork and attempted visits stay separate from inspection outcomes. Broader coverage and Georgia-wide daily alerts are still in development.",
+  "latestUpdate": "Georgia’s preview now includes 217 providers and 1,597 reports. Correction notes that have not been summarized are clearly labelled and linked to their original pages. Broader coverage and Georgia-wide daily alerts are still in development.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -30,21 +30,21 @@
       "name": "Georgia",
       "status": "active",
       "completed": 1,
-      "scope": "Limited Georgia preview available in TestFlight build 88 with 216 providers and 1,587 reports. Statewide coverage remains unfinished.",
+      "scope": "Limited Georgia preview available in TestFlight build 89 with 217 providers and 1,597 reports. Statewide coverage remains unfinished.",
       "note": "The current official export lists 4,078 licenses. Some histories remain held for printed-license mismatches.",
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "216 verified histories are published. The latest licensing packet keeps measurements and enforcement paperwork separate from inspection results.",
+          "detail": "217 verified histories are published. Unassessed correction notes remain distinct from findings and proof of resolution.",
           "nextAction": "Review the next finite collection order and publish only histories that pass source and identity checks."
         },
         {
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "All 216 published history counts match verified source packets. The latest three report links and guides pass live checks; attempted visits remain separate.",
+          "detail": "All 217 published history counts match verified source packets. All ten newly admitted report links and assessment guides pass live checks.",
           "nextAction": "Continue publishing verified compact results while keeping original PDFs and heavy processing on the secondary."
         },
         {
@@ -58,7 +58,7 @@
           "key": "iphone",
           "label": "iPhone experience",
           "status": "working",
-          "detail": "Connected search, report opening and return passed. Build 88 is available in both existing TestFlight groups.",
+          "detail": "The correction-note explanation, original-profile link and return passed at normal and largest text sizes. Build 89 is available in both existing TestFlight groups.",
           "nextAction": "Keep the current preview usable while completing broader coverage and Georgia follow/alert integration."
         },
         {
@@ -2473,5 +2473,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "95ad791e7457c471b2b49c6ee1649bbe0611d6dc2bde54e58cd7250a528c1ddd"
+  "revision": "a0eebc933937eefb3c3d9aa0742606ff57b0c06c892aab30ddfe5171aba1e288"
 }
