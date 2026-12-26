@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T09:33:20.257588+00:00",
+  "updatedAt": "2026-12-26T09:50:19.600900+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-26T07:45:11.184280+00:00",
     "note": "Build 89 is available in the existing TestFlight groups. Explore Georgia records in Discover to browse 221 providers and 1,634 verified reports."
   },
-  "latestUpdate": "Georgia’s preview includes 221 providers and 1,634 reports. Four fresh history checks have reached the live app without false alerts. Broader coverage and Georgia-wide daily alerts are still in development.",
+  "latestUpdate": "Georgia’s preview includes 221 providers and 1,634 reports. Ten history refreshes are verified in the live app without false alerts. Six histories need a reading review; broader coverage and Georgia-wide alerts are still in development.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -51,8 +51,8 @@
           "key": "freshness",
           "label": "Daily checks",
           "status": "working",
-          "detail": "Four provider histories have been checked against Georgia again and verified in the live app. Attempted visits remain separate from completed inspections.",
-          "nextAction": "Finish the current finite update order, compare the saved histories and publish verified changes. Statewide daily capacity and alerts remain unfinished."
+          "detail": "Ten provider histories have been rechecked against Georgia and verified in the live app. Six others need review of how unchanged correction labels are read.",
+          "nextAction": "Finish the reading review without treating it as a new state finding. Broader daily capacity and Georgia alerts remain unfinished."
         },
         {
           "key": "iphone",
@@ -69,7 +69,7 @@
           "nextAction": "Begin when this state reaches the active work queue."
         }
       ],
-      "workingOn": "Expanding verified histories and testing complete source-to-app daily updates.",
+      "workingOn": "Reviewing older correction labels and expanding verified coverage.",
       "partialMilestones": [
         1,
         2,
@@ -2473,5 +2473,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "65f666fe0872cace2480f1b3c9250339f7f53ca318bed32dedd480ef0ec0d878"
+  "revision": "864c2490f7abc784fb1c31b73535b5ae89f649a2743ec6487181b154061ca366"
 }
