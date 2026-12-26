@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T12:23:21.780175+00:00",
+  "updatedAt": "2026-12-26T12:27:16.558875+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -10,9 +10,9 @@
     "version": "1.2.0",
     "build": 89,
     "verifiedAt": "2026-12-26T07:45:11.184280+00:00",
-    "note": "Build 89 is available in the existing TestFlight groups. Explore Georgia records in Discover: 228 providers and 1,684 verified reports."
+    "note": "Build 89 is available in the existing TestFlight groups. Explore Georgia records in Discover: 229 providers and 1,692 verified reports."
   },
-  "latestUpdate": "Georgia’s preview now has 228 providers and 1,684 reports. Broader coverage and Georgia monitoring remain in progress.",
+  "latestUpdate": "Georgia’s preview now has 229 providers and 1,692 reports. Broader coverage and Georgia monitoring remain in progress.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,7 +31,7 @@
       "status": "active",
       "completed": 1,
       "scope": "Limited Georgia preview in TestFlight89:222providers/1639reports. Statewide coverage is unfinished.",
-      "note": "Explore Georgia records in Discover: 228 providers and 1,684 verified reports. Statewide coverage and automatic Georgia alerts are still in development.",
+      "note": "Explore Georgia records in Discover: 229 providers and 1,692 verified reports. Statewide coverage and automatic Georgia alerts are still in development.",
       "tracks": [
         {
           "key": "records",
@@ -2474,5 +2474,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "52c1f403f6b90f2894ea09ea5ba6cd5ba0cc19814db7bbcc81b7386d8593667a"
+  "revision": "852d898c1e08840940bbcba28a6f1a774442fe9311b984a71dc7a533e02e8beb"
 }
