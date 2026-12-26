@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T09:50:19.600900+00:00",
+  "updatedAt": "2026-12-26T10:28:05.493624+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-26T07:45:11.184280+00:00",
     "note": "Build 89 is available in the existing TestFlight groups. Explore Georgia records in Discover to browse 221 providers and 1,634 verified reports."
   },
-  "latestUpdate": "Georgia’s preview includes 221 providers and 1,634 reports. Ten history refreshes are verified in the live app without false alerts. Six histories need a reading review; broader coverage and Georgia-wide alerts are still in development.",
+  "latestUpdate": "Georgia’s preview includes 221 providers and 1,634 reports. Sixteen history refreshes and a saved-record recovery check are verified. We’re expanding coverage; Georgia-wide monitoring and alerts are still in development.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,7 +31,7 @@
       "status": "active",
       "completed": 1,
       "scope": "Limited Georgia preview available in TestFlight build 89 with 221 providers and 1,634 reports. Statewide coverage remains unfinished.",
-      "note": "The current official export lists 4,078 licenses. Some histories remain held for printed-license mismatches.",
+      "note": "Georgia’s preview includes 221 providers and 1,634 reports. Sixteen history refreshes and a saved-record recovery check are verified. We’re expanding coverage; Georgia-wide monitoring and alerts are still in development.",
       "tracks": [
         {
           "key": "records",
@@ -51,8 +51,8 @@
           "key": "freshness",
           "label": "Daily checks",
           "status": "working",
-          "detail": "Ten provider histories have been rechecked against Georgia and verified in the live app. Six others need review of how unchanged correction labels are read.",
-          "nextAction": "Finish the reading review without treating it as a new state finding. Broader daily capacity and Georgia alerts remain unfinished."
+          "detail": "Sixteen selected provider histories were rechecked against Georgia and verified in the live app. A saved public-record snapshot also passed an isolated recovery check.",
+          "nextAction": "Establish broader rolling daily capacity and Georgia alerts; the limited check does not prove statewide monitoring."
         },
         {
           "key": "iphone",
@@ -69,10 +69,11 @@
           "nextAction": "Begin when this state reaches the active work queue."
         }
       ],
-      "workingOn": "Reviewing older correction labels and expanding verified coverage.",
+      "workingOn": "Expanding verified coverage and reviewing two retained report-format holds.",
       "partialMilestones": [
         1,
         2,
+        3,
         4,
         5
       ],
@@ -2473,5 +2474,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "864c2490f7abc784fb1c31b73535b5ae89f649a2743ec6487181b154061ca366"
+  "revision": "63ebeed200c4ebd63bd6b40cc20d876ec99d1fcd635303291e2d2984471b4e49"
 }
