@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T19:57:08.604145+00:00",
+  "updatedAt": "2026-12-27T21:56:06.843016+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [],
@@ -10,7 +10,7 @@
     "verifiedAt": "2026-12-27T18:47:44.275518+00:00",
     "note": "Saved-earlier Georgia reports stay readable with clear context and original dates. Georgia remains a limited preview; automatic checks and phone alerts are unfinished."
   },
-  "latestUpdate": "Georgia’s automatic-update connection passed offline recovery checks. We’re preparing the server rollout. TestFlight 92 remains available; recurring Georgia checks and phone alerts are not on yet.",
+  "latestUpdate": "Georgia’s approved server handoff is deployed, and its authenticated acknowledgement passed. Next is a complete live cycle through the new coordinator. TestFlight 92 remains a limited preview.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -42,15 +42,15 @@
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "The complete 16-provider source-to-app handoff passed. The new coordinator also passed offline recovery checks; it is not live yet.",
-          "nextAction": "Connect the tested coordinator to the fixed server roles, then verify its live handoff without replaying accepted source work."
+          "detail": "The original 16-provider handoff passed. The new worker connection and fixed primary policy are installed; the preview still has 248 providers and 1,825 reports.",
+          "nextAction": "Verify the connected coordinator on a new finite cycle while preserving saved records and source limits."
         },
         {
           "key": "freshness",
           "label": "Daily checks",
-          "status": "waiting",
-          "detail": "The new server handoff passed isolated checks. Its activation awaits the required approval; recurring checks and Georgia phone alerts remain off.",
-          "nextAction": "After approval, activate and verify the prepared server step, then finish the recurring update connection."
+          "status": "working",
+          "detail": "The approved index handoff is installed and its authenticated acknowledgement passed. The fixed primary handoff policy is connected; automatic monitoring and phone alerts remain off.",
+          "nextAction": "Verify a new complete live update cycle, including publication, private sync and saved source position, before enabling recurring monitoring."
         },
         {
           "key": "iphone",
@@ -67,7 +67,7 @@
           "nextAction": "Keep this preview available while finishing full-state launch gates. Public App Store review is unchanged."
         }
       ],
-      "workingOn": "The finite update coordinator is tested. Deployment approval and fixed server-role wiring remain.",
+      "workingOn": "The approved server step is deployed. Next: verify a complete live update cycle through the connected coordinator.",
       "partialMilestones": [
         1,
         2,
@@ -2472,5 +2472,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "cf641d403f68707278e4147a0978e078e81e12439958693952545e9e24de061a"
+  "revision": "3e26f2944289aee1762699de40f5a2f1758e7fbf92f4817022af4a5d13718cdf"
 }
