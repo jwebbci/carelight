@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T23:59:24.174852+00:00",
+  "updatedAt": "2026-12-27T00:44:15.320133+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [],
@@ -10,7 +10,7 @@
     "verifiedAt": "2026-12-26T19:07:42+00:00",
     "note": "Georgia follow preview with clearer, compatible checking status. Automatic Georgia checks and phone alerts are still unfinished."
   },
-  "latestUpdate": "Georgia’s secure server trigger is working. The next read-only batch-result update is tested and prepared, with one separate access approval pending. Existing records and build 91 remain available.",
+  "latestUpdate": "Georgia’s report-reader update path is now verified. The limited preview is unchanged; automatic daily checks and broader coverage are still being finished.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -42,8 +42,8 @@
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "A server-run nine-report check reached the published records and saved follow record. Exact retries stayed quiet, and the ordinary app services remained available.",
-          "nextAction": "Connect this verified path to automatic daily scheduling and keep saved report versions bounded."
+          "detail": "The report-reader update path is installed and verified against 19 public report views. Published records and saved follows were preserved.",
+          "nextAction": "Finish the complete source-to-app daily cycle after the pending result-access decision; keep prior versions available for recovery."
         },
         {
           "key": "freshness",
@@ -2472,5 +2472,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "926e8b4cd7d344016231b573acd8914794eff6b18c6ad649bc01f5685d4b676d"
+  "revision": "c6e70f04d008b1c7fc855157cefb4c45486bbe4d52daeeb88bb81a4385e597aa"
 }
