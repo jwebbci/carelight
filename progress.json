@@ -43,14 +43,14 @@
           "label": "App connection",
           "status": "working",
           "detail": "The latest verified home history is live and passed its app-route checks. The limited preview remains 248 providers and 1,825 reports.",
-          "nextAction": "Finish the stopped batch’s handoff while preserving saved reports and its unresolved attempted visit."
+          "nextAction": "Keep the verified saved reports available while finishing the automatic checking path."
         },
         {
           "key": "freshness",
           "label": "Daily checks",
           "status": "working",
-          "detail": "The home capture fix passed. One attempted visit remains unverified; its saved reports are kept and the stopped check is being closed safely.",
-          "nextAction": "Verify the attempted-visit handling and safely finish this batch before another full check."
+          "detail": "The stopped batch is safely closed. A home’s attempted visit was matched to a real missing-document response, with its seven saved reports preserved.",
+          "nextAction": "Roll out the verified home-visit handling and finish the remaining monitoring gates."
         },
         {
           "key": "iphone",
@@ -67,7 +67,7 @@
           "nextAction": "Keep this preview available while finishing full-state launch gates. Public App Store review is unchanged."
         }
       ],
-      "workingOn": "Finishing the stopped home-check handoff, then verifying the attempted visit.",
+      "workingOn": "Rolling the verified home-visit handling into automatic checks.",
       "partialMilestones": [
         1,
         2,
@@ -2472,5 +2472,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "50c3b11010e6c13078e859034a62bdb24e82a5dcdfe363f942075be3eb682dfa"
+  "revision": "53ecc4533081d414514f2b0dbd4f4f5124930e0ebc875099ed6bf66a48b1854d"
 }
