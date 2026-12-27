@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T13:43:01.901623+00:00",
+  "updatedAt": "2026-12-27T16:07:11.006460+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [],
@@ -10,7 +10,7 @@
     "verifiedAt": "2026-12-26T19:07:42+00:00",
     "note": "Georgia follow preview with clearer, compatible checking status. Automatic Georgia checks and phone alerts are still unfinished."
   },
-  "latestUpdate": "Georgia’s first verified report update has reached the app server. A separate incomplete history is safely held while its recovery path is finished; automatic checks and phone alerts remain off.",
+  "latestUpdate": "Two Georgia provider updates are live, and incomplete checks keep their last-good reports. We fixed a checking gap caused by attempted visits; the next daily-check cycle is now running.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -42,15 +42,15 @@
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "One provider’s six verified reports passed the complete public-to-private handoff. Saved follows and other published records are preserved.",
-          "nextAction": "Finish the held-history failure handoff before completing the batch; keep prior versions available for recovery."
+          "detail": "Two provider updates passed the full public-to-private handoff. Incomplete checks preserve saved reports and show their checking error.",
+          "nextAction": "Complete the current checking cycle through verified app visibility and recovery; preserve all existing records."
         },
         {
           "key": "freshness",
           "label": "Daily checks",
           "status": "working",
-          "detail": "The approved result-access update is installed. One provider’s update is live; a second history has a gap and is held without claiming a successful full check.",
-          "nextAction": "Preserve the held provider’s last-good reports, finish its error handoff and safely complete the original batch before enabling recurring checks."
+          "detail": "The attempted-visit checking fix passed a real isolated history check and is deployed. A new finite daily-check cycle is running; recurring monitoring and phone alerts remain off.",
+          "nextAction": "Review this cycle’s actual result, then finish its source-to-app handoff before enabling recurring monitoring."
         },
         {
           "key": "iphone",
@@ -67,7 +67,7 @@
           "nextAction": "Keep this preview available while finishing full-state launch gates. Public App Store review is unchanged."
         }
       ],
-      "workingOn": "Finishing the original held batch safely after its first verified provider update reached the app server.",
+      "workingOn": "Reviewing the current daily-check cycle after fixing attempted-visit handling.",
       "partialMilestones": [
         1,
         2,
@@ -2472,5 +2472,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "5b01bbadb4080a1259f191470d72e42646cf0261e444b06b28de86c70da0b992"
+  "revision": "2a6dca62308e7e583c8ed1a464b8960f65fd6f6efea695498d4c64645360dd33"
 }
