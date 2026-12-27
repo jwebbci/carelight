@@ -49,8 +49,8 @@
           "key": "freshness",
           "label": "Daily checks",
           "status": "working",
-          "detail": "The stopped batch is safely closed. A home’s attempted visit was matched to a real missing-document response, with its seven saved reports preserved.",
-          "nextAction": "Roll out the verified home-visit handling and finish the remaining monitoring gates."
+          "detail": "The home-visit fix is deployed and its checks passed. The stopped batch is closed; the next 16-provider check has started.",
+          "nextAction": "Review this batch and publish only verified results, preserving any unresolved records."
         },
         {
           "key": "iphone",
@@ -67,7 +67,7 @@
           "nextAction": "Keep this preview available while finishing full-state launch gates. Public App Store review is unchanged."
         }
       ],
-      "workingOn": "Rolling the verified home-visit handling into automatic checks.",
+      "workingOn": "Checking the next 16 eligible provider histories.",
       "partialMilestones": [
         1,
         2,
@@ -2472,5 +2472,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "53ecc4533081d414514f2b0dbd4f4f5124930e0ebc875099ed6bf66a48b1854d"
+  "revision": "7d9e82d3b840fa7050be8d04f86ec00c82cc0290012f905840d07dce92fb3fc0"
 }
