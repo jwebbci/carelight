@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T18:54:34.457419+00:00",
+  "updatedAt": "2026-12-27T19:13:56.056508+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [],
@@ -10,7 +10,7 @@
     "verifiedAt": "2026-12-27T18:47:44.275518+00:00",
     "note": "Saved-earlier Georgia reports stay readable with clear context and original dates. Georgia remains a limited preview; automatic checks and phone alerts are unfinished."
   },
-  "latestUpdate": "TestFlight 92 is available. A 16-provider Georgia check and its saved-earlier report handling passed; the verified update is publicly readable. Final private synchronization and the next-cycle handoff are being finished.",
+  "latestUpdate": "TestFlight 92 is available. The 16-provider Georgia check now passed the complete source-to-app handoff, including saved reports, private sync and recovery. We’re finishing recurring monitoring; Georgia phone alerts remain off.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -42,15 +42,15 @@
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "The updated 16-provider snapshot passed 241 public projection checks. Older reports and unrelated provider records are preserved.",
-          "nextAction": "Finish the compact private sync and durable next-cycle handoff."
+          "detail": "All 16 provider updates passed public visibility, private sync and durable recovery. The preview remains 248 providers and 1,825 reports.",
+          "nextAction": "Connect the verified handoff to recurring checks while keeping source limits and saved records clear."
         },
         {
           "key": "freshness",
           "label": "Daily checks",
           "status": "working",
-          "detail": "All 16 source captures passed. An older report absent from the latest state listing stays saved with its original date. Recurring monitoring and phone alerts remain off.",
-          "nextAction": "Complete private acceptance and save the verified source position before connecting recurring monitoring."
+          "detail": "One complete 16-provider check passed, including an older report saved before it left the state listing. The next source position and compatible processing are verified. Recurring monitoring and phone alerts remain off.",
+          "nextAction": "Finish the server-owned recurring handoff and recovery before enabling automatic monitoring."
         },
         {
           "key": "iphone",
@@ -67,7 +67,7 @@
           "nextAction": "Keep this preview available while finishing full-state launch gates. Public App Store review is unchanged."
         }
       ],
-      "workingOn": "Finishing the private sync and next-cycle handoff after a verified 16-provider source check.",
+      "workingOn": "Connecting recurring monitoring after the first complete 16-provider source-to-app cycle passed.",
       "partialMilestones": [
         1,
         2,
@@ -2472,5 +2472,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "25cef155255e023e18716a75f35f6a161205369f39c6c7716f22924756d888e9"
+  "revision": "283024cfbf5ddd5f898174dc2b6bd6a8ee518229a8c19fc3a42050e3259023b4"
 }
