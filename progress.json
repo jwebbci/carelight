@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T21:56:06.843016+00:00",
+  "updatedAt": "2026-12-27T22:43:34.025613+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [],
@@ -10,7 +10,7 @@
     "verifiedAt": "2026-12-27T18:47:44.275518+00:00",
     "note": "Saved-earlier Georgia reports stay readable with clear context and original dates. Georgia remains a limited preview; automatic checks and phone alerts are unfinished."
   },
-  "latestUpdate": "Georgia’s approved server handoff is deployed, and its authenticated acknowledgement passed. Next is a complete live cycle through the new coordinator. TestFlight 92 remains a limited preview.",
+  "latestUpdate": "Five existing Georgia histories were refreshed and safely synchronized. A licensed-home checking fix is next; statewide coverage and automatic Georgia alerts are still unfinished. TestFlight 92 remains available.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -42,15 +42,15 @@
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "The original 16-provider handoff passed. The new worker connection and fixed primary policy are installed; the preview still has 248 providers and 1,825 reports.",
-          "nextAction": "Verify the connected coordinator on a new finite cycle while preserving saved records and source limits."
+          "detail": "Five refreshed histories passed the live publication and sync checks. The limited preview still has 248 providers and 1,825 reports.",
+          "nextAction": "Deploy the checking fix, then verify the next complete update cycle."
         },
         {
           "key": "freshness",
           "label": "Daily checks",
           "status": "working",
-          "detail": "The approved index handoff is installed and its authenticated acknowledgement passed. The fixed primary handoff policy is connected; automatic monitoring and phone alerts remain off.",
-          "nextAction": "Verify a new complete live update cycle, including publication, private sync and saved source position, before enabling recurring monitoring."
+          "detail": "A stopped batch was recovered without changing the unchecked provider’s status or freshness date. Its verified results and saved source position are synchronized.",
+          "nextAction": "Deploy the licensed-home fix and verify a complete live cycle before enabling recurring monitoring."
         },
         {
           "key": "iphone",
@@ -67,7 +67,7 @@
           "nextAction": "Keep this preview available while finishing full-state launch gates. Public App Store review is unchanged."
         }
       ],
-      "workingOn": "The approved server step is deployed. Next: verify a complete live update cycle through the connected coordinator.",
+      "workingOn": "Deploying the licensed-home checking fix before the next complete update cycle.",
       "partialMilestones": [
         1,
         2,
@@ -2472,5 +2472,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "3e26f2944289aee1762699de40f5a2f1758e7fbf92f4817022af4a5d13718cdf"
+  "revision": "87207dafa6ace490a807490e88e6cf5930b1c6e76a083550c525e6c52b993e89"
 }
