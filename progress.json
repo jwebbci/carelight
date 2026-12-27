@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-27T16:07:11.006460+00:00",
+  "updatedAt": "2026-12-27T18:54:34.457419+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [],
   "lastState": "NY",
   "latestBeta": {
     "version": "1.2.0",
-    "build": 91,
-    "verifiedAt": "2026-12-26T19:07:42+00:00",
-    "note": "Georgia follow preview with clearer, compatible checking status. Automatic Georgia checks and phone alerts are still unfinished."
+    "build": 92,
+    "verifiedAt": "2026-12-27T18:47:44.275518+00:00",
+    "note": "Saved-earlier Georgia reports stay readable with clear context and original dates. Georgia remains a limited preview; automatic checks and phone alerts are unfinished."
   },
-  "latestUpdate": "Two Georgia provider updates are live, and incomplete checks keep their last-good reports. We fixed a checking gap caused by attempted visits; the next daily-check cycle is now running.",
+  "latestUpdate": "TestFlight 92 is available. A 16-provider Georgia check and its saved-earlier report handling passed; the verified update is publicly readable. Final private synchronization and the next-cycle handoff are being finished.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -28,7 +28,7 @@
       "name": "Georgia",
       "status": "active",
       "completed": 1,
-      "scope": "Limited Georgia preview in TestFlight 91: 248 providers and 1,825 reports. Statewide coverage and automatic monitoring are unfinished.",
+      "scope": "Limited Georgia preview in TestFlight 92: 248 providers and 1,825 reports. Statewide coverage and automatic monitoring are unfinished.",
       "note": "Open Explore Georgia records in Discover. Follows and the Georgia inbox are preview features; automatic checks and phone alerts are not available for Georgia yet.",
       "tracks": [
         {
@@ -42,32 +42,32 @@
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "Two provider updates passed the full public-to-private handoff. Incomplete checks preserve saved reports and show their checking error.",
-          "nextAction": "Complete the current checking cycle through verified app visibility and recovery; preserve all existing records."
+          "detail": "The updated 16-provider snapshot passed 241 public projection checks. Older reports and unrelated provider records are preserved.",
+          "nextAction": "Finish the compact private sync and durable next-cycle handoff."
         },
         {
           "key": "freshness",
           "label": "Daily checks",
           "status": "working",
-          "detail": "The attempted-visit checking fix passed a real isolated history check and is deployed. A new finite daily-check cycle is running; recurring monitoring and phone alerts remain off.",
-          "nextAction": "Review this cycle’s actual result, then finish its source-to-app handoff before enabling recurring monitoring."
+          "detail": "All 16 source captures passed. An older report absent from the latest state listing stays saved with its original date. Recurring monitoring and phone alerts remain off.",
+          "nextAction": "Complete private acceptance and save the verified source position before connecting recurring monitoring."
         },
         {
           "key": "iphone",
           "label": "iPhone experience",
           "status": "working",
-          "detail": "Build 91 is available with clearer checking status. The follow, inbox and report-opening flow remains unchanged; broader monitoring and phone checks are next.",
+          "detail": "Build 92 is available. The saved-earlier report, original date, report-opening and Done flow passed on an iPhone simulator.",
           "nextAction": "Verify the remaining monitoring and Georgia phone-routing rollout before enabling those services."
         },
         {
           "key": "release",
           "label": "TestFlight release",
           "status": "verified",
-          "detail": "Build 91 is available to the existing test groups. The notes, access and Apple Testing status are verified.",
+          "detail": "Build 92 is available to the unchanged existing test groups; Apple Testing and exact notes are verified.",
           "nextAction": "Keep this preview available while finishing full-state launch gates. Public App Store review is unchanged."
         }
       ],
-      "workingOn": "Reviewing the current daily-check cycle after fixing attempted-visit handling.",
+      "workingOn": "Finishing the private sync and next-cycle handoff after a verified 16-provider source check.",
       "partialMilestones": [
         1,
         2,
@@ -2472,5 +2472,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "2a6dca62308e7e583c8ed1a464b8960f65fd6f6efea695498d4c64645360dd33"
+  "revision": "25cef155255e023e18716a75f35f6a161205369f39c6c7716f22924756d888e9"
 }
