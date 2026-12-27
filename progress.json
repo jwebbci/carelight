@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T00:44:15.320133+00:00",
+  "updatedAt": "2026-12-27T13:43:01.901623+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [],
@@ -10,7 +10,7 @@
     "verifiedAt": "2026-12-26T19:07:42+00:00",
     "note": "Georgia follow preview with clearer, compatible checking status. Automatic Georgia checks and phone alerts are still unfinished."
   },
-  "latestUpdate": "Georgia’s report-reader update path is now verified. The limited preview is unchanged; automatic daily checks and broader coverage are still being finished.",
+  "latestUpdate": "Georgia’s first verified report update has reached the app server. A separate incomplete history is safely held while its recovery path is finished; automatic checks and phone alerts remain off.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -42,15 +42,15 @@
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "The report-reader update path is installed and verified against 19 public report views. Published records and saved follows were preserved.",
-          "nextAction": "Finish the complete source-to-app daily cycle after the pending result-access decision; keep prior versions available for recovery."
+          "detail": "One provider’s six verified reports passed the complete public-to-private handoff. Saved follows and other published records are preserved.",
+          "nextAction": "Finish the held-history failure handoff before completing the batch; keep prior versions available for recovery."
         },
         {
           "key": "freshness",
           "label": "Daily checks",
-          "status": "blocked",
-          "detail": "The secure server trigger is installed. A separate approval is pending for the tested read-only batch-result update; recurring checks and Georgia phone alerts remain unfinished.",
-          "nextAction": "Approve the prepared result-mode update, then verify a complete daily update before enabling recurring checks."
+          "status": "working",
+          "detail": "The approved result-access update is installed. One provider’s update is live; a second history has a gap and is held without claiming a successful full check.",
+          "nextAction": "Preserve the held provider’s last-good reports, finish its error handoff and safely complete the original batch before enabling recurring checks."
         },
         {
           "key": "iphone",
@@ -67,7 +67,7 @@
           "nextAction": "Keep this preview available while finishing full-state launch gates. Public App Store review is unchanged."
         }
       ],
-      "workingOn": "Connecting verified report batches to daily updates; broader coverage and Georgia phone delivery remain unfinished.",
+      "workingOn": "Finishing the original held batch safely after its first verified provider update reached the app server.",
       "partialMilestones": [
         1,
         2,
@@ -2472,5 +2472,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "c6e70f04d008b1c7fc855157cefb4c45486bbe4d52daeeb88bb81a4385e597aa"
+  "revision": "5b01bbadb4080a1259f191470d72e42646cf0261e444b06b28de86c70da0b992"
 }
