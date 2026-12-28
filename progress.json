@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T14:47:17.679650+00:00",
+  "updatedAt": "2026-12-28T15:15:09.356334+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [],
@@ -59,8 +59,8 @@
           "key": "freshness",
           "label": "Daily checks",
           "status": "working",
-          "detail": "The saved-date mismatch is fixed. The original 16-provider daily-check batch is running again; its results still need verification.",
-          "nextAction": "Review the batch result, finish its verified update, then continue collection."
+          "detail": "All 16 histories were captured and packaged. The live update is running; automatic statewide monitoring is still unfinished.",
+          "nextAction": "Verify the live update, then continue the next accepted collection group."
         },
         {
           "key": "iphone",
@@ -77,7 +77,7 @@
           "nextAction": "Keep this preview available while finishing full-state launch gates. Public App Store review is unchanged."
         }
       ],
-      "workingOn": "The saved-date mismatch is fixed and verified against original reports. The original 16-provider daily-check batch is running again; published records remain available.",
+      "workingOn": "The full 16-provider check downloaded and verified 174 reports. Its saved results are now moving through the live app update checks.",
       "partialMilestones": [
         1,
         2,
@@ -2571,5 +2571,5 @@
     }
   ],
   "rendererRevision": "4df92b53e9d0af67f74e31c36a8fd2fb4e8870f5c304fda183e6df6533f0cc83",
-  "revision": "51615954b5211f0240ad5ceb563cb1cb6589d47a5d27f16ad7ee829e428af3f1"
+  "revision": "aa86fc5fcdea5e2fb4ae595af2175cfc2015806f747b0eb2b25736b377666099"
 }
