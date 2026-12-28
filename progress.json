@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T02:18:30.342909+00:00",
+  "updatedAt": "2026-12-28T02:53:23.496482+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [],
@@ -10,7 +10,7 @@
     "verifiedAt": "2026-12-27T18:47:44.275518+00:00",
     "note": "Saved-earlier Georgia reports stay readable with clear context and original dates. Georgia remains a limited preview; automatic checks and phone alerts are unfinished."
   },
-  "latestUpdate": "Provider counters now show available records, the verified directory total and how many remain. Georgia currently has 248 of 4,078 directory providers available, with 3,830 remaining. Automatic-checking work continues.",
+  "latestUpdate": "Georgia’s supervised checking workflow has started its first 16-provider batch. Existing records remain available while the result is verified. Provider counts and launch milestones are unchanged.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -59,8 +59,8 @@
           "key": "freshness",
           "label": "Daily checks",
           "status": "working",
-          "detail": "The held history was freshly rechecked: seven reports and five attempted visits. The saved warning cleared only after the complete update passed.",
-          "nextAction": "Finish supervised recurring checks, preserving visible last-good records and honest source failures."
+          "detail": "The supervised checking workflow has started a 16-provider batch. Its final source, app-publication and acknowledgement results are still being verified.",
+          "nextAction": "Verify the original batch through the app and acknowledge its exact result before starting another."
         },
         {
           "key": "iphone",
@@ -77,7 +77,7 @@
           "nextAction": "Keep this preview available while finishing full-state launch gates. Public App Store review is unchanged."
         }
       ],
-      "workingOn": "A full refresh of the affected history now passes from the state source through the live app, including five attempted visits. Its unavailable-refresh warning is cleared. Next: the recurring checking workflow.",
+      "workingOn": "The supervised checking workflow has started a 16-provider batch. Its final source, app-publication and acknowledgement results are still being verified.",
       "partialMilestones": [
         1,
         2,
@@ -2571,5 +2571,5 @@
     }
   ],
   "rendererRevision": "4df92b53e9d0af67f74e31c36a8fd2fb4e8870f5c304fda183e6df6533f0cc83",
-  "revision": "8d9de63ad769cb8a47ee01d44665fe5bf8e292a908ff7cc3da354be14ffd32d2"
+  "revision": "25cbb422a3251c6414251ae07888a862db05ab379b4b3807a8538716d68f714c"
 }
