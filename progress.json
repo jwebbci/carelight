@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T02:53:23.496482+00:00",
+  "updatedAt": "2026-12-28T04:03:23.130326+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [],
@@ -10,7 +10,7 @@
     "verifiedAt": "2026-12-27T18:47:44.275518+00:00",
     "note": "Saved-earlier Georgia reports stay readable with clear context and original dates. Georgia remains a limited preview; automatic checks and phone alerts are unfinished."
   },
-  "latestUpdate": "Georgia’s supervised checking workflow has started its first 16-provider batch. Existing records remain available while the result is verified. Provider counts and launch milestones are unchanged.",
+  "latestUpdate": "Georgia’s 16-provider refresh is verified in the app data. Coverage remains 248 of 4,078 providers; automatic checking is still being completed.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -36,7 +36,7 @@
         "total": 4078,
         "additionalSaved": 0,
         "directoryAsOf": "2026-12-27T12:50:22Z",
-        "observedAt": "2026-12-28T02:14:42.031765+00:00",
+        "observedAt": "2026-12-28T04:03:23.130326+00:00",
         "scope": "Licensed centers and family child care learning homes.",
         "remaining": 3830
       },
@@ -52,15 +52,15 @@
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "The fresh seven-report history passed 16 live app-route checks, and its matching private update completed.",
-          "nextAction": "Keep saved reports available while completing the remaining automatic-checking path."
+          "detail": "The refreshed 16-provider batch passed the public report routes and matching saved-state checks. Available coverage remains 248 providers and 1,826 reports.",
+          "nextAction": "Complete and verify the normal automatic-checking path; retain this accepted update without replay."
         },
         {
           "key": "freshness",
           "label": "Daily checks",
           "status": "working",
-          "detail": "The supervised checking workflow has started a 16-provider batch. Its final source, app-publication and acknowledgement results are still being verified.",
-          "nextAction": "Verify the original batch through the app and acknowledge its exact result before starting another."
+          "detail": "All 16 source captures finished, covering 142 reports. A report-detail label mismatch is being corrected before these refreshed records are published.",
+          "nextAction": "Finish checking the saved batch and publish its refreshed records, keeping genuine source changes separate from presentation changes."
         },
         {
           "key": "iphone",
@@ -77,7 +77,7 @@
           "nextAction": "Keep this preview available while finishing full-state launch gates. Public App Store review is unchanged."
         }
       ],
-      "workingOn": "The supervised checking workflow has started a 16-provider batch. Its final source, app-publication and acknowledgement results are still being verified.",
+      "workingOn": "A 16-provider refresh is verified in the app data and saved state. Next: finish automatic checking before expanding the available provider histories.",
       "partialMilestones": [
         1,
         2,
@@ -2571,5 +2571,5 @@
     }
   ],
   "rendererRevision": "4df92b53e9d0af67f74e31c36a8fd2fb4e8870f5c304fda183e6df6533f0cc83",
-  "revision": "25cbb422a3251c6414251ae07888a862db05ab379b4b3807a8538716d68f714c"
+  "revision": "9519bba049211b39b90e1ff9eaad28ef50bda3fc7e8e5d391882d38d9c87971b"
 }
