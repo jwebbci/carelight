@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T23:12:25.203925+00:00",
+  "updatedAt": "2026-12-28T23:57:44.097715+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [],
@@ -10,7 +10,7 @@
     "verifiedAt": "2026-12-28T19:43:21.498352+00:00",
     "note": "Updates to Virginia reports can now explain what changed, with saved before-and-after text when available. Older alerts explain when a comparison is unavailable. Georgia coverage is still growing."
   },
-  "latestUpdate": "Georgia now has 299 of 4,077 directory providers and 2,211 reports in the existing TestFlight preview. The latest eight verified histories are live; eight other histories remain held for review. Statewide monitoring and Georgia phone alerts remain unfinished.",
+  "latestUpdate": "Georgia now has 300 of 4,077 directory providers and 2,222 reports in the existing TestFlight preview. A ninth history from the last group is now verified and live. Seven other histories remain held; the next seven eligible providers are being checked. Statewide monitoring and Georgia phone alerts remain unfinished.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -29,30 +29,30 @@
       "name": "Georgia",
       "status": "active",
       "completed": 1,
-      "scope": "Limited Georgia preview in TestFlight 94: 299 providers and 2,211 reports. Statewide coverage and automatic monitoring are unfinished.",
+      "scope": "Limited Georgia preview in TestFlight 94: 300 providers and 2,222 reports. Statewide coverage and automatic monitoring are unfinished.",
       "note": "Open Explore Georgia records in Discover. Follows and the Georgia inbox are preview features; automatic checks and phone alerts are not available for Georgia yet.",
       "providers": {
-        "available": 299,
+        "available": 300,
         "total": 4077,
         "additionalSaved": 0,
         "directoryAsOf": "2026-12-28T09:37:18Z",
-        "observedAt": "2026-12-28T23:12:25.203925+00:00",
+        "observedAt": "2026-12-28T23:57:44.097715+00:00",
         "scope": "Licensed centers and family child care learning homes.",
-        "remaining": 3778
+        "remaining": 3777
       },
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "The latest 16-provider group is fully attempted: eight verified histories are now live and eight remain held for source or identity review. Original records and uncertainty are preserved.",
-          "nextAction": "Verify the narrow held-format fix against saved original reports, then continue eligible providers."
+          "detail": "Nine verified histories from the last 16-provider group are now live. Seven remain held for source or identity review. Original records and uncertainty are preserved.",
+          "nextAction": "Review the current finite seven-provider collection, then publish only complete verified histories."
         },
         {
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "Independent live checks confirm 299 available providers and 2,211 reports. All eight latest additions passed public access, quiet follow/update handoffs and cumulative source acknowledgment.",
+          "detail": "Independent live checks confirm 300 available providers and 2,222 reports. All nine additions passed public access, quiet follow/update handoffs and cumulative source acknowledgment.",
           "nextAction": "Continue verified additions and remaining statewide capacity and monitoring work."
         },
         {
@@ -77,7 +77,7 @@
           "nextAction": "Keep this preview available while finishing full-state launch gates. Public App Store review is unchanged."
         }
       ],
-      "workingOn": "All eight verified histories from the latest group are live. Reviewing a held report-format issue using saved originals before more collection.",
+      "workingOn": "The ninth verified history is live. The tested source update is deployed, and the next seven eligible providers are being checked.",
       "partialMilestones": [
         1,
         2,
@@ -2571,5 +2571,5 @@
     }
   ],
   "rendererRevision": "4df92b53e9d0af67f74e31c36a8fd2fb4e8870f5c304fda183e6df6533f0cc83",
-  "revision": "9fa0f88313d964d261a5cb5ef18e74fe776367d365d6f8396f0caa7a58184c34"
+  "revision": "16d195bef90b4f62e4f69505f790ab6f8697cbac8b639b5664242b1350cadc49"
 }
