@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T13:22:13.977449+00:00",
+  "updatedAt": "2026-12-28T14:16:48.639390+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [],
@@ -10,7 +10,7 @@
     "verifiedAt": "2026-12-27T18:47:44.275518+00:00",
     "note": "Saved-earlier Georgia reports stay readable with clear context and original dates. Georgia remains a limited preview; automatic checks and phone alerts are unfinished."
   },
-  "latestUpdate": "Nine more Georgia providers are available: 274 of 4,077, with 2,021 reports. We’re repairing the held records together before continuing collection. Full-state monitoring is still unfinished.",
+  "latestUpdate": "Georgia now has 280 of 4,077 providers available, with 2,066 reports. Six repaired histories are live, and collection continues. Full-state monitoring is still unfinished.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -29,31 +29,31 @@
       "name": "Georgia",
       "status": "active",
       "completed": 1,
-      "scope": "Limited Georgia preview in TestFlight 92: 274 providers and 2,021 reports. Statewide coverage and automatic monitoring are unfinished.",
+      "scope": "Limited Georgia preview in TestFlight 92: 280 providers and 2,066 reports. Statewide coverage and automatic monitoring are unfinished.",
       "note": "Open Explore Georgia records in Discover. Follows and the Georgia inbox are preview features; automatic checks and phone alerts are not available for Georgia yet.",
       "providers": {
-        "available": 274,
+        "available": 280,
         "total": 4077,
         "additionalSaved": 0,
         "directoryAsOf": "2026-12-28T09:37:18Z",
-        "observedAt": "2026-12-28T13:22:13.977449+00:00",
+        "observedAt": "2026-12-28T14:16:48.639390+00:00",
         "scope": "Licensed centers and family child care learning homes.",
-        "remaining": 3803
+        "remaining": 3797
       },
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "Nine more provider histories and 70 reports passed original-source, archive and live opening checks. 274 histories and 2,021 reports are available.",
-          "nextAction": "Repair the seven held histories together, then keep collecting consecutive full groups without stopping at progress updates."
+          "detail": "Six repaired provider histories and 45 reports are now live. All seven held histories were recovered; one is saved for the next verified update.",
+          "nextAction": "Keep source checks and verified collection moving, then publish the next accepted histories."
         },
         {
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "All nine additions passed quiet parent-service handoff, replay and independent live search/opening checks. Previous provider responses and original timestamps are preserved.",
-          "nextAction": "Continue verified coverage and the remaining full-state capacity checks."
+          "detail": "All six additions passed quiet account handoff, replay and independent live search/opening checks. Existing records and original report dates are preserved.",
+          "nextAction": "Continue verified updates and the remaining full-state capacity work."
         },
         {
           "key": "freshness",
@@ -77,7 +77,7 @@
           "nextAction": "Keep this preview available while finishing full-state launch gates. Public App Store review is unchanged."
         }
       ],
-      "workingOn": "Working through seven held histories together from saved reports, then continuing collection. Nine new histories are already live; progress updates do not pause the work.",
+      "workingOn": "Continuing daily-source checks and collection. Six repaired histories are live; another recovered history is saved for the next verified update.",
       "partialMilestones": [
         1,
         2,
@@ -2571,5 +2571,5 @@
     }
   ],
   "rendererRevision": "4df92b53e9d0af67f74e31c36a8fd2fb4e8870f5c304fda183e6df6533f0cc83",
-  "revision": "ef2f0e6ee05e17467e4cae498acdec76d2d3c5d0a4c9ebc7d011c444ea599d51"
+  "revision": "206146403a2b29ffab4da85796787a4d6df4e89a4536696811167e089d570b42"
 }
