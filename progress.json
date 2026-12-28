@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T21:27:41.462913+00:00",
+  "updatedAt": "2026-12-28T22:32:11.882654+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [],
@@ -10,7 +10,7 @@
     "verifiedAt": "2026-12-28T19:43:21.498352+00:00",
     "note": "Updates to Virginia reports can now explain what changed, with saved before-and-after text when available. Older alerts explain when a comparison is unavailable. Georgia coverage is still growing."
   },
-  "latestUpdate": "Build 94 is available. Georgia’s 16-provider refresh passed end to end. The next collection group is paused for verification of two attempted visits; the confirmed preview remains 291 of 4,077 providers and 2,147 reports.",
+  "latestUpdate": "Georgia now has 296 of 4,077 directory providers and 2,185 reports available in the existing TestFlight preview. Five new histories are live; their quiet follow/update handoff is finishing. Statewide monitoring and Georgia phone alerts remain unfinished.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -29,31 +29,31 @@
       "name": "Georgia",
       "status": "active",
       "completed": 1,
-      "scope": "Limited Georgia preview in TestFlight 94: 291 providers and 2,147 reports. Statewide coverage and automatic monitoring are unfinished.",
+      "scope": "Limited Georgia preview in TestFlight 94: 296 providers and 2,185 reports. Statewide coverage and automatic monitoring are unfinished.",
       "note": "Open Explore Georgia records in Discover. Follows and the Georgia inbox are preview features; automatic checks and phone alerts are not available for Georgia yet.",
       "providers": {
-        "available": 291,
+        "available": 296,
         "total": 4077,
         "additionalSaved": 0,
         "directoryAsOf": "2026-12-28T09:37:18Z",
-        "observedAt": "2026-12-28T21:24:00.943200+00:00",
+        "observedAt": "2026-12-28T22:32:11.882654+00:00",
         "scope": "Licensed centers and family child care learning homes.",
-        "remaining": 3786
+        "remaining": 3781
       },
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "The next 16-center group paused safely at its first center: nine reports are saved, and two attempted visits need source verification. Confirmed app records remain available.",
-          "nextAction": "Verify the attempted-visit evidence without downloading the saved reports again, then continue untouched centers."
+          "detail": "Five new histories passed original-file, full-table and archive checks: 38 reports and two attempted visits. Two other providers remain held for a combined-document format and ambiguous report rows.",
+          "nextAction": "Preserve held originals and continue eligible untouched centers after their terminal reviews."
         },
         {
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "The latest 16-provider update passed live record/report checks and the privacy-separated handoff. All 291 confirmed providers remain available.",
-          "nextAction": "Continue verified updates and the remaining full-state capacity work."
+          "detail": "The compatible public reader is deployed and the five new histories pass live report checks. Independent coverage confirms 296 available providers and 2,185 reports.",
+          "nextAction": "Finish the quiet follow/update handoff and source-index acknowledgment for the exact additions."
         },
         {
           "key": "freshness",
@@ -77,7 +77,7 @@
           "nextAction": "Keep this preview available while finishing full-state launch gates. Public App Store review is unchanged."
         }
       ],
-      "workingOn": "Checking two attempted-visit entries for the first center in the next group. Its nine downloaded reports are saved; the other 15 centers are untouched.",
+      "workingOn": "Five more provider histories are live. Finishing their quiet follow/update handoff, then continuing verified collection; nine selected centers remain untouched.",
       "partialMilestones": [
         1,
         2,
@@ -2571,5 +2571,5 @@
     }
   ],
   "rendererRevision": "4df92b53e9d0af67f74e31c36a8fd2fb4e8870f5c304fda183e6df6533f0cc83",
-  "revision": "716eb43fdf76992e6e1ecde04d5230f77a9b8f59f2900c08e77fd24ab355c574"
+  "revision": "406c6ebe30ca34fd97b20758422640c168ca9c7006e139587731c6f97e033878"
 }
