@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T14:16:48.639390+00:00",
+  "updatedAt": "2026-12-28T14:26:30.283962+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [],
@@ -59,8 +59,8 @@
           "key": "freshness",
           "label": "Daily checks",
           "status": "working",
-          "detail": "The latest due group passed for all 16 selected providers, including saved-report, publication and release checks. Statewide automatic monitoring and Georgia phone alerts remain unfinished.",
-          "nextAction": "Continue coverage while preserving accepted checks and completing the remaining monitoring rollout."
+          "detail": "The next daily update stopped before checking the state. We’re reconciling older saved copies with published records; existing records remain available.",
+          "nextAction": "Verify the saved evidence matches, then resume the same daily-check batch."
         },
         {
           "key": "iphone",
@@ -77,7 +77,7 @@
           "nextAction": "Keep this preview available while finishing full-state launch gates. Public App Store review is unchanged."
         }
       ],
-      "workingOn": "Continuing daily-source checks and collection. Six repaired histories are live; another recovered history is saved for the next verified update.",
+      "workingOn": "Reconciling older saved copies with the records already shown in the app before the next daily update. The 280 published providers remain available.",
       "partialMilestones": [
         1,
         2,
@@ -2571,5 +2571,5 @@
     }
   ],
   "rendererRevision": "4df92b53e9d0af67f74e31c36a8fd2fb4e8870f5c304fda183e6df6533f0cc83",
-  "revision": "206146403a2b29ffab4da85796787a4d6df4e89a4536696811167e089d570b42"
+  "revision": "c0fd82e0c1bc07e67fb15979014e1446e22924a11cea3f038136541bb1ca7448"
 }
