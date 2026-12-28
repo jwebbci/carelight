@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T22:57:52.992514+00:00",
+  "updatedAt": "2026-12-28T23:12:25.203925+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [],
@@ -10,7 +10,7 @@
     "verifiedAt": "2026-12-28T19:43:21.498352+00:00",
     "note": "Updates to Virginia reports can now explain what changed, with saved before-and-after text when available. Older alerts explain when a comparison is unavailable. Georgia coverage is still growing."
   },
-  "latestUpdate": "Georgia now has 298 of 4,077 directory providers and 2,203 reports available in the existing TestFlight preview. Another verified eight-report history awaits publication. Statewide monitoring and Georgia phone alerts remain unfinished.",
+  "latestUpdate": "Georgia now has 299 of 4,077 directory providers and 2,211 reports in the existing TestFlight preview. The latest eight verified histories are live; eight other histories remain held for review. Statewide monitoring and Georgia phone alerts remain unfinished.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -29,31 +29,31 @@
       "name": "Georgia",
       "status": "active",
       "completed": 1,
-      "scope": "Limited Georgia preview in TestFlight 94: 298 providers and 2,203 reports. Statewide coverage and automatic monitoring are unfinished.",
+      "scope": "Limited Georgia preview in TestFlight 94: 299 providers and 2,211 reports. Statewide coverage and automatic monitoring are unfinished.",
       "note": "Open Explore Georgia records in Discover. Follows and the Georgia inbox are preview features; automatic checks and phone alerts are not available for Georgia yet.",
       "providers": {
-        "available": 298,
+        "available": 299,
         "total": 4077,
         "additionalSaved": 0,
         "directoryAsOf": "2026-12-28T09:37:18Z",
-        "observedAt": "2026-12-28T22:57:52.992514+00:00",
+        "observedAt": "2026-12-28T23:12:25.203925+00:00",
         "scope": "Licensed centers and family child care learning homes.",
-        "remaining": 3779
+        "remaining": 3778
       },
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "The latest 16-provider group has been fully attempted: eight histories passed archive checks and eight remain held for source or identity review. Seven of those verified histories are live; one is awaiting publication.",
-          "nextAction": "Publish the remaining verified history and preserve every held original without guessing missing details."
+          "detail": "The latest 16-provider group is fully attempted: eight verified histories are now live and eight remain held for source or identity review. Original records and uncertainty are preserved.",
+          "nextAction": "Verify the narrow held-format fix against saved original reports, then continue eligible providers."
         },
         {
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "Independent live checks confirm 298 available providers and 2,203 reports. The two latest additions passed exact public-report and quiet follow/update handoffs.",
-          "nextAction": "Complete publication and cumulative source-index acknowledgment for the remaining verified history."
+          "detail": "Independent live checks confirm 299 available providers and 2,211 reports. All eight latest additions passed public access, quiet follow/update handoffs and cumulative source acknowledgment.",
+          "nextAction": "Continue verified additions and remaining statewide capacity and monitoring work."
         },
         {
           "key": "freshness",
@@ -77,7 +77,7 @@
           "nextAction": "Keep this preview available while finishing full-state launch gates. Public App Store review is unchanged."
         }
       ],
-      "workingOn": "Two more histories are live. Publishing one additional verified eight-report history, then continuing expansion while keeping unresolved source records separate.",
+      "workingOn": "All eight verified histories from the latest group are live. Reviewing a held report-format issue using saved originals before more collection.",
       "partialMilestones": [
         1,
         2,
@@ -2571,5 +2571,5 @@
     }
   ],
   "rendererRevision": "4df92b53e9d0af67f74e31c36a8fd2fb4e8870f5c304fda183e6df6533f0cc83",
-  "revision": "0cd6d48d19df37cb84fe0f1bbbd3a20793cd8d5da09425490024e054e79a2bad"
+  "revision": "9fa0f88313d964d261a5cb5ef18e74fe776367d365d6f8396f0caa7a58184c34"
 }
