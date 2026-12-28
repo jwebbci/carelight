@@ -10,7 +10,7 @@
     "verifiedAt": "2026-12-27T18:47:44.275518+00:00",
     "note": "Saved-earlier Georgia reports stay readable with clear context and original dates. Georgia remains a limited preview; automatic checks and phone alerts are unfinished."
   },
-  "latestUpdate": "Georgia’s normal 16-provider update passed from source to app, covering 103 reports. Coverage remains 248 of 4,078 providers; 3,830 remain.",
+  "latestUpdate": "Georgia’s normal update passed. Its fresh recovery copy is being verified off-server before broader coverage and monitoring. 248 of 4,078 providers are available; 3,830 remain.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -36,7 +36,7 @@
         "total": 4078,
         "additionalSaved": 0,
         "directoryAsOf": "2026-12-27T12:50:22Z",
-        "observedAt": "2026-12-28T04:03:23.130326+00:00",
+        "observedAt": "2026-12-28T07:16:44.977773+00:00",
         "scope": "Licensed centers and family child care learning homes.",
         "remaining": 3830
       },
@@ -46,21 +46,21 @@
           "label": "Source records",
           "status": "working",
           "detail": "248 verified provider histories and 1,826 saved reports are available in the limited preview.",
-          "nextAction": "Finish the automatic checking path, then expand verified histories from the official directory without hiding unavailable records."
+          "nextAction": "Continue collecting verified histories after the recovery copy is accepted; keep unavailable records and source gaps clear."
         },
         {
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "The normal 16-provider update passed end to end. Published app records and saved records independently match.",
+          "detail": "Published totals independently match: 248 providers and 1,826 reports. The normal 16-provider source-to-app handoff also passed.",
           "nextAction": "Preserve the accepted handoff while finishing recovery, capacity and broader coverage."
         },
         {
           "key": "freshness",
           "label": "Daily checks",
           "status": "working",
-          "detail": "A normal finite check passed for 16 providers and 103 reports without manual recovery. This does not establish statewide daily coverage.",
-          "nextAction": "Finish storage reserve and recovery requirements, then advance remaining coverage and monitoring gates."
+          "detail": "A normal check passed for 16 providers and 103 reports. Fresh recovery verification is running off-server; statewide daily coverage is unfinished.",
+          "nextAction": "Finish recovery verification and restore primary storage reserve, then continue remaining coverage and monitoring gates."
         },
         {
           "key": "iphone",
@@ -77,7 +77,7 @@
           "nextAction": "Keep this preview available while finishing full-state launch gates. Public App Store review is unchanged."
         }
       ],
-      "workingOn": "The normal source-to-app update passed. We are restoring primary-server storage reserve while keeping heavy processing on the secondary.",
+      "workingOn": "The daily update passed. A fresh recovery copy is being verified off-server before broader coverage and monitoring.",
       "partialMilestones": [
         1,
         2,
@@ -2571,5 +2571,5 @@
     }
   ],
   "rendererRevision": "4df92b53e9d0af67f74e31c36a8fd2fb4e8870f5c304fda183e6df6533f0cc83",
-  "revision": "93cc82a2f2a50bc10e23b3ebdb19739a7faeb75af19085a11e82e6c85bcb5705"
+  "revision": "53994928f64dc7c858917973e2e989a9f49a3dcecea5f8214ddb873b0b914e8a"
 }
