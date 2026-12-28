@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T08:34:22.359005+00:00",
+  "updatedAt": "2026-12-28T09:14:22.859365+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [],
@@ -10,7 +10,7 @@
     "verifiedAt": "2026-12-27T18:47:44.275518+00:00",
     "note": "Saved-earlier Georgia reports stay readable with clear context and original dates. Georgia remains a limited preview; automatic checks and phone alerts are unfinished."
   },
-  "latestUpdate": "The fresh recovery backup passed. Four more Georgia provider histories have passed record checks and are being prepared for the app. 248 of 4,078 providers are available; 3,830 remain.",
+  "latestUpdate": "Four more Georgia histories are now in the beta: 252 providers and 1,860 reports. 3,826 of the 4,078 directory providers remain to be added. Statewide checking and Georgia phone alerts are still unfinished.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -29,38 +29,38 @@
       "name": "Georgia",
       "status": "active",
       "completed": 1,
-      "scope": "Limited Georgia preview in TestFlight 92: 248 providers and 1,826 reports. Statewide coverage and automatic monitoring are unfinished.",
+      "scope": "Limited Georgia preview in TestFlight 92: 252 providers and 1,860 reports. Statewide coverage and automatic monitoring are unfinished.",
       "note": "Open Explore Georgia records in Discover. Follows and the Georgia inbox are preview features; automatic checks and phone alerts are not available for Georgia yet.",
       "providers": {
-        "available": 248,
+        "available": 252,
         "total": 4078,
         "additionalSaved": 0,
         "directoryAsOf": "2026-12-27T12:50:22Z",
-        "observedAt": "2026-12-28T07:16:44.977773+00:00",
+        "observedAt": "2026-12-28T09:14:22.859365+00:00",
         "scope": "Licensed centers and family child care learning homes.",
-        "remaining": 3830
+        "remaining": 3826
       },
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "248 provider histories and 1,826 reports are available. Four additional histories have passed record checks and await the app handoff.",
-          "nextAction": "Finish the app handoff before increasing the available-provider count. Keep held reports and source gaps visible."
+          "detail": "252 verified provider histories and 1,860 reports are now available. The four latest additions passed search and report-opening checks.",
+          "nextAction": "Continue the remaining verified histories while keeping source gaps and held reports clear."
         },
         {
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "The current 248-provider connection passed. The compatible reader also passed against existing records; four additional histories are staged for the next handoff.",
-          "nextAction": "Verify the replacement publication and its visibility before switching the current records."
+          "detail": "The four new histories passed the public/private handoff and independent live checks. Existing provider responses are preserved.",
+          "nextAction": "Connect the new source registry and matching checking components before enabling broader monitoring."
         },
         {
           "key": "freshness",
           "label": "Daily checks",
           "status": "working",
-          "detail": "The normal 16-provider update and fresh recovery backup passed. Server storage reserve is restored; statewide daily coverage remains unfinished.",
-          "nextAction": "Continue verified coverage and the remaining monitoring rollout, keeping source failures visible."
+          "detail": "The normal update and fresh recovery backup passed. The latest record additions are live; statewide daily coverage and Georgia phone alerts remain unfinished.",
+          "nextAction": "Finish source-registry and monitoring compatibility, then continue coverage and the remaining launch checks."
         },
         {
           "key": "iphone",
@@ -77,7 +77,7 @@
           "nextAction": "Keep this preview available while finishing full-state launch gates. Public App Store review is unchanged."
         }
       ],
-      "workingOn": "Preparing four additional verified histories for the app. Current records stay available; backup and server-space checks passed.",
+      "workingOn": "Connecting the verified additions to the checking workflow, then continuing the remaining provider histories.",
       "partialMilestones": [
         1,
         2,
@@ -2571,5 +2571,5 @@
     }
   ],
   "rendererRevision": "4df92b53e9d0af67f74e31c36a8fd2fb4e8870f5c304fda183e6df6533f0cc83",
-  "revision": "5022cbeff2361b3e9d7e5e4c98738cb0f9c8a6dad71ee5675935e16699a2c213"
+  "revision": "9f8b55e7d15e7739a8020c7026671f4ffd34a2c24d558c0b7f1e7d9e05f35377"
 }
