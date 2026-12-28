@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T19:49:52.511327+00:00",
+  "updatedAt": "2026-12-28T20:54:08.911579+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [],
@@ -59,8 +59,8 @@
           "key": "freshness",
           "label": "Daily checks",
           "status": "working",
-          "detail": "The reviewed 16-provider update completed through the app and source index. This does not yet establish unattended statewide monitoring.",
-          "nextAction": "Continue measured groups and resolve retained source holds."
+          "detail": "The previous reviewed group completed through the app. A cache-access blocker in the next check is now fixed, and that same original 16-provider group is running.",
+          "nextAction": "Review this group’s source results, then pass verified changes through the app and source index. Unattended statewide monitoring is still unfinished."
         },
         {
           "key": "iphone",
@@ -77,7 +77,7 @@
           "nextAction": "Keep this preview available while finishing full-state launch gates. Public App Store review is unchanged."
         }
       ],
-      "workingOn": "Preparing the verified collection fixes for future source checks, while keeping confirmed records available. Five histories remain held for review.",
+      "workingOn": "The update-connection configuration blocker is fixed. The next 16-provider check is running; confirmed records remain available while its results are verified.",
       "partialMilestones": [
         1,
         2,
@@ -2571,5 +2571,5 @@
     }
   ],
   "rendererRevision": "4df92b53e9d0af67f74e31c36a8fd2fb4e8870f5c304fda183e6df6533f0cc83",
-  "revision": "717715623782ce3ec5fd6816185a08e9b36477c70437fd2aa2e5de1706e683bb"
+  "revision": "622ea8a82aeb24c70b9eb3983c6ade855a34b29520a8410decccd0b01cabacc2"
 }
