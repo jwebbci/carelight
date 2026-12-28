@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-28T18:35:41.563566+00:00",
+  "updatedAt": "2026-12-28T19:49:52.511327+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [],
   "lastState": "NY",
   "latestBeta": {
     "version": "1.2.0",
-    "build": 93,
-    "verifiedAt": "2026-12-28T17:48:50.748635+00:00",
-    "note": "Georgia now shows Coverage expanding and the number of verified providers. New verified records can appear without another download. Statewide coverage and automatic Georgia alerts remain unfinished."
+    "build": 94,
+    "verifiedAt": "2026-12-28T19:43:21.498352+00:00",
+    "note": "Updates to Virginia reports can now explain what changed, with saved before-and-after text when available. Older alerts explain when a comparison is unavailable. Georgia coverage is still growing."
   },
-  "latestUpdate": "Georgia now has 291 of 4,077 providers and 2,147 reports. Another verified eight-report history is available without a new app download. Build 93 remains available; statewide monitoring is unfinished.",
+  "latestUpdate": "Build 94 is available in TestFlight with clearer explanations of changed Virginia report details. Georgia remains at 291 of 4,077 providers and 2,147 reports; verified records can continue appearing without another download.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -29,7 +29,7 @@
       "name": "Georgia",
       "status": "active",
       "completed": 1,
-      "scope": "Limited Georgia preview in TestFlight 93: 291 providers and 2,147 reports. Statewide coverage and automatic monitoring are unfinished.",
+      "scope": "Limited Georgia preview in TestFlight 94: 291 providers and 2,147 reports. Statewide coverage and automatic monitoring are unfinished.",
       "note": "Open Explore Georgia records in Discover. Follows and the Georgia inbox are preview features; automatic checks and phone alerts are not available for Georgia yet.",
       "providers": {
         "available": 291,
@@ -66,14 +66,14 @@
           "key": "iphone",
           "label": "iPhone experience",
           "status": "working",
-          "detail": "Normal and largest-text coverage/count/refresh and complete-notice removal checks pass. Build 93 is available.",
+          "detail": "Normal and largest-text coverage/count/refresh and complete-notice removal checks pass. Build 94 is available.",
           "nextAction": "Verify the remaining monitoring and Georgia phone-routing rollout before enabling those services."
         },
         {
           "key": "release",
           "label": "TestFlight release",
           "status": "verified",
-          "detail": "Build 93 is independently Apple Testing in unchanged Owner1/Internal3 groups, with exact notes. Public review stays unchanged.",
+          "detail": "Build 94 is independently Apple Testing in unchanged Owner1/Internal3 groups, with exact notes. Public review stays unchanged.",
           "nextAction": "Keep this preview available while finishing full-state launch gates. Public App Store review is unchanged."
         }
       ],
@@ -2571,5 +2571,5 @@
     }
   ],
   "rendererRevision": "4df92b53e9d0af67f74e31c36a8fd2fb4e8870f5c304fda183e6df6533f0cc83",
-  "revision": "db8ff0a228d4c840b0f6f11cbee23bc10b99d61ff87849d9a36189b3395802d5"
+  "revision": "717715623782ce3ec5fd6816185a08e9b36477c70437fd2aa2e5de1706e683bb"
 }
