@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T22:32:11.882654+00:00",
+  "updatedAt": "2026-12-28T22:57:52.992514+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [],
@@ -10,7 +10,7 @@
     "verifiedAt": "2026-12-28T19:43:21.498352+00:00",
     "note": "Updates to Virginia reports can now explain what changed, with saved before-and-after text when available. Older alerts explain when a comparison is unavailable. Georgia coverage is still growing."
   },
-  "latestUpdate": "Georgia now has 296 of 4,077 directory providers and 2,185 reports available in the existing TestFlight preview. Five new histories are live; their quiet follow/update handoff is finishing. Statewide monitoring and Georgia phone alerts remain unfinished.",
+  "latestUpdate": "Georgia now has 298 of 4,077 directory providers and 2,203 reports available in the existing TestFlight preview. Another verified eight-report history awaits publication. Statewide monitoring and Georgia phone alerts remain unfinished.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -29,31 +29,31 @@
       "name": "Georgia",
       "status": "active",
       "completed": 1,
-      "scope": "Limited Georgia preview in TestFlight 94: 296 providers and 2,185 reports. Statewide coverage and automatic monitoring are unfinished.",
+      "scope": "Limited Georgia preview in TestFlight 94: 298 providers and 2,203 reports. Statewide coverage and automatic monitoring are unfinished.",
       "note": "Open Explore Georgia records in Discover. Follows and the Georgia inbox are preview features; automatic checks and phone alerts are not available for Georgia yet.",
       "providers": {
-        "available": 296,
+        "available": 298,
         "total": 4077,
         "additionalSaved": 0,
         "directoryAsOf": "2026-12-28T09:37:18Z",
-        "observedAt": "2026-12-28T22:32:11.882654+00:00",
+        "observedAt": "2026-12-28T22:57:52.992514+00:00",
         "scope": "Licensed centers and family child care learning homes.",
-        "remaining": 3781
+        "remaining": 3779
       },
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "Five new histories passed original-file, full-table and archive checks: 38 reports and two attempted visits. Two other providers remain held for a combined-document format and ambiguous report rows.",
-          "nextAction": "Preserve held originals and continue eligible untouched centers after their terminal reviews."
+          "detail": "The latest 16-provider group has been fully attempted: eight histories passed archive checks and eight remain held for source or identity review. Seven of those verified histories are live; one is awaiting publication.",
+          "nextAction": "Publish the remaining verified history and preserve every held original without guessing missing details."
         },
         {
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "The compatible public reader is deployed and the five new histories pass live report checks. Independent coverage confirms 296 available providers and 2,185 reports.",
-          "nextAction": "Finish the quiet follow/update handoff and source-index acknowledgment for the exact additions."
+          "detail": "Independent live checks confirm 298 available providers and 2,203 reports. The two latest additions passed exact public-report and quiet follow/update handoffs.",
+          "nextAction": "Complete publication and cumulative source-index acknowledgment for the remaining verified history."
         },
         {
           "key": "freshness",
@@ -77,7 +77,7 @@
           "nextAction": "Keep this preview available while finishing full-state launch gates. Public App Store review is unchanged."
         }
       ],
-      "workingOn": "Five more provider histories are live. Finishing their quiet follow/update handoff, then continuing verified collection; nine selected centers remain untouched.",
+      "workingOn": "Two more histories are live. Publishing one additional verified eight-report history, then continuing expansion while keeping unresolved source records separate.",
       "partialMilestones": [
         1,
         2,
@@ -2571,5 +2571,5 @@
     }
   ],
   "rendererRevision": "4df92b53e9d0af67f74e31c36a8fd2fb4e8870f5c304fda183e6df6533f0cc83",
-  "revision": "406c6ebe30ca34fd97b20758422640c168ca9c7006e139587731c6f97e033878"
+  "revision": "0cd6d48d19df37cb84fe0f1bbbd3a20793cd8d5da09425490024e054e79a2bad"
 }
