@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T11:09:58.228865+00:00",
+  "updatedAt": "2026-12-28T11:33:07.490735+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [],
@@ -10,7 +10,7 @@
     "verifiedAt": "2026-12-27T18:47:44.275518+00:00",
     "note": "Saved-earlier Georgia reports stay readable with clear context and original dates. Georgia remains a limited preview; automatic checks and phone alerts are unfinished."
   },
-  "latestUpdate": "Two more Georgia providers are ready to explore, adding 11 reports. That brings us to 259 of 4,077 directory providers, with 3,818 remaining. We’re continuing coverage; statewide monitoring and Georgia phone alerts remain unfinished.",
+  "latestUpdate": "Five more Georgia providers are ready to explore, adding 29 reports. We now have 264 of 4,077 directory providers available, with 3,813 remaining. Statewide coverage, automatic checks and Georgia phone alerts are still in progress.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -29,38 +29,38 @@
       "name": "Georgia",
       "status": "active",
       "completed": 1,
-      "scope": "Limited Georgia preview in TestFlight 92: 259 providers and 1,909 reports. Statewide coverage and automatic monitoring are unfinished.",
+      "scope": "Limited Georgia preview in TestFlight 92: 264 providers and 1,938 reports. Statewide coverage and automatic monitoring are unfinished.",
       "note": "Open Explore Georgia records in Discover. Follows and the Georgia inbox are preview features; automatic checks and phone alerts are not available for Georgia yet.",
       "providers": {
-        "available": 259,
+        "available": 264,
         "total": 4077,
         "additionalSaved": 0,
         "directoryAsOf": "2026-12-28T09:37:18Z",
-        "observedAt": "2026-12-28T11:09:58.228865+00:00",
+        "observedAt": "2026-12-28T11:33:07.490735+00:00",
         "scope": "Licensed centers and family child care learning homes.",
-        "remaining": 3818
+        "remaining": 3813
       },
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "252 verified provider histories and 1,860 reports are now available. The four latest additions passed search and report-opening checks.",
-          "nextAction": "Continue the remaining verified histories while keeping source gaps and held reports clear."
+          "detail": "264 verified provider histories and 1,938 reports are available. Five latest additions passed full-history and live search/report-opening checks.",
+          "nextAction": "Resolve the identified report-format gaps and continue verified coverage; preserve source mismatches and original reports."
         },
         {
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "The four new histories passed the public/private handoff and independent live checks. Existing provider responses are preserved.",
-          "nextAction": "Connect the new source registry and matching checking components before enabling broader monitoring."
+          "detail": "The five new histories passed public/private handoff and independent live checks. All earlier provider responses are preserved.",
+          "nextAction": "Keep saved records and source failures accurate as coverage grows; full-state capacity checks remain."
         },
         {
           "key": "freshness",
           "label": "Daily checks",
           "status": "working",
-          "detail": "The normal update and fresh recovery backup passed. The latest record additions are live; statewide daily coverage and Georgia phone alerts remain unfinished.",
-          "nextAction": "Finish source-registry and monitoring compatibility, then continue coverage and the remaining launch checks."
+          "detail": "The newly verified histories are prepared for checking. A normal finite update and recovery backup previously passed; statewide daily coverage and Georgia phone alerts remain unfinished.",
+          "nextAction": "Continue genuinely due source work and finish full-state monitoring capacity and Georgia phone-alert checks."
         },
         {
           "key": "iphone",
@@ -77,7 +77,7 @@
           "nextAction": "Keep this preview available while finishing full-state launch gates. Public App Store review is unchanged."
         }
       ],
-      "workingOn": "Checking the remaining providers in this group. Two more complete histories are available now; reports with unresolved source mismatches stay separate.",
+      "workingOn": "Reviewing held report formats from saved originals while continuing toward statewide coverage. The latest group has been fully attempted; unresolved source mismatches stay separate.",
       "partialMilestones": [
         1,
         2,
@@ -2571,5 +2571,5 @@
     }
   ],
   "rendererRevision": "4df92b53e9d0af67f74e31c36a8fd2fb4e8870f5c304fda183e6df6533f0cc83",
-  "revision": "fcb1e69016da4f7c6d18b0c7c3ae523215f9f7a6b56df13d5a8c7bd2e03f8cee"
+  "revision": "adf8ff4205998c135934304bb689597e39d51170cf636dd1b9026cfb7bb0eac5"
 }
