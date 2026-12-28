@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T01:09:03.314711+00:00",
+  "updatedAt": "2026-12-28T01:35:51.740125+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [],
@@ -42,15 +42,15 @@
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "13 refreshed histories passed the live app checks, including one additional report. Their handoff is complete.",
+          "detail": "The fresh seven-report history passed 16 live app-route checks, and its matching private update completed.",
           "nextAction": "Keep saved reports available while completing the remaining automatic-checking path."
         },
         {
           "key": "freshness",
           "label": "Daily checks",
           "status": "working",
-          "detail": "The batch safely finished 13 histories and held one home with five attempted visits. Two entries were not attempted.",
-          "nextAction": "Verify each attempted entry without showing old observations as newly checked."
+          "detail": "The held history was freshly rechecked: seven reports and five attempted visits. The saved warning cleared only after the complete update passed.",
+          "nextAction": "Finish supervised recurring checks, preserving visible last-good records and honest source failures."
         },
         {
           "key": "iphone",
@@ -67,7 +67,7 @@
           "nextAction": "Keep this preview available while finishing full-state launch gates. Public App Store review is unchanged."
         }
       ],
-      "workingOn": "The five-visit report-availability check now passes on the collection server. Next is a fresh full-history check and the remaining automatic-update workflow; the TestFlight preview is still limited.",
+      "workingOn": "A full refresh of the affected history now passes from the state source through the live app, including five attempted visits. Its unavailable-refresh warning is cleared. Next: the recurring checking workflow.",
       "partialMilestones": [
         1,
         2,
@@ -2472,5 +2472,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "8fc7c97634c19dea6482cf51602dc1f7952b78e3b4df83006d2918c1eb63d9a0"
+  "revision": "e240d899d10b8f49876492346beca4567e8a07b1ef66b94246724a60f684213f"
 }
