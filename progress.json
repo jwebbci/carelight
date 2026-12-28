@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T16:22:33.305989+00:00",
+  "updatedAt": "2026-12-28T16:49:20.937191+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [],
@@ -10,7 +10,7 @@
     "verifiedAt": "2026-12-27T18:47:44.275518+00:00",
     "note": "Saved-earlier Georgia reports stay readable with clear context and original dates. Georgia remains a limited preview; automatic checks and phone alerts are unfinished."
   },
-  "latestUpdate": "Georgia now has 281 of 4,077 providers available, with 2,078 reports. Seven more histories have been captured and are being checked before publication. Full-state monitoring is still unfinished.",
+  "latestUpdate": "Georgia now has 288 of 4,077 providers available, with 2,129 reports. Seven more verified histories are live. The next app update will show coverage expanding as records are added; full-state monitoring remains unfinished.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -29,30 +29,30 @@
       "name": "Georgia",
       "status": "active",
       "completed": 1,
-      "scope": "Limited Georgia preview in TestFlight 92: 281 providers and 2,078 reports. Statewide coverage and automatic monitoring are unfinished.",
+      "scope": "Limited Georgia preview in TestFlight 92: 288 providers and 2,129 reports. Statewide coverage and automatic monitoring are unfinished.",
       "note": "Open Explore Georgia records in Discover. Follows and the Georgia inbox are preview features; automatic checks and phone alerts are not available for Georgia yet.",
       "providers": {
-        "available": 281,
+        "available": 288,
         "total": 4077,
         "additionalSaved": 0,
         "directoryAsOf": "2026-12-28T09:37:18Z",
-        "observedAt": "2026-12-28T16:22:33.305989+00:00",
+        "observedAt": "2026-12-28T16:49:20.937191+00:00",
         "scope": "Licensed centers and family child care learning homes.",
-        "remaining": 3796
+        "remaining": 3789
       },
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "All seven previously repaired histories are now live. Seven additional histories containing 51 reports have been captured; they are not yet available in the app.",
+          "detail": "Seven additional verified histories and 51 reports are now live, with original report dates preserved.",
           "nextAction": "Keep source checks and verified collection moving, then publish the next accepted histories."
         },
         {
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "The latest history passed quiet account handoff, replay and independent live search/opening checks. Original report dates are preserved.",
+          "detail": "All seven additions passed quiet account handoff, replay and independent live search/opening checks.",
           "nextAction": "Continue verified updates and the remaining full-state capacity work."
         },
         {
@@ -77,7 +77,7 @@
           "nextAction": "Keep this preview available while finishing full-state launch gates. Public App Store review is unchanged."
         }
       ],
-      "workingOn": "Publishing verified captured histories while checking an unusual page layout and a separate license mismatch. Six untouched providers are in the next source run.",
+      "workingOn": "Checking the next app update’s rolling coverage notice while preserving held reports for review. More verified records can appear without another app download.",
       "partialMilestones": [
         1,
         2,
@@ -2571,5 +2571,5 @@
     }
   ],
   "rendererRevision": "4df92b53e9d0af67f74e31c36a8fd2fb4e8870f5c304fda183e6df6533f0cc83",
-  "revision": "26625f2e3c0d9aa7f5da90917baf680d1e33be9aab79919bb9412cd3dbd5ad17"
+  "revision": "4ac64ca93e4a6cf7f68b845b73ece28041a3db052c5323aeaa03abfc3a882bf0"
 }
