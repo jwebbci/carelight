@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T09:14:22.859365+00:00",
+  "updatedAt": "2026-12-28T11:09:58.228865+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [],
@@ -10,7 +10,7 @@
     "verifiedAt": "2026-12-27T18:47:44.275518+00:00",
     "note": "Saved-earlier Georgia reports stay readable with clear context and original dates. Georgia remains a limited preview; automatic checks and phone alerts are unfinished."
   },
-  "latestUpdate": "Two more Georgia histories are available, adding 16 reports. You can now explore 257 providers and 1,898 reports; 3,820 of the 4,077 directory providers remain. We’re continuing coverage while statewide monitoring and Georgia phone alerts remain unfinished.",
+  "latestUpdate": "Two more Georgia providers are ready to explore, adding 11 reports. That brings us to 259 of 4,077 directory providers, with 3,818 remaining. We’re continuing coverage; statewide monitoring and Georgia phone alerts remain unfinished.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -29,16 +29,16 @@
       "name": "Georgia",
       "status": "active",
       "completed": 1,
-      "scope": "Limited Georgia preview in TestFlight 92: 257 providers and 1,898 reports. Statewide coverage and automatic monitoring are unfinished.",
+      "scope": "Limited Georgia preview in TestFlight 92: 259 providers and 1,909 reports. Statewide coverage and automatic monitoring are unfinished.",
       "note": "Open Explore Georgia records in Discover. Follows and the Georgia inbox are preview features; automatic checks and phone alerts are not available for Georgia yet.",
       "providers": {
-        "available": 257,
+        "available": 259,
         "total": 4077,
         "additionalSaved": 0,
         "directoryAsOf": "2026-12-28T09:37:18Z",
-        "observedAt": "2026-12-28T10:50:21.093606+00:00",
+        "observedAt": "2026-12-28T11:09:58.228865+00:00",
         "scope": "Licensed centers and family child care learning homes.",
-        "remaining": 3820
+        "remaining": 3818
       },
       "tracks": [
         {
@@ -77,7 +77,7 @@
           "nextAction": "Keep this preview available while finishing full-state launch gates. Public App Store review is unchanged."
         }
       ],
-      "workingOn": "Checking the next group of providers and keeping source gaps clear. The latest two histories are available now.",
+      "workingOn": "Checking the remaining providers in this group. Two more complete histories are available now; reports with unresolved source mismatches stay separate.",
       "partialMilestones": [
         1,
         2,
@@ -2571,5 +2571,5 @@
     }
   ],
   "rendererRevision": "4df92b53e9d0af67f74e31c36a8fd2fb4e8870f5c304fda183e6df6533f0cc83",
-  "revision": "bcbb5db461f7d21f1bb1526be682342101610ca407f838b217627a722ef4fc69"
+  "revision": "fcb1e69016da4f7c6d18b0c7c3ae523215f9f7a6b56df13d5a8c7bd2e03f8cee"
 }
