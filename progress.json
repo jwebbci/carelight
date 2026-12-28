@@ -10,7 +10,7 @@
     "verifiedAt": "2026-12-27T18:47:44.275518+00:00",
     "note": "Saved-earlier Georgia reports stay readable with clear context and original dates. Georgia remains a limited preview; automatic checks and phone alerts are unfinished."
   },
-  "latestUpdate": "Three more Georgia histories are available: 255 providers and 1,882 reports, with 3,822 of the 4,077 directory providers remaining. New records passed search and report-opening checks; statewide monitoring and phone alerts are unfinished.",
+  "latestUpdate": "Two more Georgia histories are available, adding 16 reports. You can now explore 257 providers and 1,898 reports; 3,820 of the 4,077 directory providers remain. We’re continuing coverage while statewide monitoring and Georgia phone alerts remain unfinished.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -29,16 +29,16 @@
       "name": "Georgia",
       "status": "active",
       "completed": 1,
-      "scope": "Limited Georgia preview in TestFlight 92: 255 providers and 1,882 reports. Statewide coverage and automatic monitoring are unfinished.",
+      "scope": "Limited Georgia preview in TestFlight 92: 257 providers and 1,898 reports. Statewide coverage and automatic monitoring are unfinished.",
       "note": "Open Explore Georgia records in Discover. Follows and the Georgia inbox are preview features; automatic checks and phone alerts are not available for Georgia yet.",
       "providers": {
-        "available": 255,
+        "available": 257,
         "total": 4077,
         "additionalSaved": 0,
         "directoryAsOf": "2026-12-28T09:37:18Z",
-        "observedAt": "2026-12-28T09:56:44.117048+00:00",
+        "observedAt": "2026-12-28T10:50:21.093606+00:00",
         "scope": "Licensed centers and family child care learning homes.",
-        "remaining": 3822
+        "remaining": 3820
       },
       "tracks": [
         {
@@ -77,7 +77,7 @@
           "nextAction": "Keep this preview available while finishing full-state launch gates. Public App Store review is unchanged."
         }
       ],
-      "workingOn": "Finishing the current collection batch, adding verified histories to monitoring and reviewing held reports.",
+      "workingOn": "Checking the next group of providers and keeping source gaps clear. The latest two histories are available now.",
       "partialMilestones": [
         1,
         2,
@@ -2571,5 +2571,5 @@
     }
   ],
   "rendererRevision": "4df92b53e9d0af67f74e31c36a8fd2fb4e8870f5c304fda183e6df6533f0cc83",
-  "revision": "44cf4460c5b60e891f6acac39ec59e2f240c0d820d7280a7764fe762d2959481"
+  "revision": "bcbb5db461f7d21f1bb1526be682342101610ca407f838b217627a722ef4fc69"
 }
