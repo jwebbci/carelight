@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T01:35:51.740125+00:00",
+  "updatedAt": "2026-12-28T02:18:30.342909+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [],
@@ -10,7 +10,7 @@
     "verifiedAt": "2026-12-27T18:47:44.275518+00:00",
     "note": "Saved-earlier Georgia reports stay readable with clear context and original dates. Georgia remains a limited preview; automatic checks and phone alerts are unfinished."
   },
-  "latestUpdate": "Georgia: 13 refreshed histories are live, with one additional report. Work continues on histories containing several attempted visits.",
+  "latestUpdate": "Provider counters now show available records, the verified directory total and how many remain. Georgia currently has 248 of 4,078 directory providers available, with 3,830 remaining. Automatic-checking work continues.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -21,6 +21,7 @@
   ],
   "progressMeaning": "Bars count six launch milestones, not hours remaining or the share of every inspection collected. Each milestone needs its own verification. Available states have different source limits; ongoing monitoring is not a promise of perfect reliability.",
   "refreshMeaning": "This page checks for published updates every minute. The timestamp changes only when a progress update is published; it is not a live activity feed.",
+  "providerMeaning": "Provider counters show available records within each dated directory snapshot—not every inspection checked. Remaining means directory providers not yet available. Saved providers outside the snapshot are listed separately; totals may change.",
   "expansionNote": "We’re finishing Georgia, then focusing on reliability and the app experience. Further state expansion is on hold for now. Android remains paused.",
   "states": [
     {
@@ -30,6 +31,15 @@
       "completed": 1,
       "scope": "Limited Georgia preview in TestFlight 92: 248 providers and 1,826 reports. Statewide coverage and automatic monitoring are unfinished.",
       "note": "Open Explore Georgia records in Discover. Follows and the Georgia inbox are preview features; automatic checks and phone alerts are not available for Georgia yet.",
+      "providers": {
+        "available": 248,
+        "total": 4078,
+        "additionalSaved": 0,
+        "directoryAsOf": "2026-12-27T12:50:22Z",
+        "observedAt": "2026-12-28T02:14:42.031765+00:00",
+        "scope": "Licensed centers and family child care learning homes.",
+        "remaining": 3830
+      },
       "tracks": [
         {
           "key": "records",
@@ -86,6 +96,15 @@
       "completed": 6,
       "scope": "Virginia public child care records.",
       "note": "Available in the current beta. Reliability monitoring continues.",
+      "providers": {
+        "available": 5478,
+        "total": 5478,
+        "additionalSaved": 12,
+        "directoryAsOf": "2026-12-27T20:52:49.289873+00:00",
+        "observedAt": "2026-12-28T02:14:42.031765+00:00",
+        "scope": "Virginia public child care directory.",
+        "remaining": 0
+      },
       "tracks": [
         {
           "key": "records",
@@ -141,6 +160,15 @@
       "completed": 6,
       "scope": "Texas public child care records.",
       "note": "Available in the current beta. State-specific pending results remain visible.",
+      "providers": {
+        "available": 14258,
+        "total": 14258,
+        "additionalSaved": 89,
+        "directoryAsOf": "2026-12-27T21:02:43.372410+00:00",
+        "observedAt": "2026-12-28T02:14:42.031765+00:00",
+        "scope": "Supported Texas child care operation types.",
+        "remaining": 0
+      },
       "tracks": [
         {
           "key": "records",
@@ -196,6 +224,15 @@
       "completed": 6,
       "scope": "California child care centers.",
       "note": "Center records are available. This does not include every California care setting.",
+      "providers": {
+        "available": 19380,
+        "total": 19380,
+        "additionalSaved": 27,
+        "directoryAsOf": "2026-12-27T21:03:47.345880+00:00",
+        "observedAt": "2026-12-28T02:14:42.031765+00:00",
+        "scope": "California child care centers.",
+        "remaining": 0
+      },
       "tracks": [
         {
           "key": "records",
@@ -251,6 +288,15 @@
       "completed": 6,
       "scope": "South Carolina public provider profiles and linked reports.",
       "note": "Available in build 80 with categories, published correction steps where provided and a limited correction-form reader. Eligible summaries link directly to the original licensing report. Some scanned formats still need the original.",
+      "providers": {
+        "available": 2361,
+        "total": 2361,
+        "additionalSaved": 6,
+        "directoryAsOf": "2026-12-26T21:19:01.553042+00:00",
+        "observedAt": "2026-12-28T02:14:42.031765+00:00",
+        "scope": "South Carolina public provider directory.",
+        "remaining": 0
+      },
       "tracks": [
         {
           "key": "records",
@@ -306,6 +352,7 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "providers": null,
       "tracks": [
         {
           "key": "records",
@@ -354,6 +401,7 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "providers": null,
       "tracks": [
         {
           "key": "records",
@@ -402,6 +450,7 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "providers": null,
       "tracks": [
         {
           "key": "records",
@@ -450,6 +499,7 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "providers": null,
       "tracks": [
         {
           "key": "records",
@@ -498,6 +548,7 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "providers": null,
       "tracks": [
         {
           "key": "records",
@@ -546,6 +597,7 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "providers": null,
       "tracks": [
         {
           "key": "records",
@@ -594,6 +646,7 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "providers": null,
       "tracks": [
         {
           "key": "records",
@@ -642,6 +695,7 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "providers": null,
       "tracks": [
         {
           "key": "records",
@@ -690,6 +744,7 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "providers": null,
       "tracks": [
         {
           "key": "records",
@@ -738,6 +793,7 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "providers": null,
       "tracks": [
         {
           "key": "records",
@@ -786,6 +842,7 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "providers": null,
       "tracks": [
         {
           "key": "records",
@@ -834,6 +891,7 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "providers": null,
       "tracks": [
         {
           "key": "records",
@@ -882,6 +940,7 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "providers": null,
       "tracks": [
         {
           "key": "records",
@@ -930,6 +989,7 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "providers": null,
       "tracks": [
         {
           "key": "records",
@@ -978,6 +1038,7 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "providers": null,
       "tracks": [
         {
           "key": "records",
@@ -1026,6 +1087,7 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "providers": null,
       "tracks": [
         {
           "key": "records",
@@ -1074,6 +1136,7 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "providers": null,
       "tracks": [
         {
           "key": "records",
@@ -1122,6 +1185,7 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "providers": null,
       "tracks": [
         {
           "key": "records",
@@ -1170,6 +1234,7 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "providers": null,
       "tracks": [
         {
           "key": "records",
@@ -1218,6 +1283,7 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "providers": null,
       "tracks": [
         {
           "key": "records",
@@ -1266,6 +1332,7 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "providers": null,
       "tracks": [
         {
           "key": "records",
@@ -1314,6 +1381,7 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "providers": null,
       "tracks": [
         {
           "key": "records",
@@ -1362,6 +1430,7 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "providers": null,
       "tracks": [
         {
           "key": "records",
@@ -1410,6 +1479,7 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "providers": null,
       "tracks": [
         {
           "key": "records",
@@ -1458,6 +1528,7 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "providers": null,
       "tracks": [
         {
           "key": "records",
@@ -1506,6 +1577,7 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "providers": null,
       "tracks": [
         {
           "key": "records",
@@ -1554,6 +1626,7 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "providers": null,
       "tracks": [
         {
           "key": "records",
@@ -1602,6 +1675,7 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "providers": null,
       "tracks": [
         {
           "key": "records",
@@ -1650,6 +1724,7 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "providers": null,
       "tracks": [
         {
           "key": "records",
@@ -1698,6 +1773,15 @@
       "completed": 6,
       "scope": "North Carolina is available in TestFlight 60. Source records, automatic update recovery, iPhone report flows and beta access are verified within the published coverage limits.",
       "note": "The captured directory has 5,070 listings, plus two retained histories. The baseline contained 43,935 saved reports. Some refreshes need source review; their saved histories remain. Missing information never means a clean inspection.",
+      "providers": {
+        "available": 5070,
+        "total": 5070,
+        "additionalSaved": 2,
+        "directoryAsOf": "2026-12-18T02:39:01.515404+00:00",
+        "observedAt": "2026-12-28T02:14:42.031765+00:00",
+        "scope": "North Carolina public provider directory.",
+        "remaining": 0
+      },
       "tracks": [
         {
           "key": "records",
@@ -1753,6 +1837,7 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "providers": null,
       "tracks": [
         {
           "key": "records",
@@ -1801,6 +1886,7 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "providers": null,
       "tracks": [
         {
           "key": "records",
@@ -1849,6 +1935,7 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "providers": null,
       "tracks": [
         {
           "key": "records",
@@ -1897,6 +1984,7 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "providers": null,
       "tracks": [
         {
           "key": "records",
@@ -1945,6 +2033,7 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "providers": null,
       "tracks": [
         {
           "key": "records",
@@ -1993,6 +2082,7 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "providers": null,
       "tracks": [
         {
           "key": "records",
@@ -2041,6 +2131,7 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "providers": null,
       "tracks": [
         {
           "key": "records",
@@ -2089,6 +2180,7 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "providers": null,
       "tracks": [
         {
           "key": "records",
@@ -2137,6 +2229,7 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "providers": null,
       "tracks": [
         {
           "key": "records",
@@ -2185,6 +2278,7 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "providers": null,
       "tracks": [
         {
           "key": "records",
@@ -2233,6 +2327,7 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "providers": null,
       "tracks": [
         {
           "key": "records",
@@ -2281,6 +2376,7 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "providers": null,
       "tracks": [
         {
           "key": "records",
@@ -2329,6 +2425,7 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "providers": null,
       "tracks": [
         {
           "key": "records",
@@ -2377,6 +2474,7 @@
       "completed": 0,
       "scope": "Not available in Carelight yet.",
       "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "providers": null,
       "tracks": [
         {
           "key": "records",
@@ -2425,6 +2523,7 @@
       "completed": 0,
       "scope": "New York is reserved for last.",
       "note": "Earlier NYC preview and partial rest-of-state work are saved. Statewide completion is not claimed.",
+      "providers": null,
       "tracks": [
         {
           "key": "records",
@@ -2471,6 +2570,6 @@
       "verifiedMilestones": []
     }
   ],
-  "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "e240d899d10b8f49876492346beca4567e8a07b1ef66b94246724a60f684213f"
+  "rendererRevision": "4df92b53e9d0af67f74e31c36a8fd2fb4e8870f5c304fda183e6df6533f0cc83",
+  "revision": "8d9de63ad769cb8a47ee01d44665fe5bf8e292a908ff7cc3da354be14ffd32d2"
 }
