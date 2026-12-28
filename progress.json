@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T12:09:24.581781+00:00",
+  "updatedAt": "2026-12-28T12:34:14.167044+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [],
@@ -36,7 +36,7 @@
         "total": 4077,
         "additionalSaved": 0,
         "directoryAsOf": "2026-12-28T09:37:18Z",
-        "observedAt": "2026-12-28T12:09:24.581781+00:00",
+        "observedAt": "2026-12-28T12:34:14.167044+00:00",
         "scope": "Licensed centers and family child care learning homes.",
         "remaining": 3812
       },
@@ -52,15 +52,15 @@
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "The compatible metadata fix and recovered-history public/private handoff passed. Previous provider responses and authentication behavior are preserved.",
+          "detail": "The latest 16-provider refresh passed public and parent-service checks. The recovered history is now included in the worker registry; earlier records are preserved.",
           "nextAction": "Keep source-version and monitoring-index handoffs aligned as coverage grows; full-state capacity remains open."
         },
         {
           "key": "freshness",
           "label": "Daily checks",
           "status": "working",
-          "detail": "A real 16-provider due-source cycle is running. Its result has not been accepted yet; this does not enable statewide automatic monitoring or Georgia phone alerts.",
-          "nextAction": "Review this cycle’s actual terminal and finish its publication/release acknowledgment before expanding the initial registry."
+          "detail": "The latest due group passed for all 16 selected providers, including saved-report, publication and release checks. Statewide automatic monitoring and Georgia phone alerts remain unfinished.",
+          "nextAction": "Continue coverage while preserving accepted checks and completing the remaining monitoring rollout."
         },
         {
           "key": "iphone",
@@ -77,7 +77,7 @@
           "nextAction": "Keep this preview available while finishing full-state launch gates. Public App Store review is unchanged."
         }
       ],
-      "workingOn": "A genuinely due group of 16 providers is being checked. We’re also consolidating verified coverage handoffs and keeping unresolved source mismatches separate.",
+      "workingOn": "Collecting the next 16 previously unattempted providers. The previous refresh and registry handoff passed; complete coverage groups will be consolidated for publication.",
       "partialMilestones": [
         1,
         2,
@@ -2571,5 +2571,5 @@
     }
   ],
   "rendererRevision": "4df92b53e9d0af67f74e31c36a8fd2fb4e8870f5c304fda183e6df6533f0cc83",
-  "revision": "2f67a8c72d65fc3a711a3d75c411c8890a7f7735295c671d66b6cfac4ec4218b"
+  "revision": "c7d4de56c2d86f21b340b3326f8d4e29b6c131a039f357be4472852a7b4dab43"
 }
