@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T21:24:00.943200+00:00",
+  "updatedAt": "2026-12-28T21:27:41.462913+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [],
@@ -10,7 +10,7 @@
     "verifiedAt": "2026-12-28T19:43:21.498352+00:00",
     "note": "Updates to Virginia reports can now explain what changed, with saved before-and-after text when available. Older alerts explain when a comparison is unavailable. Georgia coverage is still growing."
   },
-  "latestUpdate": "Build 94 is available in TestFlight. Georgia’s latest 16-provider refresh passed end to end, and collection for 16 new centers is underway. The verified preview remains 291 of 4,077 providers and 2,147 reports.",
+  "latestUpdate": "Build 94 is available. Georgia’s 16-provider refresh passed end to end. The next collection group is paused for verification of two attempted visits; the confirmed preview remains 291 of 4,077 providers and 2,147 reports.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -45,8 +45,8 @@
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "Collecting records for the next 16 previously unattempted centers. Five separate histories remain held for source-verification issues.",
-          "nextAction": "Review this collection group, then publish only fully verified histories."
+          "detail": "The next 16-center group paused safely at its first center: nine reports are saved, and two attempted visits need source verification. Confirmed app records remain available.",
+          "nextAction": "Verify the attempted-visit evidence without downloading the saved reports again, then continue untouched centers."
         },
         {
           "key": "api",
@@ -77,7 +77,7 @@
           "nextAction": "Keep this preview available while finishing full-state launch gates. Public App Store review is unchanged."
         }
       ],
-      "workingOn": "The verified 16-provider refresh is complete. Records for 16 new centers are being collected next; they will appear after verification.",
+      "workingOn": "Checking two attempted-visit entries for the first center in the next group. Its nine downloaded reports are saved; the other 15 centers are untouched.",
       "partialMilestones": [
         1,
         2,
@@ -2571,5 +2571,5 @@
     }
   ],
   "rendererRevision": "4df92b53e9d0af67f74e31c36a8fd2fb4e8870f5c304fda183e6df6533f0cc83",
-  "revision": "d88a2d9d3a8b8b949deb56efebab47113f2ed4088f08ce78a3175e4545892a81"
+  "revision": "716eb43fdf76992e6e1ecde04d5230f77a9b8f59f2900c08e77fd24ab355c574"
 }
