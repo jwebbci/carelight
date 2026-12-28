@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T15:15:09.356334+00:00",
+  "updatedAt": "2026-12-28T16:22:33.305989+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [],
@@ -10,7 +10,7 @@
     "verifiedAt": "2026-12-27T18:47:44.275518+00:00",
     "note": "Saved-earlier Georgia reports stay readable with clear context and original dates. Georgia remains a limited preview; automatic checks and phone alerts are unfinished."
   },
-  "latestUpdate": "Georgia now has 280 of 4,077 providers available, with 2,066 reports. Six repaired histories are live, and collection continues. Full-state monitoring is still unfinished.",
+  "latestUpdate": "Georgia now has 281 of 4,077 providers available, with 2,078 reports. Seven more histories have been captured and are being checked before publication. Full-state monitoring is still unfinished.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -29,38 +29,38 @@
       "name": "Georgia",
       "status": "active",
       "completed": 1,
-      "scope": "Limited Georgia preview in TestFlight 92: 280 providers and 2,066 reports. Statewide coverage and automatic monitoring are unfinished.",
+      "scope": "Limited Georgia preview in TestFlight 92: 281 providers and 2,078 reports. Statewide coverage and automatic monitoring are unfinished.",
       "note": "Open Explore Georgia records in Discover. Follows and the Georgia inbox are preview features; automatic checks and phone alerts are not available for Georgia yet.",
       "providers": {
-        "available": 280,
+        "available": 281,
         "total": 4077,
         "additionalSaved": 0,
         "directoryAsOf": "2026-12-28T09:37:18Z",
-        "observedAt": "2026-12-28T14:16:48.639390+00:00",
+        "observedAt": "2026-12-28T16:22:33.305989+00:00",
         "scope": "Licensed centers and family child care learning homes.",
-        "remaining": 3797
+        "remaining": 3796
       },
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "Six repaired provider histories and 45 reports are now live. All seven held histories were recovered; one is saved for the next verified update.",
+          "detail": "All seven previously repaired histories are now live. Seven additional histories containing 51 reports have been captured; they are not yet available in the app.",
           "nextAction": "Keep source checks and verified collection moving, then publish the next accepted histories."
         },
         {
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "All six additions passed quiet account handoff, replay and independent live search/opening checks. Existing records and original report dates are preserved.",
+          "detail": "The latest history passed quiet account handoff, replay and independent live search/opening checks. Original report dates are preserved.",
           "nextAction": "Continue verified updates and the remaining full-state capacity work."
         },
         {
           "key": "freshness",
           "label": "Daily checks",
           "status": "working",
-          "detail": "All 16 histories were captured and packaged. The live update is running; automatic statewide monitoring is still unfinished.",
-          "nextAction": "Verify the live update, then continue the next accepted collection group."
+          "detail": "The reviewed 16-provider update completed through the app and source index. This does not yet establish unattended statewide monitoring.",
+          "nextAction": "Continue measured groups and resolve retained source holds."
         },
         {
           "key": "iphone",
@@ -77,7 +77,7 @@
           "nextAction": "Keep this preview available while finishing full-state launch gates. Public App Store review is unchanged."
         }
       ],
-      "workingOn": "The full 16-provider check downloaded and verified 174 reports. Its saved results are now moving through the live app update checks.",
+      "workingOn": "Publishing verified captured histories while checking an unusual page layout and a separate license mismatch. Six untouched providers are in the next source run.",
       "partialMilestones": [
         1,
         2,
@@ -2571,5 +2571,5 @@
     }
   ],
   "rendererRevision": "4df92b53e9d0af67f74e31c36a8fd2fb4e8870f5c304fda183e6df6533f0cc83",
-  "revision": "aa86fc5fcdea5e2fb4ae595af2175cfc2015806f747b0eb2b25736b377666099"
+  "revision": "26625f2e3c0d9aa7f5da90917baf680d1e33be9aab79919bb9412cd3dbd5ad17"
 }
