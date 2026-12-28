@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T20:54:08.911579+00:00",
+  "updatedAt": "2026-12-28T21:24:00.943200+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [],
@@ -10,7 +10,7 @@
     "verifiedAt": "2026-12-28T19:43:21.498352+00:00",
     "note": "Updates to Virginia reports can now explain what changed, with saved before-and-after text when available. Older alerts explain when a comparison is unavailable. Georgia coverage is still growing."
   },
-  "latestUpdate": "Build 94 is available in TestFlight with clearer explanations of changed Virginia report details. Georgia remains at 291 of 4,077 providers and 2,147 reports; verified records can continue appearing without another download.",
+  "latestUpdate": "Build 94 is available in TestFlight. Georgia’s latest 16-provider refresh passed end to end, and collection for 16 new centers is underway. The verified preview remains 291 of 4,077 providers and 2,147 reports.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -36,7 +36,7 @@
         "total": 4077,
         "additionalSaved": 0,
         "directoryAsOf": "2026-12-28T09:37:18Z",
-        "observedAt": "2026-12-28T18:35:41.563566+00:00",
+        "observedAt": "2026-12-28T21:24:00.943200+00:00",
         "scope": "Licensed centers and family child care learning homes.",
         "remaining": 3786
       },
@@ -45,22 +45,22 @@
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "Ten histories and 69 reports from the latest selected group are live. Five histories remain held for distinct source-verification issues.",
-          "nextAction": "Keep source checks and verified collection moving, then publish the next accepted histories."
+          "detail": "Collecting records for the next 16 previously unattempted centers. Five separate histories remain held for source-verification issues.",
+          "nextAction": "Review this collection group, then publish only fully verified histories."
         },
         {
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "The recovered eight-report history passed unchanged-schema compatibility, quiet handoff, exact replay and independent live search/count/opening checks.",
+          "detail": "The latest 16-provider update passed live record/report checks and the privacy-separated handoff. All 291 confirmed providers remain available.",
           "nextAction": "Continue verified updates and the remaining full-state capacity work."
         },
         {
           "key": "freshness",
           "label": "Daily checks",
           "status": "working",
-          "detail": "The previous reviewed group completed through the app. A cache-access blocker in the next check is now fixed, and that same original 16-provider group is running.",
-          "nextAction": "Review this group’s source results, then pass verified changes through the app and source index. Unattended statewide monitoring is still unfinished."
+          "detail": "The latest 16-provider refresh passed from official source records through the live app, private completion and source index. Unattended statewide monitoring remains unfinished.",
+          "nextAction": "Continue verified refreshes and expansion while preserving held-source errors and daily-check safeguards."
         },
         {
           "key": "iphone",
@@ -77,7 +77,7 @@
           "nextAction": "Keep this preview available while finishing full-state launch gates. Public App Store review is unchanged."
         }
       ],
-      "workingOn": "The update-connection configuration blocker is fixed. The next 16-provider check is running; confirmed records remain available while its results are verified.",
+      "workingOn": "The verified 16-provider refresh is complete. Records for 16 new centers are being collected next; they will appear after verification.",
       "partialMilestones": [
         1,
         2,
@@ -2571,5 +2571,5 @@
     }
   ],
   "rendererRevision": "4df92b53e9d0af67f74e31c36a8fd2fb4e8870f5c304fda183e6df6533f0cc83",
-  "revision": "622ea8a82aeb24c70b9eb3983c6ade855a34b29520a8410decccd0b01cabacc2"
+  "revision": "d88a2d9d3a8b8b949deb56efebab47113f2ed4088f08ce78a3175e4545892a81"
 }
