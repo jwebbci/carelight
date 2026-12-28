@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T00:42:31.208035+00:00",
+  "updatedAt": "2026-12-28T01:09:03.314711+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [],
@@ -67,7 +67,7 @@
           "nextAction": "Keep this preview available while finishing full-state launch gates. Public App Store review is unchanged."
         }
       ],
-      "workingOn": "Supporting several attempted visits in the same history.",
+      "workingOn": "The five-visit report-availability check now passes on the collection server. Next is a fresh full-history check and the remaining automatic-update workflow; the TestFlight preview is still limited.",
       "partialMilestones": [
         1,
         2,
@@ -2472,5 +2472,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "a80acc3d5253d5e1bed0f909a46cf922586e425e1d603a17d738dead0750799a"
+  "revision": "8fc7c97634c19dea6482cf51602dc1f7952b78e3b4df83006d2918c1eb63d9a0"
 }
