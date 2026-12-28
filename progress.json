@@ -10,7 +10,7 @@
     "verifiedAt": "2026-12-27T18:47:44.275518+00:00",
     "note": "Saved-earlier Georgia reports stay readable with clear context and original dates. Georgia remains a limited preview; automatic checks and phone alerts are unfinished."
   },
-  "latestUpdate": "Georgia has 252 available provider histories and 1,860 reports. The latest official directory lists 4,077 providers, leaving 3,825 to add. Eligible histories are being checked; mismatched-license reports stay held.",
+  "latestUpdate": "Three more Georgia histories are available: 255 providers and 1,882 reports, with 3,822 of the 4,077 directory providers remaining. New records passed search and report-opening checks; statewide monitoring and phone alerts are unfinished.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -29,16 +29,16 @@
       "name": "Georgia",
       "status": "active",
       "completed": 1,
-      "scope": "Limited Georgia preview in TestFlight 92: 252 providers and 1,860 reports. Statewide coverage and automatic monitoring are unfinished.",
+      "scope": "Limited Georgia preview in TestFlight 92: 255 providers and 1,882 reports. Statewide coverage and automatic monitoring are unfinished.",
       "note": "Open Explore Georgia records in Discover. Follows and the Georgia inbox are preview features; automatic checks and phone alerts are not available for Georgia yet.",
       "providers": {
-        "available": 252,
+        "available": 255,
         "total": 4077,
         "additionalSaved": 0,
         "directoryAsOf": "2026-12-28T09:37:18Z",
-        "observedAt": "2026-12-28T09:42:04.847095+00:00",
+        "observedAt": "2026-12-28T09:56:44.117048+00:00",
         "scope": "Licensed centers and family child care learning homes.",
-        "remaining": 3825
+        "remaining": 3822
       },
       "tracks": [
         {
@@ -77,7 +77,7 @@
           "nextAction": "Keep this preview available while finishing full-state launch gates. Public App Store review is unchanged."
         }
       ],
-      "workingOn": "Collecting the eight untouched histories after fresh directory checks; mismatched-license reports remain held.",
+      "workingOn": "Finishing the current collection batch, adding verified histories to monitoring and reviewing held reports.",
       "partialMilestones": [
         1,
         2,
@@ -2571,5 +2571,5 @@
     }
   ],
   "rendererRevision": "4df92b53e9d0af67f74e31c36a8fd2fb4e8870f5c304fda183e6df6533f0cc83",
-  "revision": "ce84c941138b0faa23f160f35ea8640fe33ca0bf38d99ab4d50dc3d155a81780"
+  "revision": "44cf4460c5b60e891f6acac39ec59e2f240c0d820d7280a7764fe762d2959481"
 }
