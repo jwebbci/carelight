@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T23:15:27.144621+00:00",
+  "updatedAt": "2026-12-28T00:42:31.208035+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [],
@@ -10,7 +10,7 @@
     "verifiedAt": "2026-12-27T18:47:44.275518+00:00",
     "note": "Saved-earlier Georgia reports stay readable with clear context and original dates. Georgia remains a limited preview; automatic checks and phone alerts are unfinished."
   },
-  "latestUpdate": "The licensed-home launcher fix is live, and the first home capture passed. We’re finishing attempted-visit handling while keeping verified reports available. Georgia remains a limited preview.",
+  "latestUpdate": "Georgia: 13 refreshed histories are live, with one additional report. Work continues on histories containing several attempted visits.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -28,29 +28,29 @@
       "name": "Georgia",
       "status": "active",
       "completed": 1,
-      "scope": "Limited Georgia preview in TestFlight 92: 248 providers and 1,825 reports. Statewide coverage and automatic monitoring are unfinished.",
+      "scope": "Limited Georgia preview in TestFlight 92: 248 providers and 1,826 reports. Statewide coverage and automatic monitoring are unfinished.",
       "note": "Open Explore Georgia records in Discover. Follows and the Georgia inbox are preview features; automatic checks and phone alerts are not available for Georgia yet.",
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "248 verified histories are published. Unpublished outcomes stay unknown, with original reports available.",
+          "detail": "248 verified provider histories and 1,826 saved reports are available in the limited preview.",
           "nextAction": "Finish the automatic checking path, then expand verified histories from the official directory without hiding unavailable records."
         },
         {
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "The latest verified home history is live and passed its app-route checks. The limited preview remains 248 providers and 1,825 reports.",
-          "nextAction": "Keep the verified saved reports available while finishing the automatic checking path."
+          "detail": "13 refreshed histories passed the live app checks, including one additional report. Their handoff is complete.",
+          "nextAction": "Keep saved reports available while completing the remaining automatic-checking path."
         },
         {
           "key": "freshness",
           "label": "Daily checks",
           "status": "working",
-          "detail": "The home-visit fix is deployed and its checks passed. The stopped batch is closed; the next 16-provider check has started.",
-          "nextAction": "Review this batch and publish only verified results, preserving any unresolved records."
+          "detail": "The batch safely finished 13 histories and held one home with five attempted visits. Two entries were not attempted.",
+          "nextAction": "Verify each attempted entry without showing old observations as newly checked."
         },
         {
           "key": "iphone",
@@ -67,7 +67,7 @@
           "nextAction": "Keep this preview available while finishing full-state launch gates. Public App Store review is unchanged."
         }
       ],
-      "workingOn": "Checking the next 16 eligible provider histories.",
+      "workingOn": "Supporting several attempted visits in the same history.",
       "partialMilestones": [
         1,
         2,
@@ -2472,5 +2472,5 @@
     }
   ],
   "rendererRevision": "f7a484e3f89d53eaf26408d62c9adfce5c43d86530d019e4c7b431d1639c2e4a",
-  "revision": "7d9e82d3b840fa7050be8d04f86ec00c82cc0290012f905840d07dce92fb3fc0"
+  "revision": "a80acc3d5253d5e1bed0f909a46cf922586e425e1d603a17d738dead0750799a"
 }
