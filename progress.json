@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T05:46:19.047835+00:00",
+  "updatedAt": "2026-12-28T08:09:13.612552+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [],
@@ -10,7 +10,7 @@
     "verifiedAt": "2026-12-27T18:47:44.275518+00:00",
     "note": "Saved-earlier Georgia reports stay readable with clear context and original dates. Georgia remains a limited preview; automatic checks and phone alerts are unfinished."
   },
-  "latestUpdate": "Georgia’s normal update passed. Its fresh recovery copy is being verified off-server before broader coverage and monitoring. 248 of 4,078 providers are available; 3,830 remain.",
+  "latestUpdate": "Georgia’s normal update and fresh recovery backup passed. Server space is restored. Two saved report layouts are being checked before more histories are added. 248 of 4,078 providers are available; 3,830 remain.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -46,21 +46,21 @@
           "label": "Source records",
           "status": "working",
           "detail": "248 verified provider histories and 1,826 saved reports are available in the limited preview.",
-          "nextAction": "Continue collecting verified histories after the recovery copy is accepted; keep unavailable records and source gaps clear."
+          "nextAction": "Verify two saved report layouts without guessing missing details, then continue the untouched providers."
         },
         {
           "key": "api",
           "label": "App connection",
           "status": "working",
           "detail": "Published totals independently match: 248 providers and 1,826 reports. The normal 16-provider source-to-app handoff also passed.",
-          "nextAction": "Preserve the accepted handoff while finishing recovery, capacity and broader coverage."
+          "nextAction": "Preserve the accepted handoff while finishing capacity and broader coverage."
         },
         {
           "key": "freshness",
           "label": "Daily checks",
           "status": "working",
-          "detail": "A normal check passed for 16 providers and 103 reports. Fresh recovery verification is running off-server; statewide daily coverage is unfinished.",
-          "nextAction": "Finish recovery verification and restore primary storage reserve, then continue remaining coverage and monitoring gates."
+          "detail": "The normal 16-provider update and fresh recovery backup passed. Server storage reserve is restored; statewide daily coverage remains unfinished.",
+          "nextAction": "Continue verified coverage and the remaining monitoring rollout, keeping source failures visible."
         },
         {
           "key": "iphone",
@@ -77,7 +77,7 @@
           "nextAction": "Keep this preview available while finishing full-state launch gates. Public App Store review is unchanged."
         }
       ],
-      "workingOn": "The daily update passed. A fresh recovery copy is being verified off-server before broader coverage and monitoring.",
+      "workingOn": "Adding support for two saved report layouts, then continuing the remaining histories. Fresh backup verified and server space restored.",
       "partialMilestones": [
         1,
         2,
@@ -2571,5 +2571,5 @@
     }
   ],
   "rendererRevision": "4df92b53e9d0af67f74e31c36a8fd2fb4e8870f5c304fda183e6df6533f0cc83",
-  "revision": "53994928f64dc7c858917973e2e989a9f49a3dcecea5f8214ddb873b0b914e8a"
+  "revision": "786e915f459cf8a12423a747b00c75b34bc879eef11865c67cbc3ba7c6043e25"
 }
