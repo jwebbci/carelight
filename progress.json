@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T12:34:14.167044+00:00",
+  "updatedAt": "2026-12-28T13:22:13.977449+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [],
@@ -10,7 +10,7 @@
     "verifiedAt": "2026-12-27T18:47:44.275518+00:00",
     "note": "Saved-earlier Georgia reports stay readable with clear context and original dates. Georgia remains a limited preview; automatic checks and phone alerts are unfinished."
   },
-  "latestUpdate": "One more Georgia provider is ready, with 12 reports recovered from the original records. You can now explore 265 of 4,077 directory providers, with 3,812 remaining. Broader coverage, automatic checks and Georgia phone alerts are still unfinished.",
+  "latestUpdate": "Nine more Georgia providers are available: 274 of 4,077, with 2,021 reports. We’re repairing the held records together before continuing collection. Full-state monitoring is still unfinished.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -29,31 +29,31 @@
       "name": "Georgia",
       "status": "active",
       "completed": 1,
-      "scope": "Limited Georgia preview in TestFlight 92: 265 providers and 1,950 reports. Statewide coverage and automatic monitoring are unfinished.",
+      "scope": "Limited Georgia preview in TestFlight 92: 274 providers and 2,021 reports. Statewide coverage and automatic monitoring are unfinished.",
       "note": "Open Explore Georgia records in Discover. Follows and the Georgia inbox are preview features; automatic checks and phone alerts are not available for Georgia yet.",
       "providers": {
-        "available": 265,
+        "available": 274,
         "total": 4077,
         "additionalSaved": 0,
         "directoryAsOf": "2026-12-28T09:37:18Z",
-        "observedAt": "2026-12-28T12:34:14.167044+00:00",
+        "observedAt": "2026-12-28T13:22:13.977449+00:00",
         "scope": "Licensed centers and family child care learning homes.",
-        "remaining": 3812
+        "remaining": 3803
       },
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "265 provider histories and 1,950 reports are available. The recovered 12-report history passed original-source, full-history and live opening checks.",
-          "nextAction": "Continue complete-history coverage and the identified format fixes; consolidate passing groups without admitting unresolved reports."
+          "detail": "Nine more provider histories and 70 reports passed original-source, archive and live opening checks. 274 histories and 2,021 reports are available.",
+          "nextAction": "Repair the seven held histories together, then keep collecting consecutive full groups without stopping at progress updates."
         },
         {
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "The latest 16-provider refresh passed public and parent-service checks. The recovered history is now included in the worker registry; earlier records are preserved.",
-          "nextAction": "Keep source-version and monitoring-index handoffs aligned as coverage grows; full-state capacity remains open."
+          "detail": "All nine additions passed quiet parent-service handoff, replay and independent live search/opening checks. Previous provider responses and original timestamps are preserved.",
+          "nextAction": "Continue verified coverage and the remaining full-state capacity checks."
         },
         {
           "key": "freshness",
@@ -77,7 +77,7 @@
           "nextAction": "Keep this preview available while finishing full-state launch gates. Public App Store review is unchanged."
         }
       ],
-      "workingOn": "Collecting the next 16 previously unattempted providers. The previous refresh and registry handoff passed; complete coverage groups will be consolidated for publication.",
+      "workingOn": "Working through seven held histories together from saved reports, then continuing collection. Nine new histories are already live; progress updates do not pause the work.",
       "partialMilestones": [
         1,
         2,
@@ -2571,5 +2571,5 @@
     }
   ],
   "rendererRevision": "4df92b53e9d0af67f74e31c36a8fd2fb4e8870f5c304fda183e6df6533f0cc83",
-  "revision": "c7d4de56c2d86f21b340b3326f8d4e29b6c131a039f357be4472852a7b4dab43"
+  "revision": "ef2f0e6ee05e17467e4cae498acdec76d2d3c5d0a4c9ebc7d011c444ea599d51"
 }
