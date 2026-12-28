@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T05:18:56.187135+00:00",
+  "updatedAt": "2026-12-28T05:46:19.047835+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [],
@@ -10,7 +10,7 @@
     "verifiedAt": "2026-12-27T18:47:44.275518+00:00",
     "note": "Saved-earlier Georgia reports stay readable with clear context and original dates. Georgia remains a limited preview; automatic checks and phone alerts are unfinished."
   },
-  "latestUpdate": "Georgia’s latest completed histories are published. We’re testing a fix for longer histories before expanding automatic checks. Coverage remains 248 of 4,078 providers.",
+  "latestUpdate": "Georgia’s longer-history update is published and independently verified. A normal 16-provider check is underway. Coverage remains 248 of 4,078 providers.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -52,15 +52,15 @@
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "The latest 13 completed provider histories passed the app report routes and matching saved-state checks. An incomplete provider kept its saved reports and a checking warning.",
-          "nextAction": "Finish the fresh longer-history check and its normal source-to-app handoff."
+          "detail": "The longer history is published with all 21 reports and its attempted visit. Matching app data and saved-state checks passed.",
+          "nextAction": "Finish the normal automatic-check batch without manual recovery."
         },
         {
           "key": "freshness",
           "label": "Daily checks",
           "status": "working",
-          "detail": "The longer-history collector fix passed focused checks on both computers and is now being checked against the official source.",
-          "nextAction": "Verify the complete report table, saved originals and app handoff before enabling automatic monitoring."
+          "detail": "Longer histories now continue across report windows. A normal 16-provider batch is running with the corrected app handoff.",
+          "nextAction": "Verify the complete source-to-app batch, then finish monitoring, recovery and capacity work."
         },
         {
           "key": "iphone",
@@ -77,7 +77,7 @@
           "nextAction": "Keep this preview available while finishing full-state launch gates. Public App Store review is unchanged."
         }
       ],
-      "workingOn": "A fresh longer-history check is running with the updated collector. Completed histories are published, and incomplete checks keep their saved reports and a clear warning.",
+      "workingOn": "The longer-history update is published. A normal 16-provider batch is checking the corrected automatic handoff before coverage expands.",
       "partialMilestones": [
         1,
         2,
@@ -2571,5 +2571,5 @@
     }
   ],
   "rendererRevision": "4df92b53e9d0af67f74e31c36a8fd2fb4e8870f5c304fda183e6df6533f0cc83",
-  "revision": "3b5e9f1f9bc7fbaf9ea4a8d26e56421fa453034ec4ffa9091e4c8138bee237b7"
+  "revision": "8d8fa6f74c2ce93dfbf648056526675c92eede1703fe1c0c798c42a5ee897940"
 }
