@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-29T17:48:05.251883+00:00",
+  "updatedAt": "2026-12-29T22:06:08.383852+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [],
   "lastState": "NY",
   "latestBeta": {
     "version": "1.2.0",
-    "build": 96,
-    "verifiedAt": "2026-12-29T17:48:05.251883+00:00",
-    "note": "Read this for me keeps later source context and asks neutral follow-up questions. Summary tools are unlocked in this internal beta, with no purchase needed. Existing state coverage is unchanged."
+    "build": 98,
+    "verifiedAt": "2026-12-29T21:57:44.755839+00:00",
+    "note": "A clearer, easier-to-read invitation to optional Carelight Plus. The basic app remains free. The monthly Plus option is being tested through TestFlight; it is not a live paid release."
   },
-  "latestUpdate": "Build96 is available in TestFlight with summary clarity fixes. Existing state coverage is unchanged; Georgia remains a growing records preview.",
+  "latestUpdate": "Build98 is available in TestFlight with a clearer Plus invitation. Basic records remain free, existing state coverage is unchanged, and growing Georgia records remain a preview.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -2571,5 +2571,5 @@
     }
   ],
   "rendererRevision": "4df92b53e9d0af67f74e31c36a8fd2fb4e8870f5c304fda183e6df6533f0cc83",
-  "revision": "8835a10156afd021ea9030c45f1f22568685b25ba604da0062e825c28ab66390"
+  "revision": "ebe25ad289cd5da85c8520565bf9c68184e45b1380f59dbbe9510ae26cc768d1"
 }
