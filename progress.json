@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T04:21:52.569040+00:00",
+  "updatedAt": "2026-12-29T05:02:38.687216+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [],
@@ -10,7 +10,7 @@
     "verifiedAt": "2026-12-28T19:43:21.498352+00:00",
     "note": "Updates to Virginia reports can now explain what changed, with saved before-and-after text when available. Older alerts explain when a comparison is unavailable. Georgia coverage is still growing."
   },
-  "latestUpdate": "Georgia now has 321 available providers and 2,350 saved reports. Three more verified histories are live.",
+  "latestUpdate": "Georgia now has 323 verified provider histories and 2,365 saved reports. Coverage is still expanding.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -29,30 +29,30 @@
       "name": "Georgia",
       "status": "active",
       "completed": 1,
-      "scope": "Limited Georgia preview in TestFlight 94: 321 providers and 2,350 saved reports. Statewide coverage and automatic monitoring are unfinished.",
+      "scope": "Limited Georgia preview in TestFlight 94: 323 providers and 2,365 saved reports. Statewide coverage and automatic monitoring are unfinished.",
       "note": "Open Explore Georgia records in Discover. Follows and the Georgia inbox are preview features; automatic checks and phone alerts are not available for Georgia yet.",
       "providers": {
-        "available": 321,
+        "available": 323,
         "total": 4077,
         "additionalSaved": 0,
         "directoryAsOf": "2026-12-28T09:37:18Z",
-        "observedAt": "2026-12-29T04:21:52.569040+00:00",
+        "observedAt": "2026-12-29T05:02:38.687216+00:00",
         "scope": "Licensed centers and family child care learning homes.",
-        "remaining": 3756
+        "remaining": 3754
       },
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "This group has added 14 verified histories. Two other histories remain held for missing-page or provider-identity verification; their originals are preserved.",
+          "detail": "Sixteen additional verified histories are now live. Two older histories remain held for missing-page or provider-identity verification; originals are preserved.",
           "nextAction": "Continue with eligible records and keep unverifiable source reports clearly separate."
         },
         {
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "Independent live checks confirm 321 providers and 2,350 saved reports. All previously available records remain.",
+          "detail": "Independent live checks confirm 323 providers and 2,365 saved reports. All previously available records remain.",
           "nextAction": "Keep published histories available while growing verified coverage."
         },
         {
@@ -77,7 +77,7 @@
           "nextAction": "Keep this preview available while finishing full-state launch gates. Public App Store review is unchanged."
         }
       ],
-      "workingOn": "Three more verified histories are live. Continuing Georgia while preserving the two histories that still need source verification.",
+      "workingOn": "Two more verified histories are live. Continuing Georgia with source limits and unverifiable records clearly separated.",
       "partialMilestones": [
         1,
         2,
@@ -2571,5 +2571,5 @@
     }
   ],
   "rendererRevision": "4df92b53e9d0af67f74e31c36a8fd2fb4e8870f5c304fda183e6df6533f0cc83",
-  "revision": "371fb48865e436ea8af8ffcdbbee26c8b45f53d22a265370808d8df7b2aa64a3"
+  "revision": "b5ded5346d3f388bf49b0bce0719481228666b06c7dea86cd97bb72663d30fc7"
 }
