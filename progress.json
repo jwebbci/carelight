@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T02:36:01.483207+00:00",
+  "updatedAt": "2026-12-29T03:20:18.562492+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [],
@@ -10,7 +10,7 @@
     "verifiedAt": "2026-12-28T19:43:21.498352+00:00",
     "note": "Updates to Virginia reports can now explain what changed, with saved before-and-after text when available. Older alerts explain when a comparison is unavailable. Georgia coverage is still growing."
   },
-  "latestUpdate": "Georgia’s latest refresh is live: 307 providers and 2,276 saved reports. The next 16-provider collection is underway.",
+  "latestUpdate": "Georgia now has 318 available providers and 2,328 saved reports. Eleven newly verified histories are live.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -29,31 +29,31 @@
       "name": "Georgia",
       "status": "active",
       "completed": 1,
-      "scope": "Limited Georgia preview in TestFlight 94: 307 providers and 2,276 saved reports. Statewide coverage and automatic monitoring are unfinished.",
+      "scope": "Limited Georgia preview in TestFlight 94: 318 providers and 2,328 saved reports. Statewide coverage and automatic monitoring are unfinished.",
       "note": "Open Explore Georgia records in Discover. Follows and the Georgia inbox are preview features; automatic checks and phone alerts are not available for Georgia yet.",
       "providers": {
-        "available": 307,
+        "available": 318,
         "total": 4077,
         "additionalSaved": 0,
         "directoryAsOf": "2026-12-28T09:37:18Z",
-        "observedAt": "2026-12-29T02:36:01.483207+00:00",
+        "observedAt": "2026-12-29T03:20:18.562492+00:00",
         "scope": "Licensed centers and family child care learning homes.",
-        "remaining": 3770
+        "remaining": 3759
       },
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "The latest refresh’s 107 fetched reports are verified, with two earlier document copies preserved at their original saved dates. That complete update is now live.",
-          "nextAction": "Review the next 16-provider collection result, then verify complete histories before publishing additions."
+          "detail": "The latest group added 11 verified histories and 52 reports. Five other histories are held for PDF verification, with their originals preserved.",
+          "nextAction": "Finish the accepted-history handoff, then review held source formats without treating incomplete reports as complete."
         },
         {
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "Independent live checks confirm 307 providers and 2,276 saved reports. Both preserved earlier copies open through the saved-report routes.",
-          "nextAction": "Publish only verified additions from the current collection; keep the existing app available."
+          "detail": "Independent live checks confirm 318 providers and 2,328 saved reports. All previously available records remain.",
+          "nextAction": "Complete quiet saved-history admission and source-index acknowledgment for the 11 additions."
         },
         {
           "key": "freshness",
@@ -77,7 +77,7 @@
           "nextAction": "Keep this preview available while finishing full-state launch gates. Public App Store review is unchanged."
         }
       ],
-      "workingOn": "The latest 16-provider refresh is live, with two earlier report copies preserved. Collecting the next 16 unattempted providers on the worker.",
+      "workingOn": "Eleven verified provider histories are now live. Completing their saved-history handoff; five histories remain held for PDF verification.",
       "partialMilestones": [
         1,
         2,
@@ -2571,5 +2571,5 @@
     }
   ],
   "rendererRevision": "4df92b53e9d0af67f74e31c36a8fd2fb4e8870f5c304fda183e6df6533f0cc83",
-  "revision": "18bf3ce8298b899514ec970fa3794ac32553eac7c8b2fbaf85dc5e1250c7923e"
+  "revision": "42a236364b21fe9968dd6f5deb1e54178125aaf2bf1b7ba5ddab6b3f8b49ef49"
 }
