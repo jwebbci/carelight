@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T23:57:44.097715+00:00",
+  "updatedAt": "2026-12-29T00:19:04.309723+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [],
@@ -10,7 +10,7 @@
     "verifiedAt": "2026-12-28T19:43:21.498352+00:00",
     "note": "Updates to Virginia reports can now explain what changed, with saved before-and-after text when available. Older alerts explain when a comparison is unavailable. Georgia coverage is still growing."
   },
-  "latestUpdate": "Georgia now has 300 of 4,077 directory providers and 2,222 reports in the existing TestFlight preview. A ninth history from the last group is now verified and live. Seven other histories remain held; the next seven eligible providers are being checked. Statewide monitoring and Georgia phone alerts remain unfinished.",
+  "latestUpdate": "Georgia now has 304 of 4,077 directory providers and 2,249 reports in the existing TestFlight preview. All four verified histories from the latest seven-provider group are live; three remain held for source review. Statewide monitoring and Georgia phone alerts remain unfinished.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -29,30 +29,30 @@
       "name": "Georgia",
       "status": "active",
       "completed": 1,
-      "scope": "Limited Georgia preview in TestFlight 94: 300 providers and 2,222 reports. Statewide coverage and automatic monitoring are unfinished.",
+      "scope": "Limited Georgia preview in TestFlight 94: 304 providers and 2,249 reports. Statewide coverage and automatic monitoring are unfinished.",
       "note": "Open Explore Georgia records in Discover. Follows and the Georgia inbox are preview features; automatic checks and phone alerts are not available for Georgia yet.",
       "providers": {
-        "available": 300,
+        "available": 304,
         "total": 4077,
         "additionalSaved": 0,
         "directoryAsOf": "2026-12-28T09:37:18Z",
-        "observedAt": "2026-12-28T23:57:44.097715+00:00",
+        "observedAt": "2026-12-29T00:17:27.077486+00:00",
         "scope": "Licensed centers and family child care learning homes.",
-        "remaining": 3777
+        "remaining": 3773
       },
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "Nine verified histories from the last 16-provider group are now live. Seven remain held for source or identity review. Original records and uncertainty are preserved.",
-          "nextAction": "Review the current finite seven-provider collection, then publish only complete verified histories."
+          "detail": "The latest seven-provider group is fully attempted: four verified histories with 27 reports are now live; three remain held for source review. Original records and uncertainty are preserved.",
+          "nextAction": "Continue the next eligible providers under source checks; preserve held identities and original reports."
         },
         {
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "Independent live checks confirm 300 available providers and 2,222 reports. All nine additions passed public access, quiet follow/update handoffs and cumulative source acknowledgment.",
+          "detail": "Independent live checks confirm 304 available providers and 2,249 reports. All thirteen recent additions passed public access, quiet follow/update handoffs and cumulative source acknowledgment.",
           "nextAction": "Continue verified additions and remaining statewide capacity and monitoring work."
         },
         {
@@ -77,7 +77,7 @@
           "nextAction": "Keep this preview available while finishing full-state launch gates. Public App Store review is unchanged."
         }
       ],
-      "workingOn": "The ninth verified history is live. The tested source update is deployed, and the next seven eligible providers are being checked.",
+      "workingOn": "All four verified histories from the latest group are live. Preparing the next eligible providers while preserving the three held histories.",
       "partialMilestones": [
         1,
         2,
@@ -2571,5 +2571,5 @@
     }
   ],
   "rendererRevision": "4df92b53e9d0af67f74e31c36a8fd2fb4e8870f5c304fda183e6df6533f0cc83",
-  "revision": "16d195bef90b4f62e4f69505f790ab6f8697cbac8b639b5664242b1350cadc49"
+  "revision": "6f6c49a7cf1e3b04292f205d8dc22e86c8e1352ef6ddc4ee471e6ca97bb6be23"
 }
