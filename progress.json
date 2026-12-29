@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T02:09:45.213051+00:00",
+  "updatedAt": "2026-12-29T02:36:01.483207+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [],
@@ -10,7 +10,7 @@
     "verifiedAt": "2026-12-28T19:43:21.498352+00:00",
     "note": "Updates to Virginia reports can now explain what changed, with saved before-and-after text when available. Older alerts explain when a comparison is unavailable. Georgia coverage is still growing."
   },
-  "latestUpdate": "Georgia’s latest 16-provider refresh is being published. Older report copies are preserved when the state changes a document reference.",
+  "latestUpdate": "Georgia’s latest refresh is live: 307 providers and 2,276 saved reports. The next 16-provider collection is underway.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -29,14 +29,14 @@
       "name": "Georgia",
       "status": "active",
       "completed": 1,
-      "scope": "Limited Georgia preview in TestFlight 94: 307 providers and 2,274 reports. Statewide coverage and automatic monitoring are unfinished.",
+      "scope": "Limited Georgia preview in TestFlight 94: 307 providers and 2,276 saved reports. Statewide coverage and automatic monitoring are unfinished.",
       "note": "Open Explore Georgia records in Discover. Follows and the Georgia inbox are preview features; automatic checks and phone alerts are not available for Georgia yet.",
       "providers": {
         "available": 307,
         "total": 4077,
         "additionalSaved": 0,
         "directoryAsOf": "2026-12-28T09:37:18Z",
-        "observedAt": "2026-12-29T01:10:10.588313+00:00",
+        "observedAt": "2026-12-29T02:36:01.483207+00:00",
         "scope": "Licensed centers and family child care learning homes.",
         "remaining": 3770
       },
@@ -45,22 +45,22 @@
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "The latest refresh includes 107 fetched reports. Two state listing rows now point to different documents; the exact earlier copies and their original saved dates are preserved separately, without assuming a new inspection or correction.",
-          "nextAction": "Finish the current verified source-to-app handoff before starting another collection batch."
+          "detail": "The latest refresh’s 107 fetched reports are verified, with two earlier document copies preserved at their original saved dates. That complete update is now live.",
+          "nextAction": "Review the next 16-provider collection result, then verify complete histories before publishing additions."
         },
         {
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "307 providers and 2,274 reports are verified live. The latest 16-provider refresh is in the publication handoff; it is not yet counted as a live update.",
-          "nextAction": "Verify publication, private completion and the source acknowledgment for this same batch."
+          "detail": "Independent live checks confirm 307 providers and 2,276 saved reports. Both preserved earlier copies open through the saved-report routes.",
+          "nextAction": "Publish only verified additions from the current collection; keep the existing app available."
         },
         {
           "key": "freshness",
           "label": "Daily checks",
           "status": "working",
-          "detail": "An earlier complete cycle passed source-to-app verification. The current refresh has passed saved-result processing; its live publication and acknowledgment are still underway. Unattended statewide monitoring remains unfinished.",
-          "nextAction": "Finish the current handoff and verify its result before further initial expansion."
+          "detail": "The latest 16-provider cycle passed source capture, saved processing, live publication, private completion and source-index acknowledgment. Unattended statewide monitoring remains unfinished.",
+          "nextAction": "Continue verified expansion while preserving failed checks, source limits and last-good records."
         },
         {
           "key": "iphone",
@@ -77,7 +77,7 @@
           "nextAction": "Keep this preview available while finishing full-state launch gates. Public App Store review is unchanged."
         }
       ],
-      "workingOn": "The latest 16-provider refresh has finished processing. Publishing it to the app while keeping two earlier report copies available. The live provider count stays unchanged until that handoff is verified.",
+      "workingOn": "The latest 16-provider refresh is live, with two earlier report copies preserved. Collecting the next 16 unattempted providers on the worker.",
       "partialMilestones": [
         1,
         2,
@@ -2571,5 +2571,5 @@
     }
   ],
   "rendererRevision": "4df92b53e9d0af67f74e31c36a8fd2fb4e8870f5c304fda183e6df6533f0cc83",
-  "revision": "17dd9988bb3b52237ace673797a5ec80e14888415e522f832ff0f874c360b157"
+  "revision": "18bf3ce8298b899514ec970fa3794ac32553eac7c8b2fbaf85dc5e1250c7923e"
 }
