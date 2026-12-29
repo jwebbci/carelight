@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T01:26:20.819750+00:00",
+  "updatedAt": "2026-12-29T02:09:45.213051+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [],
@@ -10,7 +10,7 @@
     "verifiedAt": "2026-12-28T19:43:21.498352+00:00",
     "note": "Updates to Virginia reports can now explain what changed, with saved before-and-after text when available. Older alerts explain when a comparison is unavailable. Georgia coverage is still growing."
   },
-  "latestUpdate": "Georgia now has 307 of 4,077 directory providers and 2,274 reports in the existing TestFlight preview. A report-format fix recovered another complete eight-report history from saved originals. The next regular source-check cycle is running; statewide monitoring and Georgia phone alerts remain unfinished.",
+  "latestUpdate": "Georgia’s latest 16-provider refresh is being published. Older report copies are preserved when the state changes a document reference.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -45,22 +45,22 @@
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "A saved follow-up report omitted its arrival time. It now stays clearly marked as unpublished and is linked only when its date, type and provider identify one unique source row. The recovered eight-report history is live.",
-          "nextAction": "Continue verified expansion while preserving source gaps and held identities."
+          "detail": "The latest refresh includes 107 fetched reports. Two state listing rows now point to different documents; the exact earlier copies and their original saved dates are preserved separately, without assuming a new inspection or correction.",
+          "nextAction": "Finish the current verified source-to-app handoff before starting another collection batch."
         },
         {
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "Independent live checks confirm 307 available providers and 2,274 reports. All sixteen recent additions passed public access, quiet follow/update handoffs and cumulative source acknowledgment.",
-          "nextAction": "Continue verified additions and remaining statewide capacity and monitoring work."
+          "detail": "307 providers and 2,274 reports are verified live. The latest 16-provider refresh is in the publication handoff; it is not yet counted as a live update.",
+          "nextAction": "Verify publication, private completion and the source acknowledgment for this same batch."
         },
         {
           "key": "freshness",
           "label": "Daily checks",
           "status": "working",
-          "detail": "The latest 16-provider refresh passed from official source records through the live app, private completion and source index. Unattended statewide monitoring remains unfinished.",
-          "nextAction": "Finish and review the current finite source-check cycle before further initial expansion. Preserve source failures and last-good records."
+          "detail": "An earlier complete cycle passed source-to-app verification. The current refresh has passed saved-result processing; its live publication and acknowledgment are still underway. Unattended statewide monitoring remains unfinished.",
+          "nextAction": "Finish the current handoff and verify its result before further initial expansion."
         },
         {
           "key": "iphone",
@@ -77,7 +77,7 @@
           "nextAction": "Keep this preview available while finishing full-state launch gates. Public App Store review is unchanged."
         }
       ],
-      "workingOn": "The recovered eight-report history is live. Checking the next regular source cycle while expanding the limited preview.",
+      "workingOn": "The latest 16-provider refresh has finished processing. Publishing it to the app while keeping two earlier report copies available. The live provider count stays unchanged until that handoff is verified.",
       "partialMilestones": [
         1,
         2,
@@ -2571,5 +2571,5 @@
     }
   ],
   "rendererRevision": "4df92b53e9d0af67f74e31c36a8fd2fb4e8870f5c304fda183e6df6533f0cc83",
-  "revision": "0f2014cccd64afd52ebcd64d11e9208eadf697e859340745cdf088ceed6e7d1c"
+  "revision": "17dd9988bb3b52237ace673797a5ec80e14888415e522f832ff0f874c360b157"
 }
