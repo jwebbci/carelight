@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T00:32:43.070777+00:00",
+  "updatedAt": "2026-12-29T01:26:20.819750+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [],
@@ -10,7 +10,7 @@
     "verifiedAt": "2026-12-28T19:43:21.498352+00:00",
     "note": "Updates to Virginia reports can now explain what changed, with saved before-and-after text when available. Older alerts explain when a comparison is unavailable. Georgia coverage is still growing."
   },
-  "latestUpdate": "Georgia now has 306 of 4,077 directory providers and 2,266 reports in the existing TestFlight preview. Both verified histories from the latest three-provider group are live; one remains held for source review. Statewide monitoring and Georgia phone alerts remain unfinished.",
+  "latestUpdate": "Georgia now has 307 of 4,077 directory providers and 2,274 reports in the existing TestFlight preview. A report-format fix recovered another complete eight-report history from saved originals. The next regular source-check cycle is running; statewide monitoring and Georgia phone alerts remain unfinished.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -29,30 +29,30 @@
       "name": "Georgia",
       "status": "active",
       "completed": 1,
-      "scope": "Limited Georgia preview in TestFlight 94: 306 providers and 2,266 reports. Statewide coverage and automatic monitoring are unfinished.",
+      "scope": "Limited Georgia preview in TestFlight 94: 307 providers and 2,274 reports. Statewide coverage and automatic monitoring are unfinished.",
       "note": "Open Explore Georgia records in Discover. Follows and the Georgia inbox are preview features; automatic checks and phone alerts are not available for Georgia yet.",
       "providers": {
-        "available": 306,
+        "available": 307,
         "total": 4077,
         "additionalSaved": 0,
         "directoryAsOf": "2026-12-28T09:37:18Z",
-        "observedAt": "2026-12-29T00:30:25.403373+00:00",
+        "observedAt": "2026-12-29T01:10:10.588313+00:00",
         "scope": "Licensed centers and family child care learning homes.",
-        "remaining": 3771
+        "remaining": 3770
       },
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "The latest three-provider group is fully attempted: two verified histories with 17 reports are now live; one remains held for source review. Original records and uncertainty are preserved.",
-          "nextAction": "Continue eligible providers under source checks; preserve held identities and original reports."
+          "detail": "A saved follow-up report omitted its arrival time. It now stays clearly marked as unpublished and is linked only when its date, type and provider identify one unique source row. The recovered eight-report history is live.",
+          "nextAction": "Continue verified expansion while preserving source gaps and held identities."
         },
         {
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "Independent live checks confirm 306 available providers and 2,266 reports. All fifteen recent additions passed public access, quiet follow/update handoffs and cumulative source acknowledgment.",
+          "detail": "Independent live checks confirm 307 available providers and 2,274 reports. All sixteen recent additions passed public access, quiet follow/update handoffs and cumulative source acknowledgment.",
           "nextAction": "Continue verified additions and remaining statewide capacity and monitoring work."
         },
         {
@@ -60,7 +60,7 @@
           "label": "Daily checks",
           "status": "working",
           "detail": "The latest 16-provider refresh passed from official source records through the live app, private completion and source index. Unattended statewide monitoring remains unfinished.",
-          "nextAction": "Continue verified refreshes and expansion while preserving held-source errors and daily-check safeguards."
+          "nextAction": "Finish and review the current finite source-check cycle before further initial expansion. Preserve source failures and last-good records."
         },
         {
           "key": "iphone",
@@ -77,7 +77,7 @@
           "nextAction": "Keep this preview available while finishing full-state launch gates. Public App Store review is unchanged."
         }
       ],
-      "workingOn": "Both verified histories from the latest group are live. Preparing the next eligible provider while preserving the held history.",
+      "workingOn": "The recovered eight-report history is live. Checking the next regular source cycle while expanding the limited preview.",
       "partialMilestones": [
         1,
         2,
@@ -2571,5 +2571,5 @@
     }
   ],
   "rendererRevision": "4df92b53e9d0af67f74e31c36a8fd2fb4e8870f5c304fda183e6df6533f0cc83",
-  "revision": "478670955f8f8a9f0bf11f5af40e885a22da44e091cfe371a72baf969c85a54f"
+  "revision": "0f2014cccd64afd52ebcd64d11e9208eadf697e859340745cdf088ceed6e7d1c"
 }
