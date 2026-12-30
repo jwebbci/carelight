@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T19:23:44.308892+00:00",
+  "updatedAt": "2026-12-30T20:00:53.583537+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-30T17:49:55.708060+00:00",
     "note": "Available in TestFlight with clearer messages and Georgia report controls. The basic app stays free. Public build 102 and optional Plus remain in their original Apple review queue; actual purchase and restore remain unconfirmed."
   },
-  "latestUpdate": "Georgia’s full 16-provider update cycle passed; 338 histories and 2,480 reports are available. Florida’s two report models pass, with screen work continuing. UX build 103 remains available in TestFlight; submitted build 102’s Apple review is unchanged.",
+  "latestUpdate": "Georgia now has 342 saved provider histories and 2,531 reports, including four newly published histories. Florida screen checks and UX improvements continue. Build 103 is available in TestFlight; submitted build 102 and Plus remain in Apple review.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,30 +31,30 @@
       "name": "Georgia",
       "status": "active",
       "completed": 1,
-      "scope": "Limited Georgia preview: 338 providers and 2,480 saved reports. Statewide coverage and automatic monitoring are unfinished.",
+      "scope": "Limited Georgia preview: 342 providers and 2,531 saved reports. Histories currently cover selected licensed centers; statewide coverage and automatic monitoring are unfinished.",
       "note": "Open Explore Georgia records in Discover. Follows and the Georgia inbox are preview features; automatic checks and phone alerts are not available for Georgia yet.",
       "providers": {
-        "available": 337,
+        "available": 341,
         "total": 4073,
         "additionalSaved": 1,
         "directoryAsOf": "2026-12-30T16:48:15Z",
-        "observedAt": "2026-12-30T19:06:21.052100+00:00",
-        "scope": "Licensed centers and family child care learning homes.",
-        "remaining": 3736
+        "observedAt": "2026-12-30T19:53:39.882862+00:00",
+        "scope": "The directory includes licensed centers and family child care learning homes; available histories currently cover selected centers.",
+        "remaining": 3732
       },
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "Records are available for 337 of 4,073 listed providers, plus one saved provider outside that snapshot. Fifteen histories and 115 reports were added since work resumed.",
+          "detail": "Records are available for 341 of 4,073 listed providers, plus one saved provider outside that snapshot. Nineteen histories and 166 reports were added since work resumed.",
           "nextAction": "Continue eligible providers under the existing source limits; keep held originals and prior records."
         },
         {
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "Independent checks confirm 338 provider histories and 2,480 reports. Prior published records remain.",
+          "detail": "Independent checks confirm 342 provider histories and 2,531 reports. Four more histories have completed public and private acceptance; prior published records remain.",
           "nextAction": "Keep published histories available while growing verified coverage."
         },
         {
@@ -79,7 +79,7 @@
           "nextAction": "Keep the preview available while finishing Georgia’s remaining gates. Submitted build 102 stays in Apple review."
         }
       ],
-      "workingOn": "The regular16-provider update cycle passed. The next eligible cohort is being processed; held reports remain separate.",
+      "workingOn": "Four more verified histories are available. The five untouched providers from that original cohort continue under fresh checks; held reports remain separate.",
       "partialMilestones": [
         1,
         2,
@@ -125,7 +125,7 @@
           "key": "iphone",
           "label": "iPhone experience",
           "status": "working",
-          "detail": "Both decoding models pass their focused checks. The actual report screen is being prepared; Florida has no app entry yet.",
+          "detail": "Both report decoding models and the isolated iPhone build pass. Screen checks are unfinished; Florida has no app entry yet.",
           "nextAction": "Verify each report layout on screen without enabling Florida prematurely."
         },
         {
@@ -2573,5 +2573,5 @@
     }
   ],
   "rendererRevision": "25e9881e0da803d2f8429d34655eb6bbc174c497d1d156cec55039bff82d8e8f",
-  "revision": "071843a207626c22b9dbd46bde5894c817495ffcc84d8b03160b0eace8103baf"
+  "revision": "163cf8d4016576bfd26ada9e6efc2fb97a12e22d3ee31c20815612137550b5ed"
 }
