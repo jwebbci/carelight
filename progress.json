@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-30T00:26:56.783046+00:00",
+  "updatedAt": "2026-12-30T01:51:52.222922+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [],
   "lastState": "NY",
   "latestBeta": {
     "version": "1.2.0",
-    "build": 99,
-    "verifiedAt": "2026-12-29T23:43:20.966304+00:00",
-    "note": "A checkout test build for optional Carelight Plus. Purchase and restore checks are still in progress. The basic app remains free; this is not a live paid release."
+    "build": 101,
+    "verifiedAt": "2026-12-30T01:50:28.747587+00:00",
+    "note": "An updated checkout test build for optional Carelight Plus. Apple purchase and restore checks are still in progress. The basic app remains free; this is not a live paid release."
   },
-  "latestUpdate": "Build99 is available in TestFlight. We’re still checking Plus checkout and restore before release. The basic app stays free, and state coverage is unchanged.",
+  "latestUpdate": "Build101 is available in TestFlight with an updated Plus checkout. We’re still checking Apple purchase and restore before release. The basic app stays free, and state coverage is unchanged.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -2571,5 +2571,5 @@
     }
   ],
   "rendererRevision": "4df92b53e9d0af67f74e31c36a8fd2fb4e8870f5c304fda183e6df6533f0cc83",
-  "revision": "fcdb88fb8ec54e8731a068b55f860e113d823d25386acd640954d46b544b7404"
+  "revision": "bc83d81ffc2b4a03772af67a74693df2dde6f3f48d9ddd8330548ef0ba0769e1"
 }
