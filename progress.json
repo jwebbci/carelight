@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T14:49:31.069362+00:00",
+  "updatedAt": "2026-12-30T16:04:56.889026+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [],
@@ -8,9 +8,9 @@
     "version": "1.2.0",
     "build": 102,
     "verifiedAt": "2026-12-30T14:42:30.609452+00:00",
-    "note": "Improves delivery of verified Plus access and purchase feedback. Apple checkout testing remains unresolved; the basic app stays free. This is not a live paid release."
+    "note": "Available in TestFlight. The free app update and optional Plus subscription are now waiting for App Review, with automatic release after approval. Actual Apple purchase/restore remains unconfirmed."
   },
-  "latestUpdate": "Build102 is available in TestFlight. It improves Plus access recovery while we prepare the optional subscription for App Review. The basic app stays free, state coverage is unchanged, and successful Apple purchase/restore testing is not yet confirmed.",
+  "latestUpdate": "Carelight 1.2.0 (102) and the optional Carelight Plus subscription are waiting for Apple review. The basic app stays free. Plus is US $4.99/month for supported summaries; state coverage is unchanged. Approval and a successful live purchase are not yet confirmed.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -2571,5 +2571,5 @@
     }
   ],
   "rendererRevision": "4df92b53e9d0af67f74e31c36a8fd2fb4e8870f5c304fda183e6df6533f0cc83",
-  "revision": "173e9e4b387abc9dcc95f3347b0ba3397045f055ce6e77458ebbf844ba086764"
+  "revision": "ad7445f6e1027ee17432961f6723267438268d7ef20ea60b96cca69575c62b3a"
 }
