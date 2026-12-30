@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T16:51:35.119789+00:00",
+  "updatedAt": "2026-12-30T17:29:25.779044+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-30T14:42:30.609452+00:00",
     "note": "Available in TestFlight. The free app update and optional Plus subscription are now waiting for App Review, with automatic release after approval. Actual Apple purchase/restore remains unconfirmed."
   },
-  "latestUpdate": "Georgia’s refreshed directory is active: records for 322 of 4,073 listed providers, plus one saved provider outside that list. The next 16-provider group is running. UX fixes and Florida source preparation continue separately; build 102 and optional Plus remain in Apple review.",
+  "latestUpdate": "Nine Georgia histories and 63 reports are now available: 331 of 4,073 listed providers, plus one saved provider outside that list. UX follow-up 103 is being packaged for TestFlight; submitted 102 and optional Plus stay in Apple review. Florida remains preparation only.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,37 +31,37 @@
       "name": "Georgia",
       "status": "active",
       "completed": 1,
-      "scope": "Limited Georgia preview: 323 providers and 2,365 saved reports. Statewide coverage and automatic monitoring are unfinished.",
+      "scope": "Limited Georgia preview: 332 providers and 2,428 saved reports. Statewide coverage and automatic monitoring are unfinished.",
       "note": "Open Explore Georgia records in Discover. Follows and the Georgia inbox are preview features; automatic checks and phone alerts are not available for Georgia yet.",
       "providers": {
-        "available": 322,
+        "available": 331,
         "total": 4073,
         "additionalSaved": 1,
         "directoryAsOf": "2026-12-30T16:48:15Z",
-        "observedAt": "2026-12-30T16:51:35.119789+00:00",
+        "observedAt": "2026-12-30T17:29:25.779044+00:00",
         "scope": "Licensed centers and family child care learning homes.",
-        "remaining": 3751
+        "remaining": 3742
       },
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "The refreshed directory has 4,073 providers. Records are available for 322 of them, plus one saved provider outside that snapshot.",
-          "nextAction": "Review the current finite group and publish only verified histories; retain source errors and unmatched records."
+          "detail": "Records are available for 331 of 4,073 listed providers, plus one saved provider outside that snapshot. Nine histories and 63 reports were added.",
+          "nextAction": "Continue eligible providers under the existing source limits; keep held originals and prior records."
         },
         {
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "Independent live checks confirm 323 providers and 2,365 saved reports. All previously available records remain.",
+          "detail": "Independent live checks confirm 332 provider histories and 2,428 reports. All prior published records remain.",
           "nextAction": "Keep published histories available while growing verified coverage."
         },
         {
           "key": "freshness",
           "label": "Daily checks",
           "status": "working",
-          "detail": "The latest 16-provider cycle passed source capture, saved processing, live publication, private completion and source-index acknowledgment. Unattended statewide monitoring remains unfinished.",
+          "detail": "The nine initial histories passed source/archive, live publication, quiet replay and index acknowledgment. Unattended statewide monitoring and phone alerts remain unfinished.",
           "nextAction": "Continue verified expansion while preserving failed checks, source limits and last-good records."
         },
         {
@@ -79,7 +79,7 @@
           "nextAction": "Keep the preview available while finishing Georgia’s remaining gates. Submitted build 102 stays in Apple review."
         }
       ],
-      "workingOn": "The refreshed directory is active. Continuing the next eligible group of 16 providers; saved records outside today’s directory remain available.",
+      "workingOn": "Nine more verified histories are available. Continuing eligible providers while preserving seven reports held for format verification.",
       "partialMilestones": [
         1,
         2,
@@ -104,8 +104,8 @@
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "Retained directory work and official source policies have been reviewed. Florida has not been added to the app.",
-          "nextAction": "Verify one provider and original inspection report through the ordinary state website before building the report adapter."
+          "detail": "One original report and its 48 assessment rows are verified. Source-comment privacy and broader report coverage remain unfinished.",
+          "nextAction": "Complete independent privacy review and the next necessary source-format checks before any live preview."
         },
         {
           "key": "api",
@@ -136,7 +136,7 @@
           "nextAction": "Begin when this state reaches the active work queue."
         }
       ],
-      "workingOn": "Checking how an official provider and its original inspection report can be matched.",
+      "workingOn": "Reading one verified original report and checking isolated storage and privacy boundaries; Florida is not available in the app.",
       "partialMilestones": [],
       "verifiedMilestones": []
     },
@@ -2573,5 +2573,5 @@
     }
   ],
   "rendererRevision": "25e9881e0da803d2f8429d34655eb6bbc174c497d1d156cec55039bff82d8e8f",
-  "revision": "1a9b0488a6c0fb58686fc2ba2ced1ffe122fc5d8489cd25f79419ea262c97304"
+  "revision": "8294a8508e00665105937f0d1a498c79e02c2c3a8f8f89084a81cfed322c26da"
 }
