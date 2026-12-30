@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T18:40:13.474156+00:00",
+  "updatedAt": "2026-12-30T19:23:44.308892+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-30T17:49:55.708060+00:00",
     "note": "Available in TestFlight with clearer messages and Georgia report controls. The basic app stays free. Public build 102 and optional Plus remain in their original Apple review queue; actual purchase and restore remain unconfirmed."
   },
-  "latestUpdate": "UX build 103 is available in TestFlight. Georgia has 337 of 4,073 listed providers available, plus one saved provider outside that list. Florida’s two different report layouts are under preparation; it is not available in the app. Public 102’s review is unchanged.",
+  "latestUpdate": "Georgia’s full16-provider update cycle passed;338 histories and2,480 reports are available. Florida’s two report models pass, with screen work continuing. UX103 remains available in TestFlight; submitted102’s Apple review is unchanged.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,14 +31,14 @@
       "name": "Georgia",
       "status": "active",
       "completed": 1,
-      "scope": "Limited Georgia preview: 338 providers and 2,479 saved reports. Statewide coverage and automatic monitoring are unfinished.",
+      "scope": "Limited Georgia preview:338 providers and2,480 saved reports. Statewide coverage and automatic monitoring are unfinished.",
       "note": "Open Explore Georgia records in Discover. Follows and the Georgia inbox are preview features; automatic checks and phone alerts are not available for Georgia yet.",
       "providers": {
         "available": 337,
         "total": 4073,
         "additionalSaved": 1,
         "directoryAsOf": "2026-12-30T16:48:15Z",
-        "observedAt": "2026-12-30T18:31:26.148371+00:00",
+        "observedAt": "2026-12-30T19:06:21.052100+00:00",
         "scope": "Licensed centers and family child care learning homes.",
         "remaining": 3736
       },
@@ -47,28 +47,28 @@
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "Records are available for 337 of 4,073 listed providers, plus one saved provider outside that snapshot. Fifteen histories and 114 reports were added.",
+          "detail": "Records are available for337 of4,073 listed providers, plus one saved provider outside that snapshot. Fifteen histories and115 reports were added since work resumed.",
           "nextAction": "Continue eligible providers under the existing source limits; keep held originals and prior records."
         },
         {
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "Independent checks confirm 338 provider histories and 2,479 reports. Prior published records remain.",
+          "detail": "Independent checks confirm338 provider histories and2,480 reports. Prior published records remain.",
           "nextAction": "Keep published histories available while growing verified coverage."
         },
         {
           "key": "freshness",
           "label": "Daily checks",
           "status": "working",
-          "detail": "New-history publication and replay passed. An existing regular source-check cycle is running; statewide automatic monitoring and phone alerts remain unfinished.",
-          "nextAction": "Continue verified expansion while preserving failed checks, source limits and last-good records."
+          "detail": "One complete16-provider source-to-app cycle passed and added one report. Statewide automatic monitoring and phone alerts remain unfinished.",
+          "nextAction": "Continue verified expansion while preserving source limits, held errors and last-good records."
         },
         {
           "key": "iphone",
           "label": "iPhone experience",
           "status": "working",
-          "detail": "Normal and largest-text coverage/count/refresh and complete-notice removal checks pass. Build 94 is available.",
+          "detail": "Earlier coverage/count/refresh and complete-notice checks passed. Build103 is now available; Georgia remains a limited preview.",
           "nextAction": "Verify the remaining monitoring and Georgia phone-routing rollout before enabling those services."
         },
         {
@@ -79,7 +79,7 @@
           "nextAction": "Keep the preview available while finishing Georgia’s remaining gates. Submitted build 102 stays in Apple review."
         }
       ],
-      "workingOn": "Fifteen more verified histories are available since work resumed. A regular source-check cycle is now running; held originals remain separate.",
+      "workingOn": "The regular16-provider update cycle passed. The next eligible cohort is being processed; held reports remain separate.",
       "partialMilestones": [
         1,
         2,
@@ -97,22 +97,22 @@
       "status": "active",
       "completed": 0,
       "scope": "Florida child care source preparation; records are not available in the app.",
-      "note": "The official sources have different licensing scopes and limits. One public provider/report access check comes next; no Florida history coverage or launch milestone is accepted yet.",
+      "note": "Florida is not available in the app yet. Two original DCF reports have been checked; local licensing authorities and other report outcomes still need verification.",
       "providers": null,
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
-          "status": "working",
-          "detail": "A Renewal report and an Abbreviated report are captured and identity-bound. Their assessment layouts differ; neither makes Florida available in the app.",
-          "nextAction": "Verify the Abbreviated layout from the retained original, preserving unknowns and privacy limits before a live preview."
+          "status": "blocked",
+          "detail": "Two earlier originals are accepted. The next marked report opens, but the browser could not save its file for verification.",
+          "nextAction": "Restore reliable report-file delivery, then verify actual findings or correction details."
         },
         {
           "key": "api",
           "label": "App connection",
-          "status": "not_started",
-          "detail": "This work has not started for this state.",
-          "nextAction": "Begin when this state reaches the active work queue."
+          "status": "working",
+          "detail": "Separate saved-report readers and decoding checks pass for Renewal and Abbreviated layouts. No Florida service is enabled.",
+          "nextAction": "Prepare the report screen and verify its connection before a hosted preview."
         },
         {
           "key": "freshness",
@@ -124,9 +124,9 @@
         {
           "key": "iphone",
           "label": "iPhone experience",
-          "status": "not_started",
-          "detail": "This work has not started for this state.",
-          "nextAction": "Begin when this state reaches the active work queue."
+          "status": "working",
+          "detail": "Both decoding models pass their focused checks. The actual report screen is being prepared; Florida has no app entry yet.",
+          "nextAction": "Verify each report layout on screen without enabling Florida prematurely."
         },
         {
           "key": "release",
@@ -136,7 +136,7 @@
           "nextAction": "Begin when this state reaches the active work queue."
         }
       ],
-      "workingOn": "Two original report layouts are being verified separately; saved data, privacy boundaries and native decoding are under preparation.",
+      "workingOn": "App-screen work continues while the next report’s file delivery is being resolved.",
       "partialMilestones": [],
       "verifiedMilestones": []
     },
@@ -2573,5 +2573,5 @@
     }
   ],
   "rendererRevision": "25e9881e0da803d2f8429d34655eb6bbc174c497d1d156cec55039bff82d8e8f",
-  "revision": "a74269783ca64bed8e1994ac846b9ad189c5130c3cf15e46536c92c2096c37a0"
+  "revision": "426c64f6081d25ce4f5a28c9894acc4e76cf8bc622e3f05616814c8fa9c66abc"
 }
