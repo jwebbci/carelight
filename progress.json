@@ -1,8 +1,10 @@
 {
-  "updatedAt": "2026-12-30T16:04:56.889026+00:00",
+  "updatedAt": "2026-12-30T16:47:20+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
-  "nextStates": [],
+  "nextStates": [
+    "FL"
+  ],
   "lastState": "NY",
   "latestBeta": {
     "version": "1.2.0",
@@ -10,7 +12,7 @@
     "verifiedAt": "2026-12-30T14:42:30.609452+00:00",
     "note": "Available in TestFlight. The free app update and optional Plus subscription are now waiting for App Review, with automatic release after approval. Actual Apple purchase/restore remains unconfirmed."
   },
-  "latestUpdate": "Carelight 1.2.0 (102) and the optional Carelight Plus subscription are waiting for Apple review. The basic app stays free. Plus is US $4.99/month for supported summaries; state coverage is unchanged. Approval and a successful live purchase are not yet confirmed.",
+  "latestUpdate": "Georgia collection and app improvements have resumed in parallel, with Florida source preparation underway. Build 102 and optional Plus remain in Apple review; the basic app stays free. State availability and launch milestones have not changed.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -22,7 +24,7 @@
   "progressMeaning": "Bars count six launch milestones, not hours remaining or the share of every inspection collected. Each milestone needs its own verification. Available states have different source limits; ongoing monitoring is not a promise of perfect reliability.",
   "refreshMeaning": "This page checks for published updates every minute. The timestamp changes only when a progress update is published; it is not a live activity feed.",
   "providerMeaning": "Provider counters show available records within each dated directory snapshot—not every inspection checked. Remaining means directory providers not yet available. Saved providers outside the snapshot are listed separately; totals may change.",
-  "expansionNote": "We’re finishing Georgia, then focusing on reliability and the app experience. Further state expansion is on hold for now. Android remains paused.",
+  "expansionNote": "Georgia work and app improvements have resumed together. Florida source preparation is next, within existing server capacity. Android remains paused.",
   "states": [
     {
       "code": "GA",
@@ -88,6 +90,55 @@
       "verifiedMilestones": [
         0
       ]
+    },
+    {
+      "code": "FL",
+      "name": "Florida",
+      "status": "active",
+      "completed": 0,
+      "scope": "Florida child care source preparation; records are not available in the app.",
+      "note": "The official sources have different licensing scopes and limits. One public provider/report access check comes next; no Florida history coverage or launch milestone is accepted yet.",
+      "providers": null,
+      "tracks": [
+        {
+          "key": "records",
+          "label": "Source records",
+          "status": "working",
+          "detail": "Retained directory work and official source policies have been reviewed. Florida has not been added to the app.",
+          "nextAction": "Verify one provider and original inspection report through the ordinary state website before building the report adapter."
+        },
+        {
+          "key": "api",
+          "label": "App connection",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "freshness",
+          "label": "Daily checks",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "iphone",
+          "label": "iPhone experience",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "release",
+          "label": "TestFlight release",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        }
+      ],
+      "workingOn": "Checking how an official provider and its original inspection report can be matched.",
+      "partialMilestones": [],
+      "verifiedMilestones": []
     },
     {
       "code": "VA",
@@ -642,55 +693,6 @@
     {
       "code": "DE",
       "name": "Delaware",
-      "status": "queued",
-      "completed": 0,
-      "scope": "Not available in Carelight yet.",
-      "note": "Integration has not started. A source link alone does not mean this state is supported.",
-      "providers": null,
-      "tracks": [
-        {
-          "key": "records",
-          "label": "Source records",
-          "status": "not_started",
-          "detail": "This work has not started for this state.",
-          "nextAction": "Begin when this state reaches the active work queue."
-        },
-        {
-          "key": "api",
-          "label": "App connection",
-          "status": "not_started",
-          "detail": "This work has not started for this state.",
-          "nextAction": "Begin when this state reaches the active work queue."
-        },
-        {
-          "key": "freshness",
-          "label": "Daily checks",
-          "status": "not_started",
-          "detail": "This work has not started for this state.",
-          "nextAction": "Begin when this state reaches the active work queue."
-        },
-        {
-          "key": "iphone",
-          "label": "iPhone experience",
-          "status": "not_started",
-          "detail": "This work has not started for this state.",
-          "nextAction": "Begin when this state reaches the active work queue."
-        },
-        {
-          "key": "release",
-          "label": "TestFlight release",
-          "status": "not_started",
-          "detail": "This work has not started for this state.",
-          "nextAction": "Begin when this state reaches the active work queue."
-        }
-      ],
-      "workingOn": "",
-      "partialMilestones": [],
-      "verifiedMilestones": []
-    },
-    {
-      "code": "FL",
-      "name": "Florida",
       "status": "queued",
       "completed": 0,
       "scope": "Not available in Carelight yet.",
@@ -2570,6 +2572,6 @@
       "verifiedMilestones": []
     }
   ],
-  "rendererRevision": "4df92b53e9d0af67f74e31c36a8fd2fb4e8870f5c304fda183e6df6533f0cc83",
-  "revision": "ad7445f6e1027ee17432961f6723267438268d7ef20ea60b96cca69575c62b3a"
+  "rendererRevision": "25e9881e0da803d2f8429d34655eb6bbc174c497d1d156cec55039bff82d8e8f",
+  "revision": "12e66ae8ffd419238dce0523ce316f2cf1e8461e2a0a3f38d4bd2065d83b60ee"
 }
