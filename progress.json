@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T18:27:33.374004+00:00",
+  "updatedAt": "2026-12-30T18:40:13.474156+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-30T17:49:55.708060+00:00",
     "note": "Available in TestFlight with clearer messages and Georgia report controls. The basic app stays free. Public build 102 and optional Plus remain in their original Apple review queue; actual purchase and restore remain unconfirmed."
   },
-  "latestUpdate": "UX build 103 is available in TestFlight. Georgia has 335 of 4,073 listed providers available, plus one saved provider outside that list. Florida has two identity-bound originals with different layouts under preparation; it is not available in the app. Public 102’s review is unchanged.",
+  "latestUpdate": "UX build 103 is available in TestFlight. Georgia has 337 of 4,073 listed providers available, plus one saved provider outside that list. Florida’s two different report layouts are under preparation; it is not available in the app. Public 102’s review is unchanged.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,37 +31,37 @@
       "name": "Georgia",
       "status": "active",
       "completed": 1,
-      "scope": "Limited Georgia preview: 336 providers and 2,453 saved reports. Statewide coverage and automatic monitoring are unfinished.",
+      "scope": "Limited Georgia preview: 338 providers and 2,479 saved reports. Statewide coverage and automatic monitoring are unfinished.",
       "note": "Open Explore Georgia records in Discover. Follows and the Georgia inbox are preview features; automatic checks and phone alerts are not available for Georgia yet.",
       "providers": {
-        "available": 335,
+        "available": 337,
         "total": 4073,
         "additionalSaved": 1,
         "directoryAsOf": "2026-12-30T16:48:15Z",
-        "observedAt": "2026-12-30T17:58:36.823554+00:00",
+        "observedAt": "2026-12-30T18:31:26.148371+00:00",
         "scope": "Licensed centers and family child care learning homes.",
-        "remaining": 3738
+        "remaining": 3736
       },
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "Records are available for 335 of 4,073 listed providers, plus one saved provider outside that snapshot. Thirteen histories and 88 reports were added.",
+          "detail": "Records are available for 337 of 4,073 listed providers, plus one saved provider outside that snapshot. Fifteen histories and 114 reports were added.",
           "nextAction": "Continue eligible providers under the existing source limits; keep held originals and prior records."
         },
         {
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "Independent checks confirm 336 provider histories and 2,453 reports. Prior published records remain.",
+          "detail": "Independent checks confirm 338 provider histories and 2,479 reports. Prior published records remain.",
           "nextAction": "Keep published histories available while growing verified coverage."
         },
         {
           "key": "freshness",
           "label": "Daily checks",
           "status": "working",
-          "detail": "The nine initial histories passed source/archive, live publication, quiet replay and index acknowledgment. Unattended statewide monitoring and phone alerts remain unfinished.",
+          "detail": "New-history publication and replay passed. An existing regular source-check cycle is running; statewide automatic monitoring and phone alerts remain unfinished.",
           "nextAction": "Continue verified expansion while preserving failed checks, source limits and last-good records."
         },
         {
@@ -79,7 +79,7 @@
           "nextAction": "Keep the preview available while finishing Georgia’s remaining gates. Submitted build 102 stays in Apple review."
         }
       ],
-      "workingOn": "Thirteen more verified histories are available since work resumed. Continuing eligible providers while preserving held originals.",
+      "workingOn": "Fifteen more verified histories are available since work resumed. A regular source-check cycle is now running; held originals remain separate.",
       "partialMilestones": [
         1,
         2,
@@ -2573,5 +2573,5 @@
     }
   ],
   "rendererRevision": "25e9881e0da803d2f8429d34655eb6bbc174c497d1d156cec55039bff82d8e8f",
-  "revision": "8433d647644d43d3dd9c3e6966db4aaaf41a41a91f12c3241d73ee89cce206a0"
+  "revision": "a74269783ca64bed8e1994ac846b9ad189c5130c3cf15e46536c92c2096c37a0"
 }
