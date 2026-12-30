@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T17:29:25.779044+00:00",
+  "updatedAt": "2026-12-30T18:27:33.374004+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -8,11 +8,11 @@
   "lastState": "NY",
   "latestBeta": {
     "version": "1.2.0",
-    "build": 102,
-    "verifiedAt": "2026-12-30T14:42:30.609452+00:00",
-    "note": "Available in TestFlight. The free app update and optional Plus subscription are now waiting for App Review, with automatic release after approval. Actual Apple purchase/restore remains unconfirmed."
+    "build": 103,
+    "verifiedAt": "2026-12-30T17:49:55.708060+00:00",
+    "note": "Available in TestFlight with clearer messages and Georgia report controls. The basic app stays free. Public build 102 and optional Plus remain in their original Apple review queue; actual purchase and restore remain unconfirmed."
   },
-  "latestUpdate": "Nine Georgia histories and 63 reports are now available: 331 of 4,073 listed providers, plus one saved provider outside that list. UX follow-up 103 is being packaged for TestFlight; submitted 102 and optional Plus stay in Apple review. Florida remains preparation only.",
+  "latestUpdate": "UX build 103 is available in TestFlight. Georgia has 335 of 4,073 listed providers available, plus one saved provider outside that list. Florida has two identity-bound originals with different layouts under preparation; it is not available in the app. Public 102’s review is unchanged.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,30 +31,30 @@
       "name": "Georgia",
       "status": "active",
       "completed": 1,
-      "scope": "Limited Georgia preview: 332 providers and 2,428 saved reports. Statewide coverage and automatic monitoring are unfinished.",
+      "scope": "Limited Georgia preview: 336 providers and 2,453 saved reports. Statewide coverage and automatic monitoring are unfinished.",
       "note": "Open Explore Georgia records in Discover. Follows and the Georgia inbox are preview features; automatic checks and phone alerts are not available for Georgia yet.",
       "providers": {
-        "available": 331,
+        "available": 335,
         "total": 4073,
         "additionalSaved": 1,
         "directoryAsOf": "2026-12-30T16:48:15Z",
-        "observedAt": "2026-12-30T17:29:25.779044+00:00",
+        "observedAt": "2026-12-30T17:58:36.823554+00:00",
         "scope": "Licensed centers and family child care learning homes.",
-        "remaining": 3742
+        "remaining": 3738
       },
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "Records are available for 331 of 4,073 listed providers, plus one saved provider outside that snapshot. Nine histories and 63 reports were added.",
+          "detail": "Records are available for 335 of 4,073 listed providers, plus one saved provider outside that snapshot. Thirteen histories and 88 reports were added.",
           "nextAction": "Continue eligible providers under the existing source limits; keep held originals and prior records."
         },
         {
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "Independent live checks confirm 332 provider histories and 2,428 reports. All prior published records remain.",
+          "detail": "Independent checks confirm 336 provider histories and 2,453 reports. Prior published records remain.",
           "nextAction": "Keep published histories available while growing verified coverage."
         },
         {
@@ -75,11 +75,11 @@
           "key": "release",
           "label": "TestFlight release",
           "status": "verified",
-          "detail": "The current TestFlight build is 102. Georgia remains a limited free preview; no new full-state or phone-alert acceptance is claimed.",
+          "detail": "Build 103 is independently Apple Testing in the unchanged groups. Georgia remains a limited free preview; monitoring and phone alerts are unfinished.",
           "nextAction": "Keep the preview available while finishing Georgia’s remaining gates. Submitted build 102 stays in Apple review."
         }
       ],
-      "workingOn": "Nine more verified histories are available. Continuing eligible providers while preserving seven reports held for format verification.",
+      "workingOn": "Thirteen more verified histories are available since work resumed. Continuing eligible providers while preserving held originals.",
       "partialMilestones": [
         1,
         2,
@@ -104,8 +104,8 @@
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "One original report and its 48 assessment rows are verified. Source-comment privacy and broader report coverage remain unfinished.",
-          "nextAction": "Complete independent privacy review and the next necessary source-format checks before any live preview."
+          "detail": "A Renewal report and an Abbreviated report are captured and identity-bound. Their assessment layouts differ; neither makes Florida available in the app.",
+          "nextAction": "Verify the Abbreviated layout from the retained original, preserving unknowns and privacy limits before a live preview."
         },
         {
           "key": "api",
@@ -136,7 +136,7 @@
           "nextAction": "Begin when this state reaches the active work queue."
         }
       ],
-      "workingOn": "Reading one verified original report and checking isolated storage and privacy boundaries; Florida is not available in the app.",
+      "workingOn": "Two original report layouts are being verified separately; saved data, privacy boundaries and native decoding are under preparation.",
       "partialMilestones": [],
       "verifiedMilestones": []
     },
@@ -2573,5 +2573,5 @@
     }
   ],
   "rendererRevision": "25e9881e0da803d2f8429d34655eb6bbc174c497d1d156cec55039bff82d8e8f",
-  "revision": "8294a8508e00665105937f0d1a498c79e02c2c3a8f8f89084a81cfed322c26da"
+  "revision": "8433d647644d43d3dd9c3e6966db4aaaf41a41a91f12c3241d73ee89cce206a0"
 }
