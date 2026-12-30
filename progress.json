@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T21:42:08.291075+00:00",
+  "updatedAt": "2026-12-30T22:15:04.632693Z",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-30T17:49:55.708060+00:00",
     "note": "Available in TestFlight with clearer messages and Georgia report controls. The basic app stays free. Public build 102 and optional Plus remain in their original Apple review queue; actual purchase and restore remain unconfirmed."
   },
-  "latestUpdate": "Georgia now has 354 saved provider histories and 2,604 reports, including four newly published histories. Florida’s report-date capture and large-text reader checks continue. Build 103 is available in TestFlight; submitted build 102 and Plus remain in their original Apple review queue.",
+  "latestUpdate": "Georgia’s daily update handoff passed; the last verified catalogue remains 354 saved histories and 2,604 reports. Florida captured its next original successfully and both existing report readers pass at normal and maximum text sizes. Its new finding layout and app connection remain in progress. Build 103 is available in TestFlight; submitted 102 and Plus remain in their original Apple review queue.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -97,22 +97,22 @@
       "status": "active",
       "completed": 0,
       "scope": "Florida child care source preparation; records are not available in the app.",
-      "note": "Florida is not available in the app yet. Two original DCF reports have been checked; local licensing authorities and other report outcomes still need verification.",
+      "note": "Florida is not available in the app yet. Three original DCF reports have been obtained and matched to their printed provider and date; local licensing authorities and additional report details still need verification.",
       "providers": null,
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
-          "status": "blocked",
-          "detail": "Two earlier originals are accepted. The next capture reached the provider page but did not recognize the inspection-date control; its correction is prepared.",
-          "nextAction": "Verify the date-control correction and capture the original, then check actual findings or correction details."
+          "status": "working",
+          "detail": "The corrected date control captured the selected original successfully. Its nested finding section needs a faithful reader before publication.",
+          "nextAction": "Check that section from the saved original without downloading it again."
         },
         {
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "Separate saved-report readers and decoding checks pass for Renewal and Abbreviated layouts. No Florida service is enabled.",
-          "nextAction": "Prepare the report screen and verify its connection before a hosted preview."
+          "detail": "An optional report route passes shared service checks and remains off. No Florida service is enabled.",
+          "nextAction": "Connect reviewed report results after the new finding layout and publication scope pass."
         },
         {
           "key": "freshness",
@@ -125,8 +125,8 @@
           "key": "iphone",
           "label": "iPhone experience",
           "status": "working",
-          "detail": "Normal-text reader checks pass for both saved report formats. Large-text navigation remains under review; Florida has no app entry yet.",
-          "nextAction": "Finish the large-text report, source-control and return checks without enabling Florida prematurely."
+          "detail": "Both saved report formats pass normal and maximum text-size reading, source controls and returning from the screen. Florida still has no app entry.",
+          "nextAction": "Verify the actual connected flow after the source and service are ready."
         },
         {
           "key": "release",
@@ -136,7 +136,7 @@
           "nextAction": "Begin when this state reaches the active work queue."
         }
       ],
-      "workingOn": "Fixing report-date capture and checking the reader at larger text sizes.",
+      "workingOn": "Adding support for the finding layout in the newly captured report, then connecting the verified reader.",
       "partialMilestones": [],
       "verifiedMilestones": []
     },
@@ -2573,5 +2573,5 @@
     }
   ],
   "rendererRevision": "25e9881e0da803d2f8429d34655eb6bbc174c497d1d156cec55039bff82d8e8f",
-  "revision": "0aa73c8fd49d1fce11761e03612f124fdf75ce11d594989465d8e95f1ffb8499"
+  "revision": "365c9bc91a48a5acb06f777562f3b888a196fb12ad0894e46617fea339ebc86e"
 }
