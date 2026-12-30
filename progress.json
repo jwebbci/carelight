@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T20:38:41.784227+00:00",
+  "updatedAt": "2026-12-30T21:04:50.729294+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-30T17:49:55.708060+00:00",
     "note": "Available in TestFlight with clearer messages and Georgia report controls. The basic app stays free. Public build 102 and optional Plus remain in their original Apple review queue; actual purchase and restore remain unconfirmed."
   },
-  "latestUpdate": "Georgia now has 347 saved provider histories and 2,555 reports, including five newly published histories. Florida screen checks and UX improvements continue. Build 103 is available in TestFlight; submitted build 102 and Plus remain in Apple review.",
+  "latestUpdate": "Georgia now has 350 saved provider histories and 2,572 reports, including three newly published histories. Florida report and screen checks continue alongside UX improvements. Build 103 is available in TestFlight; submitted build 102 and Plus remain in Apple review.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,30 +31,30 @@
       "name": "Georgia",
       "status": "active",
       "completed": 1,
-      "scope": "Limited Georgia preview: 347 providers and 2,555 saved reports. Histories currently cover selected licensed centers; statewide coverage and automatic monitoring are unfinished.",
+      "scope": "Limited Georgia preview: 350 providers and 2,572 saved reports. Histories currently cover selected licensed centers; statewide coverage and automatic monitoring are unfinished.",
       "note": "Open Explore Georgia records in Discover. Follows and the Georgia inbox are preview features; automatic checks and phone alerts are not available for Georgia yet.",
       "providers": {
-        "available": 346,
+        "available": 349,
         "total": 4073,
         "additionalSaved": 1,
         "directoryAsOf": "2026-12-30T16:48:15Z",
-        "observedAt": "2026-12-30T20:28:58.136718+00:00",
+        "observedAt": "2026-12-30T21:02:51.313694+00:00",
         "scope": "The directory includes licensed centers and family child care learning homes; available histories currently cover selected centers.",
-        "remaining": 3727
+        "remaining": 3724
       },
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "Records are available for 346 of 4,073 listed providers, plus one saved provider outside that snapshot. Twenty-four histories and 190 reports were added since work resumed.",
+          "detail": "Records are available for 349 of 4,073 listed providers, plus one saved provider outside that snapshot. Twenty-seven histories and 207 reports were added since work resumed.",
           "nextAction": "Continue eligible providers under the existing source limits; keep held originals and prior records."
         },
         {
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "Independent checks confirm 347 provider histories and 2,555 reports. Five more histories have completed public and private acceptance; prior published records remain.",
+          "detail": "Independent checks confirm 350 provider histories and 2,572 reports. Three more histories have completed public and private acceptance; prior published records remain.",
           "nextAction": "Keep published histories available while growing verified coverage."
         },
         {
@@ -79,7 +79,7 @@
           "nextAction": "Keep the preview available while finishing Georgia’s remaining gates. Submitted build 102 stays in Apple review."
         }
       ],
-      "workingOn": "Five more verified histories are available. The next seven eligible providers are being checked; held reports and their last-good records remain protected.",
+      "workingOn": "Three more verified histories are available. The next eligible providers are prepared while Florida’s one-report source check is coordinated; held reports and their last-good records remain protected.",
       "partialMilestones": [
         1,
         2,
@@ -2573,5 +2573,5 @@
     }
   ],
   "rendererRevision": "25e9881e0da803d2f8429d34655eb6bbc174c497d1d156cec55039bff82d8e8f",
-  "revision": "3006b8533c71c5b3046f11034b8e3042a9dca4a64d6fe7eee11cd1689908f010"
+  "revision": "a5252b5745fe24d97ffc1d633d8f4b6b8dea8be6b6efb6cd4f7df92eae6f9112"
 }
