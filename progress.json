@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T06:56:14.675517+00:00",
+  "updatedAt": "2026-12-31T07:06:28.110710+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -46,36 +46,36 @@
         {
           "key": "records",
           "label": "Source records",
-          "status": "working",
-          "detail": "Records are available for 360 of 4,073 listed providers, plus one saved history outside that snapshot. Thirty-eight histories and 297 reports were added since work resumed.",
-          "nextAction": "Restore the storage reserve and publish the verified history; preserve held reports and existing records."
+          "status": "blocked",
+          "detail": "Records are available for361of4,073listed providers, plus one saved history outside that snapshot. Adding more now waits on protected recovery-storage capacity.",
+          "nextAction": "Clear the measured backup reserve before expanding collection; keep held source errors and all existing records."
         },
         {
           "key": "api",
           "label": "App connection",
-          "status": "blocked",
-          "detail": "The existing 361-history preview remains live. Compatible server code is deployed, but the next verified history cannot be staged until the required storage reserve is restored.",
-          "nextAction": "Restore the reserve, then finish the existing publication and record-preservation checks."
+          "status": "working",
+          "detail": "The verified362-history preview is live with2,672reports. The accepted ten-report publication is finished; broader integration and monitoring remain incomplete.",
+          "nextAction": "Retain the working preview and continue the remaining gates after the backup reserve is restored."
         },
         {
           "key": "freshness",
           "label": "Daily checks",
-          "status": "working",
-          "detail": "The latest complete 16-provider update cycle passed. The next new-provider group ended with seven accepted histories and nine held; it did not earn a successful-cycle result. Statewide automatic checks and phone alerts remain unfinished.",
-          "nextAction": "Finish the pending history handoff before another new group; automatic Georgia checks and phone alerts remain unfinished."
+          "status": "blocked",
+          "detail": "An earlier finite update cycle passed. Statewide automatic checking and Georgia phone alerts remain unfinished; source holds and retry limits are preserved.",
+          "nextAction": "Restore recovery capacity, then continue the remaining monitored-update and alert rollout gates."
         },
         {
           "key": "iphone",
           "label": "iPhone experience",
           "status": "working",
-          "detail": "Earlier coverage, count and refresh checks passed. Build 103 is now available; Georgia remains a limited preview.",
+          "detail": "Build105 is available with app recovery improvements. Earlier Georgia coverage/count/refresh checks remain accepted; this is still a limited free preview.",
           "nextAction": "Verify the remaining monitoring and Georgia phone-routing rollout before enabling those services."
         },
         {
           "key": "release",
           "label": "TestFlight release",
           "status": "verified",
-          "detail": "Build 103 is independently Apple Testing in the unchanged groups. Georgia remains a limited free preview; monitoring and phone alerts are unfinished.",
+          "detail": "Build105 is independently Apple Testing in the unchanged groups. Georgia remains a limited free preview; monitoring, phone alerts and Plus summaries are unfinished.",
           "nextAction": "Keep the preview available while finishing Georgia’s remaining gates. Submitted build 102 stays in Apple review."
         }
       ],
@@ -1194,7 +1194,7 @@
       "status": "active",
       "completed": 0,
       "scope": "Maryland licensed-center source preparation; records are not available in the app.",
-      "note": "One official profile was reviewed. Its table repeats some inspection links across findings; an original report failed to open. Directory totals and full-report coverage are not yet verified.",
+      "note": "One official center profile was reviewed. Repeated inspection links are preserved. No original report has been captured; recent access checks did not establish a terminal source response or statewide totals.",
       "providers": null,
       "tracks": [
         {
@@ -1202,7 +1202,7 @@
           "label": "Source records",
           "status": "blocked",
           "detail": "Profile metadata is understood for one center; no original report has been captured or verified.",
-          "nextAction": "Resolve the observed report-opening failure and verify one original’s identity, dates and privacy before adding records."
+          "nextAction": "Establish working original access, then verify one original’s identity, dates and privacy before adding records."
         },
         {
           "key": "api",
@@ -2581,5 +2581,5 @@
     }
   ],
   "rendererRevision": "629c45c12b7ad7554f3e16761b1c0e3e2fc8f299161a1ec7a3450f7d1d49fe58",
-  "revision": "5fc92f611db8fab34b99d39c8a38582ccc5da10527339d7da892fc3a7f4db4b5"
+  "revision": "d8e7290d336393dcf92d1ffabfd5ff323c4af682f0d6a4db4f8f379767258a32"
 }
