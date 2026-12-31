@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T20:00:47.043125+00:00",
+  "updatedAt": "2026-12-31T21:06:19.726735+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -10,11 +10,11 @@
   "lastState": "NY",
   "latestBeta": {
     "version": "1.2.1",
-    "build": 109,
-    "verifiedAt": "2026-12-31T16:09:48.933156+00:00",
-    "note": "Available in TestFlight: selected state wording in Florida’s one-provider saved-report preview. Plus remains easy to find from Home and Discover; the basic app stays free. The separate public108/Plus submission is still waiting for Apple review."
+    "build": 110,
+    "verifiedAt": "2026-12-31T21:06:19.726735+00:00",
+    "note": "Available in TestFlight: a shortcut to state-listed findings in Florida’s limited saved-report preview. All checklist items and original-report controls remain. The basic app stays free; no new state coverage or Plus coverage is added. Pending public108 is unchanged."
   },
-  "latestUpdate": "All four existing-state checkers are restored. South Carolina keeps an incomplete directory listing on hold while checking known providers. Georgia now has364 histories/2,704 reports:363 of4,071 listed providers,3,708 remaining, plus one saved outside. TestFlight109 remains available; public108 waits for Apple review.",
+  "latestUpdate": "TestFlight110 is available with an easier way to reach Florida’s state-listed findings. All four existing-state checkers are restored; source-specific holds can delay updates. Georgia has364 histories/2,704 reports:363 of4,071 listed providers,3,708 remaining, plus one saved outside.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -2583,5 +2583,5 @@
     }
   ],
   "rendererRevision": "629c45c12b7ad7554f3e16761b1c0e3e2fc8f299161a1ec7a3450f7d1d49fe58",
-  "revision": "798a23bf030d58f641c8f17d36722d73e46c9ebf18ca7c501eb52355372260ae"
+  "revision": "6aca7f72814e86d010574822da506cfd17a88d9fab56ec3c91144a9f3ca23382"
 }
