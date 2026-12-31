@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T14:39:29.804678+00:00",
+  "updatedAt": "2026-12-31T15:29:23.438145+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -254,15 +254,15 @@
       "status": "available",
       "completed": 6,
       "scope": "Virginia public child care records.",
-      "note": "Available in the current beta. Reliability monitoring continues.",
+      "note": "Saved records remain available. A current directory check passed; three listed providers still need a saved baseline, and ongoing source checking is being recovered.",
       "providers": {
-        "available": 5478,
-        "total": 5478,
-        "additionalSaved": 12,
-        "directoryAsOf": "2026-12-27T20:52:49.289873+00:00",
-        "observedAt": "2026-12-28T02:14:42.031765+00:00",
-        "scope": "Virginia public child care directory.",
-        "remaining": 0
+        "available": 5470,
+        "total": 5473,
+        "additionalSaved": 20,
+        "directoryAsOf": "2026-12-31T15:16:46.917632+00:00",
+        "observedAt": "2026-12-31T15:29:23.436690+00:00",
+        "scope": "Current Virginia directory; additional saved histories outside this snapshot are retained. Absence from the directory does not establish closure.",
+        "remaining": 3
       },
       "tracks": [
         {
@@ -283,8 +283,8 @@
           "key": "freshness",
           "label": "Daily checks",
           "status": "blocked",
-          "detail": "A startup failure was found in the previously configured collectors. Current automatic checking has not been verified; saved records remain available.",
-          "nextAction": "Identify the active checking path and verify recovery while preserving saved records and source retry limits."
+          "detail": "One current directory check passed and saved records were preserved. This does not establish current inspection histories or restored automatic daily checking.",
+          "nextAction": "Restore the ongoing checking path using the worker, then verify actual provider/report updates and sustained operation."
         },
         {
           "key": "iphone",
@@ -2583,5 +2583,5 @@
     }
   ],
   "rendererRevision": "629c45c12b7ad7554f3e16761b1c0e3e2fc8f299161a1ec7a3450f7d1d49fe58",
-  "revision": "a4cfcdce091060fd189b394134cc6d03b747fdf0a582d7971c309c1f9863de11"
+  "revision": "9ffc020b4e9702ca994b19c9f5f6fe451c7262a951ffbdc6904d19f14c1b906c"
 }
