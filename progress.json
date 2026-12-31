@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T14:05:04.705903+00:00",
+  "updatedAt": "2026-12-31T14:23:16.973150+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -99,7 +99,7 @@
       "status": "active",
       "completed": 0,
       "scope": "Limited free Florida preview: one DCF center and one saved original; statewide coverage is incomplete.",
-      "note": "Available in TestFlight104 through Discover. Other licensing authorities, complete histories and additional report details remain unverified. No Florida automatic checking, alerts or Plus summaries.",
+      "note": "Available in the current TestFlight, first delivered in104. Other authorities, complete histories and additional report details remain unfinished. No Florida automatic checking, alerts or Plus summaries.",
       "providers": {
         "available": 1,
         "total": 11915,
@@ -114,8 +114,8 @@
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "The new original’s checklist status and labeled finding section have been matched to the saved source. Narrative and correction details are not included in this preview.",
-          "nextAction": "Use the accepted saved original for the connected preview; no repeat download is needed for this step."
+          "detail": "Three reviewed description lines match the full retained original and a separate test Store. These extra lines are not in the app yet.",
+          "nextAction": "Finish the strict read-only reader and iPhone flow before publishing the reviewed lines; no repeat download is needed."
         },
         {
           "key": "api",
@@ -142,11 +142,11 @@
           "key": "release",
           "label": "TestFlight release",
           "status": "working",
-          "detail": "TestFlight104 is verified Testing in the existing groups with the limited free preview. This does not complete Florida’s six full-launch milestones.",
+          "detail": "The limited free preview introduced in104 remains enabled in verified TestFlight108. Florida’s six full-launch milestones are still incomplete.",
           "nextAction": "Continue broader source and monitoring prerequisites without implying complete state coverage."
         }
       ],
-      "workingOn": "Preserving the verified limited preview while preparing broader source coverage within existing capacity.",
+      "workingOn": "Preparing explicitly reviewed description lines. The retained original and separate test Store now pass; app-reader work is next.",
       "partialMilestones": [],
       "verifiedMilestones": []
     },
@@ -2583,5 +2583,5 @@
     }
   ],
   "rendererRevision": "629c45c12b7ad7554f3e16761b1c0e3e2fc8f299161a1ec7a3450f7d1d49fe58",
-  "revision": "05979a3dd098af674a51d260986b95f270c0f6987f4afd8a5c1b8741a4f9bb02"
+  "revision": "27ac59871ad09765364617f77b900b6e03afa89fb7f1275070b2d7de9869c51d"
 }
