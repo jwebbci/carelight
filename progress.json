@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T16:30:56.890617+00:00",
+  "updatedAt": "2026-12-31T16:51:43.449143+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -14,7 +14,7 @@
     "verifiedAt": "2026-12-31T16:09:48.933156+00:00",
     "note": "Available in TestFlight: selected state wording in Florida’s one-provider saved-report preview. Plus remains easy to find from Home and Discover; the basic app stays free. The separate public108/Plus submission is still waiting for Apple review."
   },
-  "latestUpdate": "TestFlight109 is available with reviewed Florida wording. Public108 remains in Apple review. Virginia’s existing automatic checking is now running through the worker and has passed actual source work plus a fresh heartbeat. Continued operation is being observed. Texas, California-centers and South Carolina checking still need recovery before more Georgia providers are added.",
+  "latestUpdate": "TestFlight109 is available with reviewed Florida wording. Public108 remains in Apple review. Virginia and Texas automatic checking are running through the worker; Texas completed50provider checks with no failures in its startup observation. Continued operation is being observed. California-centers and South Carolina checking still need recovery before more Georgia providers are added.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -254,7 +254,7 @@
       "status": "available",
       "completed": 6,
       "scope": "Virginia public child care records.",
-      "note": "Saved records remain available. A current directory check passed; three listed providers still need a saved baseline, and ongoing source checking is being recovered.",
+      "note": "Saved records remain available. Worker-backed automatic checking is restored; three current directory providers still need a saved baseline, and sustained checking remains under observation.",
       "providers": {
         "available": 5470,
         "total": 5473,
@@ -318,7 +318,7 @@
       "status": "available",
       "completed": 6,
       "scope": "Texas public child care records.",
-      "note": "Available in the current beta. State-specific pending results remain visible.",
+      "note": "Saved records remain available. Worker-backed automatic checking is restored; held and pending source results remain visible.",
       "providers": {
         "available": 14258,
         "total": 14258,
@@ -346,9 +346,9 @@
         {
           "key": "freshness",
           "label": "Daily checks",
-          "status": "blocked",
-          "detail": "A startup failure was found in the previously configured collectors. Current automatic checking has not been verified; saved records remain available.",
-          "nextAction": "Identify the active checking path and verify recovery while preserving saved records and source retry limits."
+          "status": "working",
+          "detail": "The normal worker-backed checker completed50provider checks with no failures and remained running with fresh heartbeats. A full sustained daily cycle is still under observation.",
+          "nextAction": "Observe continued operation and preserve source holds/backoff while recovering California-centers and South Carolina checking."
         },
         {
           "key": "iphone",
@@ -2583,5 +2583,5 @@
     }
   ],
   "rendererRevision": "629c45c12b7ad7554f3e16761b1c0e3e2fc8f299161a1ec7a3450f7d1d49fe58",
-  "revision": "09b838ac1e8590aaedeab3b00cc87be24d6763ad639f56168671c33c633d1c22"
+  "revision": "fba947d8f06fcd977994acefc05e94adecf1a52b983921b48cf82b2e7857ca72"
 }
