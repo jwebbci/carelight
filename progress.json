@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T15:29:23.438145+00:00",
+  "updatedAt": "2026-12-31T16:10:45.492696+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -9,12 +9,12 @@
   ],
   "lastState": "NY",
   "latestBeta": {
-    "version": "1.2.0",
-    "build": 108,
-    "verifiedAt": "2026-12-31T13:52:53.148642+00:00",
-    "note": "Available in TestFlight: find Plus directly from Home or Discover, with a clear monthly subscription option. The basic app stays free.108 and optional Plus are waiting for Apple review, with expedited review confirmed."
+    "version": "1.2.1",
+    "build": 109,
+    "verifiedAt": "2026-12-31T16:09:48.933156+00:00",
+    "note": "Available in TestFlight: selected state wording in Florida’s one-provider saved-report preview. Plus remains easy to find from Home and Discover; the basic app stays free. The separate public108/Plus submission is still waiting for Apple review."
   },
-  "latestUpdate": "TestFlight108 is available with a labeled Plus button on Home and Discover. The basic app stays free; Apple confirmed expedited review of the matching public update. Georgia’s current recovery copy is verified and server space restored. Existing-state checking needs recovery before more Georgia providers are added. Florida remains a limited free preview.",
+  "latestUpdate": "TestFlight109 is available with reviewed Florida source wording, checked at normal and largest iPhone text sizes. Public108 remains in Apple review. Virginia’s first real worker-based provider check passed; ongoing checking still needs recovery before more Georgia providers are added. Georgia’s recovery copy is verified and its held records remain preserved.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -99,7 +99,7 @@
       "status": "active",
       "completed": 0,
       "scope": "Limited free Florida preview: one DCF center and one saved original; statewide coverage is incomplete.",
-      "note": "Available in the current TestFlight, first delivered in104. Other authorities, complete histories and additional report details remain unfinished. No Florida automatic checking, alerts or Plus summaries.",
+      "note": "Available in TestFlight109: selected wording from the same one DCF center and one saved original. Other authorities and complete histories remain unfinished. No Florida automatic checking, alerts or Plus summaries.",
       "providers": {
         "available": 1,
         "total": 11915,
@@ -114,14 +114,14 @@
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "Three reviewed description lines match the full retained original and a separate test Store. These extra lines are not in the app yet.",
-          "nextAction": "Finish the strict read-only reader and iPhone flow before publishing the reviewed lines; no repeat download is needed."
+          "detail": "Three explicitly reviewed description lines match the retained original and are now visible in109; missing dates and unassessed correction meaning stay qualified.",
+          "nextAction": "Expand only with independently verified source, identity and privacy evidence; the preview remains one provider."
         },
         {
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "Read-only HTTPS catalogue/report and actual iPhone connection verified for the single saved original.",
+          "detail": "Compatible live read-only reader delivers the reviewed lines; existing app responses stay unchanged.",
           "nextAction": "Extend only with independently verified source records; full-state monitoring and alert gates remain open."
         },
         {
@@ -135,18 +135,18 @@
           "key": "iphone",
           "label": "iPhone experience",
           "status": "working",
-          "detail": "Real Discover-to-server flow, source link and return pass at normal and actual maximum text sizes. All tall-card reading captures were manually reviewed.",
+          "detail": "Actual normal/light and largest-system-text/dark report flow passed: source wording, context, original-source control, Done and return. Screenshots reviewed; full accessibility remains separate.",
           "nextAction": "Keep this accepted limited flow; validate additional report formats before expanding support."
         },
         {
           "key": "release",
           "label": "TestFlight release",
           "status": "working",
-          "detail": "The limited free preview introduced in104 remains enabled in verified TestFlight108. Florida’s six full-launch milestones are still incomplete.",
+          "detail": "TestFlight109 is Valid and Testing in the unchanged existing groups. Florida’s six full-launch milestones remain incomplete.",
           "nextAction": "Continue broader source and monitoring prerequisites without implying complete state coverage."
         }
       ],
-      "workingOn": "Preparing explicitly reviewed description lines. The retained original and separate test Store now pass; app-reader work is next.",
+      "workingOn": "Preserving the verified limited reader while broader source formats, histories and monitoring remain unfinished.",
       "partialMilestones": [],
       "verifiedMilestones": []
     },
@@ -283,8 +283,8 @@
           "key": "freshness",
           "label": "Daily checks",
           "status": "blocked",
-          "detail": "One current directory check passed and saved records were preserved. This does not establish current inspection histories or restored automatic daily checking.",
-          "nextAction": "Restore the ongoing checking path using the worker, then verify actual provider/report updates and sustained operation."
+          "detail": "One current directory check and one real worker-based provider check passed. Ongoing automatic checking is not yet restored.",
+          "nextAction": "Make the reviewed worker path the sole normal checking authority, observe actual source success, then verify sustained operation."
         },
         {
           "key": "iphone",
@@ -2583,5 +2583,5 @@
     }
   ],
   "rendererRevision": "629c45c12b7ad7554f3e16761b1c0e3e2fc8f299161a1ec7a3450f7d1d49fe58",
-  "revision": "9ffc020b4e9702ca994b19c9f5f6fe451c7262a951ffbdc6904d19f14c1b906c"
+  "revision": "c495b34b8ee4a9ab28aa928d1e2248fd87a64c3c925aa7b14972d2b5b7fd1af2"
 }
