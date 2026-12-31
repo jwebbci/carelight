@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T02:24:20.609589+00:00",
+  "updatedAt": "2026-12-31T02:37:08.064352+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-30T17:49:55.708060+00:00",
     "note": "Available in TestFlight with clearer messages and Georgia report controls. The basic app stays free. Public build 102 and optional Plus remain in their original Apple review queue; actual purchase and restore remain unconfirmed."
   },
-  "latestUpdate": "Georgia’s compatible server code is deployed; its existing preview stays live. Adding the next verified ten-report history is waiting on the required storage reserve. Florida’s one-report server preview is verified, while screen checks remain unfinished. Build 103 and the original public 102/Plus review are unchanged.",
+  "latestUpdate": "Georgia’s compatible server code is deployed; its next verified ten-report history waits on the storage reserve. Florida’s screen test now reaches the app and identified a source-control touch-target fix. The current preview counts, TestFlight 103 and original public 102/Plus review are unchanged.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -124,9 +124,9 @@
         {
           "key": "iphone",
           "label": "iPhone experience",
-          "status": "blocked",
-          "detail": "The app builds, but simulator launch and test-app checks have prevented a completed screen test. The alternate-device check stopped before installation and preserved existing apps.",
-          "nextAction": "Resolve the specific test-app metadata check, then verify the report, scrolling, source, return and larger-text flow."
+          "status": "working",
+          "detail": "The alternate-device screen test now reaches the report flow. It found that the official-source control is too small to tap comfortably; that fix is next.",
+          "nextAction": "Enlarge the source control, then verify normal and larger-text reading, source opening, return and the real Discover route."
         },
         {
           "key": "release",
@@ -2573,5 +2573,5 @@
     }
   ],
   "rendererRevision": "25e9881e0da803d2f8429d34655eb6bbc174c497d1d156cec55039bff82d8e8f",
-  "revision": "8cbdd0e9423fd6d13fb9077e89ef1f8a49bc066be896c47df0055c62d5646ee8"
+  "revision": "08c8ad31bdcd0d74ff74360f8b87ee39842c44bcd52fa3522d0cc4ba609311fa"
 }
