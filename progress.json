@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T17:29:00.606048+00:00",
+  "updatedAt": "2026-12-31T20:00:47.043125+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -14,7 +14,7 @@
     "verifiedAt": "2026-12-31T16:09:48.933156+00:00",
     "note": "Available in TestFlight: selected state wording in Florida’s one-provider saved-report preview. Plus remains easy to find from Home and Discover; the basic app stays free. The separate public108/Plus submission is still waiting for Apple review."
   },
-  "latestUpdate": "Virginia, Texas and California-centers automatic checkers are running through the worker again. Source holds preserve saved histories; sustained daily operation is still being observed. South Carolina recovery is next. TestFlight109 remains available, and the separate public108 update is still waiting for Apple review.",
+  "latestUpdate": "All four existing-state checkers are restored. South Carolina keeps an incomplete directory listing on hold while checking known providers. Georgia now has364 histories/2,704 reports:363 of4,071 listed providers,3,708 remaining, plus one saved outside. TestFlight109 remains available; public108 waits for Apple review.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -33,55 +33,55 @@
       "name": "Georgia",
       "status": "active",
       "completed": 1,
-      "scope": "Growing Georgia preview: 362 provider histories and 2,672 saved reports. Selected centers are available; statewide coverage and automatic monitoring remain unfinished.",
-      "note": "The current recovery copy is verified and space restored. Existing-state checking needs recovery before more providers are added; statewide checking, Georgia alerts and Plus summaries remain unfinished.",
+      "scope": "Growing Georgia preview: 364 provider histories and 2,704 saved reports. Selected centers are available; statewide coverage and automatic monitoring remain unfinished.",
+      "note": "Two more verified histories are available. Existing-state checkers are restored. Georgia coverage, automatic checking, alerts and Plus summaries remain unfinished.",
       "providers": {
-        "available": 361,
-        "total": 4073,
+        "available": 363,
+        "total": 4071,
         "additionalSaved": 1,
-        "directoryAsOf": "2026-12-30T16:48:15Z",
-        "observedAt": "2026-12-31T05:57:20.036118+00:00",
+        "directoryAsOf": "2026-12-31T18:16:41Z",
+        "observedAt": "2026-12-31T20:00:47.043125+00:00",
         "scope": "The directory includes licensed centers and family child care learning homes; available histories currently cover selected centers.",
-        "remaining": 3712
+        "remaining": 3708
       },
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
-          "status": "blocked",
-          "detail": "Records are available for361 of4,073 listed providers, plus one saved history outside that snapshot. The current recovery copy is verified; expansion waits for existing-state checking recovery.",
-          "nextAction": "Recover existing-state checking, then resume verified provider histories."
+          "status": "working",
+          "detail": "Records are available for363 of4,071 listed providers, plus one saved outside that directory. Two new histories and32reports passed the complete handoff.",
+          "nextAction": "Continue the five untouched selected providers after normal source and resource checks; preserve held records."
         },
         {
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "The preview serves 362 histories and 2,672 reports. Its latest ten-report addition is complete; wider coverage and monitoring remain unfinished.",
-          "nextAction": "Keep the working preview available while existing-state checking is recovered."
+          "detail": "The live preview serves364 histories and2,704 reports. The32new reports and both histories passed their source-linked app routes.",
+          "nextAction": "Keep adding verified histories through the existing guarded handoff."
         },
         {
           "key": "freshness",
           "label": "Daily checks",
-          "status": "blocked",
-          "detail": "An earlier finite update cycle passed. Statewide automatic checking and Georgia phone alerts remain unfinished; source holds and retry limits are preserved.",
-          "nextAction": "Recover existing-state checking, then continue Georgia’s remaining monitored-update and alert gates."
+          "status": "working",
+          "detail": "Existing-state checking is restored. Georgia automatic statewide checking and phone alerts remain unfinished; source holds and retry limits stay intact.",
+          "nextAction": "Continue the remaining monitored-update and alert gates without counting initial imports as freshness."
         },
         {
           "key": "iphone",
           "label": "iPhone experience",
           "status": "working",
-          "detail": "Build108 is available with the navigation fix. Earlier Georgia coverage, count and refresh checks remain accepted; this is still a limited free preview.",
+          "detail": "TestFlight109 includes the growing Georgia preview. Existing navigation, source and count checks stay accepted; statewide coverage remains unfinished.",
           "nextAction": "Verify the remaining monitoring and Georgia phone-routing rollout before enabling those services."
         },
         {
           "key": "release",
           "label": "TestFlight release",
           "status": "verified",
-          "detail": "Build108 is available in TestFlight. Georgia remains a free, growing preview. Monitoring, phone alerts and Plus summaries are unfinished.",
+          "detail": "TestFlight109 is available in the existing groups. Georgia remains a free growing preview, outside Plus summaries and automatic phone alerts.",
           "nextAction": "Keep the preview usable while finishing remaining gates; the public108 update is waiting for expedited Apple review."
         }
       ],
-      "workingOn": "Recovering existing-state checking before adding more Georgia providers.",
+      "workingOn": "Adding verified histories from the remaining selected providers while preserving source holds.",
       "partialMilestones": [
         1,
         2,
@@ -474,9 +474,9 @@
         {
           "key": "freshness",
           "label": "Daily checks",
-          "status": "blocked",
-          "detail": "A startup failure was found in the previously configured collectors. Current automatic checking has not been verified; saved records remain available.",
-          "nextAction": "Identify the active checking path and verify recovery while preserving saved records and source retry limits."
+          "status": "working",
+          "detail": "Known-provider checking is restored and independently verified. A directory listing with a missing identifier stays held; saved records remain available.",
+          "nextAction": "Observe normal checks and preserve the directory source hold and retry limits. Sustained daily operation remains under observation."
         },
         {
           "key": "iphone",
@@ -2583,5 +2583,5 @@
     }
   ],
   "rendererRevision": "629c45c12b7ad7554f3e16761b1c0e3e2fc8f299161a1ec7a3450f7d1d49fe58",
-  "revision": "f0fecd85a1fb79d73ec9ff19a95776d3391ab8b971430b88c2517568e095572f"
+  "revision": "798a23bf030d58f641c8f17d36722d73e46c9ebf18ca7c501eb52355372260ae"
 }
