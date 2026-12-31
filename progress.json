@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T06:00:57.306464+00:00",
+  "updatedAt": "2026-12-31T06:56:14.675517+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -8,11 +8,11 @@
   "lastState": "NY",
   "latestBeta": {
     "version": "1.2.0",
-    "build": 104,
-    "verifiedAt": "2026-12-31T05:23:15.322251+00:00",
-    "note": "Available in TestFlight with a free Florida preview: one center and one saved original, with clearer source controls. The basic app stays free. Public102 and optional Plus remain in their original Apple review queue; actual purchase and restore remain unconfirmed."
+    "build": 105,
+    "verifiedAt": "2026-12-31T06:55:45.863681+00:00",
+    "note": "Available in TestFlight: clearer help when a saved summary cannot be opened, with an easier return to free records. The basic app stays free. Florida remains a limited one-center preview; Georgia records are still growing. Public102 and optional Plus review are untouched; purchase and restore remain unconfirmed."
   },
-  "latestUpdate": "Georgia’s next verified history is now live:362histories and2,672saved reports. Its directory counter is361of4,073, plus one additional saved provider. Florida’s limited free preview is available in TestFlight104, with1of11,915dated-roster providers; its roster date is December2. Full-state and monitoring limits remain.",
+  "latestUpdate": "TestFlight105 is available with clearer saved-summary recovery. Georgia has362histories and2,672reports (361of4,073directory providers, plus one saved provider). Florida remains1of11,915dated-roster providers. Maryland source preparation has started; no Maryland reports are available yet.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -1191,18 +1191,18 @@
     {
       "code": "MD",
       "name": "Maryland",
-      "status": "queued",
+      "status": "active",
       "completed": 0,
-      "scope": "Not available in Carelight yet.",
-      "note": "Integration has not started. A source link alone does not mean this state is supported.",
+      "scope": "Maryland licensed-center source preparation; records are not available in the app.",
+      "note": "One official profile was reviewed. Its table repeats some inspection links across findings; an original report failed to open. Directory totals and full-report coverage are not yet verified.",
       "providers": null,
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
-          "status": "not_started",
-          "detail": "This work has not started for this state.",
-          "nextAction": "Begin when this state reaches the active work queue."
+          "status": "blocked",
+          "detail": "Profile metadata is understood for one center; no original report has been captured or verified.",
+          "nextAction": "Resolve the observed report-opening failure and verify one original’s identity, dates and privacy before adding records."
         },
         {
           "key": "api",
@@ -2581,5 +2581,5 @@
     }
   ],
   "rendererRevision": "629c45c12b7ad7554f3e16761b1c0e3e2fc8f299161a1ec7a3450f7d1d49fe58",
-  "revision": "fab31a0c893cec16a6d3160531b5f0daa2683cf74c9d66eea44ac99a026cb72b"
+  "revision": "5fc92f611db8fab34b99d39c8a38582ccc5da10527339d7da892fc3a7f4db4b5"
 }
