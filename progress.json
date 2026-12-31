@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T02:37:08.064352+00:00",
+  "updatedAt": "2026-12-31T04:12:10.231369+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-30T17:49:55.708060+00:00",
     "note": "Available in TestFlight with clearer messages and Georgia report controls. The basic app stays free. Public build 102 and optional Plus remain in their original Apple review queue; actual purchase and restore remain unconfirmed."
   },
-  "latestUpdate": "Georgia’s compatible server code is deployed; its next verified ten-report history waits on the storage reserve. Florida’s screen test now reaches the app and identified a source-control touch-target fix. The current preview counts, TestFlight 103 and original public 102/Plus review are unchanged.",
+  "latestUpdate": "Florida’s saved-report screen now passes reading, retry and return checks at normal and maximum text sizes. Its live Discover connection is being checked. Georgia’s next verified history waits on storage headroom. Preview counts, TestFlight 103 and the original public 102/Plus review are unchanged.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -125,8 +125,8 @@
           "key": "iphone",
           "label": "iPhone experience",
           "status": "working",
-          "detail": "The alternate-device screen test now reaches the report flow. It found that the official-source control is too small to tap comfortably; that fix is next.",
-          "nextAction": "Enlarge the source control, then verify normal and larger-text reading, source opening, return and the real Discover route."
+          "detail": "The saved-report screen passes normal and maximum-text reading, retry, source-link and return checks. The source button is easier to read and tap. The real Discover connection is the remaining screen check.",
+          "nextAction": "Finish the real Discover-to-server journey at normal and maximum text sizes before making this limited free preview available in TestFlight."
         },
         {
           "key": "release",
@@ -2573,5 +2573,5 @@
     }
   ],
   "rendererRevision": "25e9881e0da803d2f8429d34655eb6bbc174c497d1d156cec55039bff82d8e8f",
-  "revision": "08c8ad31bdcd0d74ff74360f8b87ee39842c44bcd52fa3522d0cc4ba609311fa"
+  "revision": "8d64b3e53a78d726bdeceaadb6b03688e22c67f74e87e2bcaaecafda32f0937a"
 }
