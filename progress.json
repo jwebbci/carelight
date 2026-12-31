@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T14:23:16.973150+00:00",
+  "updatedAt": "2026-12-31T14:39:29.804678+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -14,7 +14,7 @@
     "verifiedAt": "2026-12-31T13:52:53.148642+00:00",
     "note": "Available in TestFlight: find Plus directly from Home or Discover, with a clear monthly subscription option. The basic app stays free.108 and optional Plus are waiting for Apple review, with expedited review confirmed."
   },
-  "latestUpdate": "TestFlight108 is available. A labeled Plus button opens its offer directly from Home or Discover. The basic app stays free; the matching App Store update and optional Plus are waiting for review, and Apple confirmed expedited review. Georgia remains362 histories/2,672reports; complete recovery verification and existing-state freshness remain next. Florida remains a limited free preview.",
+  "latestUpdate": "TestFlight108 is available with a labeled Plus button on Home and Discover. The basic app stays free; Apple confirmed expedited review of the matching public update. Georgia’s current recovery copy is verified and server space restored. Existing-state checking needs recovery before more Georgia providers are added. Florida remains a limited free preview.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -34,7 +34,7 @@
       "status": "active",
       "completed": 1,
       "scope": "Growing Georgia preview: 362 provider histories and 2,672 saved reports. Selected centers are available; statewide coverage and automatic monitoring remain unfinished.",
-      "note": "One more history is available. More records are waiting while recovery storage is sorted out; statewide checking, alerts and Georgia Plus summaries are unfinished.",
+      "note": "The current recovery copy is verified and space restored. Existing-state checking needs recovery before more providers are added; statewide checking, Georgia alerts and Plus summaries remain unfinished.",
       "providers": {
         "available": 361,
         "total": 4073,
@@ -49,39 +49,39 @@
           "key": "records",
           "label": "Source records",
           "status": "blocked",
-          "detail": "Records are available for 361 of 4,073 listed providers, plus one saved history outside that snapshot. More providers are waiting on space for a current recovery copy.",
-          "nextAction": "Safely restore space for a current recovery copy, then continue adding verified provider histories."
+          "detail": "Records are available for361 of4,073 listed providers, plus one saved history outside that snapshot. The current recovery copy is verified; expansion waits for existing-state checking recovery.",
+          "nextAction": "Recover existing-state checking, then resume verified provider histories."
         },
         {
           "key": "api",
           "label": "App connection",
           "status": "working",
           "detail": "The preview serves 362 histories and 2,672 reports. Its latest ten-report addition is complete; wider coverage and monitoring remain unfinished.",
-          "nextAction": "Retain the working preview and continue the remaining gates after the backup reserve is restored."
+          "nextAction": "Keep the working preview available while existing-state checking is recovered."
         },
         {
           "key": "freshness",
           "label": "Daily checks",
           "status": "blocked",
           "detail": "An earlier finite update cycle passed. Statewide automatic checking and Georgia phone alerts remain unfinished; source holds and retry limits are preserved.",
-          "nextAction": "Restore recovery capacity, then continue the remaining monitored-update and alert rollout gates."
+          "nextAction": "Recover existing-state checking, then continue Georgia’s remaining monitored-update and alert gates."
         },
         {
           "key": "iphone",
           "label": "iPhone experience",
           "status": "working",
-          "detail": "Build 106 is available with the navigation fix. Earlier Georgia coverage, count and refresh checks remain accepted; this is still a limited free preview.",
+          "detail": "Build108 is available with the navigation fix. Earlier Georgia coverage, count and refresh checks remain accepted; this is still a limited free preview.",
           "nextAction": "Verify the remaining monitoring and Georgia phone-routing rollout before enabling those services."
         },
         {
           "key": "release",
           "label": "TestFlight release",
           "status": "verified",
-          "detail": "Build 106 is available in TestFlight. Georgia remains a free, growing preview. Monitoring, phone alerts and Plus summaries are unfinished.",
-          "nextAction": "Keep the preview usable while finishing its remaining gates. The public update needs App Review follow-up."
+          "detail": "Build108 is available in TestFlight. Georgia remains a free, growing preview. Monitoring, phone alerts and Plus summaries are unfinished.",
+          "nextAction": "Keep the preview usable while finishing remaining gates; the public108 update is waiting for expedited Apple review."
         }
       ],
-      "workingOn": "Waiting for enough protected recovery storage before adding more providers.",
+      "workingOn": "Recovering existing-state checking before adding more Georgia providers.",
       "partialMilestones": [
         1,
         2,
@@ -2583,5 +2583,5 @@
     }
   ],
   "rendererRevision": "629c45c12b7ad7554f3e16761b1c0e3e2fc8f299161a1ec7a3450f7d1d49fe58",
-  "revision": "27ac59871ad09765364617f77b900b6e03afa89fb7f1275070b2d7de9869c51d"
+  "revision": "a4cfcdce091060fd189b394134cc6d03b747fdf0a582d7971c309c1f9863de11"
 }
