@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T01:10:49.132167+00:00",
+  "updatedAt": "2026-12-31T02:24:20.609589+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-30T17:49:55.708060+00:00",
     "note": "Available in TestFlight with clearer messages and Georgia report controls. The basic app stays free. Public build 102 and optional Plus remain in their original Apple review queue; actual purchase and restore remain unconfirmed."
   },
-  "latestUpdate": "Florida’s small read-only server preview is verified for one saved report; it is not in the app yet. Georgia’s held ten-report history passes retained-source validation, with publication still pending. Existing-state automatic checking remains under investigation. Build 103 is available; public 102 and Plus remain in Apple’s original review queue.",
+  "latestUpdate": "Georgia’s compatible server code is deployed; its existing preview stays live. Adding the next verified ten-report history is waiting on the required storage reserve. Florida’s one-report server preview is verified, while screen checks remain unfinished. Build 103 and the original public 102/Plus review are unchanged.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -48,21 +48,21 @@
           "label": "Source records",
           "status": "working",
           "detail": "Records are available for 360 of 4,073 listed providers, plus one saved history outside that snapshot. Thirty-eight histories and 297 reports were added since work resumed.",
-          "nextAction": "Identify the next concrete hold from saved evidence while preserving identity checks and published records."
+          "nextAction": "Restore the storage reserve and publish the verified history; preserve held reports and existing records."
         },
         {
           "key": "api",
           "label": "App connection",
-          "status": "working",
-          "detail": "Independent live and app-data checks confirm 361 histories and 2,662 reports. The seven new histories appear through the server without another app download.",
-          "nextAction": "Keep the verified preview available while growing accepted coverage."
+          "status": "blocked",
+          "detail": "The existing 361-history preview remains live. Compatible server code is deployed, but the next verified history cannot be staged until the required storage reserve is restored.",
+          "nextAction": "Restore the reserve, then finish the existing publication and record-preservation checks."
         },
         {
           "key": "freshness",
           "label": "Daily checks",
           "status": "working",
           "detail": "The latest complete 16-provider update cycle passed. The next new-provider group ended with seven accepted histories and nine held; it did not earn a successful-cycle result. Statewide automatic checks and phone alerts remain unfinished.",
-          "nextAction": "Resolve the concrete held-source prerequisite before another new group; preserve source limits and last-good records."
+          "nextAction": "Finish the pending history handoff before another new group; automatic Georgia checks and phone alerts remain unfinished."
         },
         {
           "key": "iphone",
@@ -79,7 +79,7 @@
           "nextAction": "Keep the preview available while finishing Georgia’s remaining gates. Submitted build 102 stays in Apple review."
         }
       ],
-      "workingOn": "Seven more verified histories are live. Investigating why held reports were refused before selecting the next group.",
+      "workingOn": "Compatible server code is deployed. Publishing one more verified ten-report history is waiting on the required storage reserve.",
       "partialMilestones": [
         1,
         2,
@@ -125,8 +125,8 @@
           "key": "iphone",
           "label": "iPhone experience",
           "status": "blocked",
-          "detail": "The updated offline app builds, but the latest automated run failed during app launch before reaching report checks. Saved video shows the QA screen appeared; the launch-reporting issue is being investigated.",
-          "nextAction": "Use retained launch evidence and a guarded visible review to finish real scrolling, source, return and large-text checks."
+          "detail": "The app builds, but simulator launch and test-app checks have prevented a completed screen test. The alternate-device check stopped before installation and preserved existing apps.",
+          "nextAction": "Resolve the specific test-app metadata check, then verify the report, scrolling, source, return and larger-text flow."
         },
         {
           "key": "release",
@@ -2573,5 +2573,5 @@
     }
   ],
   "rendererRevision": "25e9881e0da803d2f8429d34655eb6bbc174c497d1d156cec55039bff82d8e8f",
-  "revision": "67271c70a368cd4bb21d41cc1ea77581276091159e32703d8fabc7cb19973af0"
+  "revision": "8cbdd0e9423fd6d13fb9077e89ef1f8a49bc066be896c47df0055c62d5646ee8"
 }
