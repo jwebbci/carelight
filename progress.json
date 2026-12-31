@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T21:06:19.726735+00:00",
+  "updatedAt": "2026-12-31T23:52:20.536155+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -14,7 +14,7 @@
     "verifiedAt": "2026-12-31T21:06:19.726735+00:00",
     "note": "Available in TestFlight: a shortcut to state-listed findings in Florida’s limited saved-report preview. All checklist items and original-report controls remain. The basic app stays free; no new state coverage or Plus coverage is added. Pending public108 is unchanged."
   },
-  "latestUpdate": "TestFlight110 is available with an easier way to reach Florida’s state-listed findings. All four existing-state checkers are restored; source-specific holds can delay updates. Georgia has364 histories/2,704 reports:363 of4,071 listed providers,3,708 remaining, plus one saved outside.",
+  "latestUpdate": "Georgia now has 366 provider histories and 2,727 reports: 365 of 4,071 listed providers, 3,706 remaining, plus one saved outside. TestFlight 110 remains available with the Florida findings shortcut. App Store build 108 stays in Apple review; the next Florida format is still being checked.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -33,30 +33,30 @@
       "name": "Georgia",
       "status": "active",
       "completed": 1,
-      "scope": "Growing Georgia preview: 364 provider histories and 2,704 saved reports. Selected centers are available; statewide coverage and automatic monitoring remain unfinished.",
-      "note": "Two more verified histories are available. Existing-state checkers are restored. Georgia coverage, automatic checking, alerts and Plus summaries remain unfinished.",
+      "scope": "Growing Georgia preview: 366 provider histories and 2,727 saved reports. Selected centers are available; statewide coverage and automatic monitoring remain unfinished.",
+      "note": "Two more verified histories and 23 reports are available. Existing-state checkers remain restored. Georgia statewide coverage, automatic checking, alerts and Plus summaries remain unfinished.",
       "providers": {
-        "available": 363,
+        "available": 365,
         "total": 4071,
         "additionalSaved": 1,
         "directoryAsOf": "2026-12-31T18:16:41Z",
-        "observedAt": "2026-12-31T20:00:47.043125+00:00",
+        "observedAt": "2026-12-31T23:52:20.536155+00:00",
         "scope": "The directory includes licensed centers and family child care learning homes; available histories currently cover selected centers.",
-        "remaining": 3708
+        "remaining": 3706
       },
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "Records are available for363 of4,071 listed providers, plus one saved outside that directory. Two new histories and32reports passed the complete handoff.",
-          "nextAction": "Continue the five untouched selected providers after normal source and resource checks; preserve held records."
+          "detail": "Records are available for 365 of 4,071 listed providers, with 3,706 remaining, plus one saved outside the directory. Two new histories and 23 reports passed the complete handoff.",
+          "nextAction": "Continue with the three untouched providers after the current iPhone check finishes; keep held records and source limits."
         },
         {
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "The live preview serves364 histories and2,704 reports. The32new reports and both histories passed their source-linked app routes.",
+          "detail": "The live preview serves 366 histories and 2,727 reports. The 23 new reports and both histories passed independent source-linked app routes.",
           "nextAction": "Keep adding verified histories through the existing guarded handoff."
         },
         {
@@ -70,18 +70,18 @@
           "key": "iphone",
           "label": "iPhone experience",
           "status": "working",
-          "detail": "TestFlight109 includes the growing Georgia preview. Existing navigation, source and count checks stay accepted; statewide coverage remains unfinished.",
+          "detail": "TestFlight 110 includes the growing Georgia preview. Existing navigation, source and count checks stay accepted; statewide coverage remains unfinished.",
           "nextAction": "Verify the remaining monitoring and Georgia phone-routing rollout before enabling those services."
         },
         {
           "key": "release",
           "label": "TestFlight release",
           "status": "verified",
-          "detail": "TestFlight109 is available in the existing groups. Georgia remains a free growing preview, outside Plus summaries and automatic phone alerts.",
-          "nextAction": "Keep the preview usable while finishing remaining gates; the public108 update is waiting for expedited Apple review."
+          "detail": "TestFlight 110 is available in the existing groups. Georgia remains a free growing preview, outside Plus summaries and automatic phone alerts.",
+          "nextAction": "Keep the preview usable while finishing remaining gates; the public build 108 update is waiting for expedited Apple review."
         }
       ],
-      "workingOn": "Adding verified histories from the remaining selected providers while preserving source holds.",
+      "workingOn": "Continuing the original untouched selected providers after source and resource checks, while preserving held records.",
       "partialMilestones": [
         1,
         2,
@@ -2583,5 +2583,5 @@
     }
   ],
   "rendererRevision": "629c45c12b7ad7554f3e16761b1c0e3e2fc8f299161a1ec7a3450f7d1d49fe58",
-  "revision": "6aca7f72814e86d010574822da506cfd17a88d9fab56ec3c91144a9f3ca23382"
+  "revision": "9055bd4f9438faee03f4028b4373d13d4ffc32ed92914aa37f82b87025c8b173"
 }
