@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T00:02:29.184903+00:00",
+  "updatedAt": "2026-12-31T01:10:49.132167+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-30T17:49:55.708060+00:00",
     "note": "Available in TestFlight with clearer messages and Georgia report controls. The basic app stays free. Public build 102 and optional Plus remain in their original Apple review queue; actual purchase and restore remain unconfirmed."
   },
-  "latestUpdate": "Seven more Georgia histories are live: 361 histories and 2,662 reports, covering 360 of 4,073 listed providers, with 3,713 remaining plus one saved history outside the list. Florida’s rolling client checks passed; connected screens and deployment are next. Current automatic checking for four previously supported states is being investigated. Build 103 remains available; public 102 and Plus keep their original Apple review queue.",
+  "latestUpdate": "Florida’s small read-only server preview is verified for one saved report; it is not in the app yet. Georgia’s held ten-report history passes retained-source validation, with publication still pending. Existing-state automatic checking remains under investigation. Build 103 is available; public 102 and Plus remain in Apple’s original review queue.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -97,7 +97,7 @@
       "status": "active",
       "completed": 0,
       "scope": "Florida child care source preparation; records are not available in the app.",
-      "note": "Florida is not available in the app yet. Three original DCF reports have been obtained and matched to their printed provider and date; local licensing authorities and additional report details still need verification.",
+      "note": "The limited server preview now serves one saved DCF center report. Florida is not available in the app yet. Other licensing authorities, complete histories and additional report details remain unverified.",
       "providers": null,
       "tracks": [
         {
@@ -111,8 +111,8 @@
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "The rolling report-list and report-read routes pass focused checks and remain off. Florida automatic checking, alerts and Plus stay unavailable.",
-          "nextAction": "Verify the small read-only deployment and actual secure app connection without changing existing record services."
+          "detail": "The small read-only server preview is deployed and independently verified over HTTPS for one provider and one original. Existing app services are preserved.",
+          "nextAction": "Verify the actual app connection through Discover; full-state automatic checking, alerts and Plus are not included."
         },
         {
           "key": "freshness",
@@ -124,9 +124,9 @@
         {
           "key": "iphone",
           "label": "iPhone experience",
-          "status": "working",
-          "detail": "Normal-size reading passed. Largest-text controls passed, but the complete child-detail section still needs a visual check in the connected flow. Florida has no app entry yet.",
-          "nextAction": "Verify list, report, real scrolling, source opening, return and unavailable states in the connected preview."
+          "status": "blocked",
+          "detail": "The updated offline app builds, but the latest automated run failed during app launch before reaching report checks. Saved video shows the QA screen appeared; the launch-reporting issue is being investigated.",
+          "nextAction": "Use retained launch evidence and a guarded visible review to finish real scrolling, source, return and large-text checks."
         },
         {
           "key": "release",
@@ -136,7 +136,7 @@
           "nextAction": "Begin when this state reaches the active work queue."
         }
       ],
-      "workingOn": "Connecting the reviewed saved-report reader to a limited free preview, with records added through the server.",
+      "workingOn": "Finishing the actual iPhone and Discover flow before releasing the limited free saved-report preview.",
       "partialMilestones": [],
       "verifiedMilestones": []
     },
@@ -2573,5 +2573,5 @@
     }
   ],
   "rendererRevision": "25e9881e0da803d2f8429d34655eb6bbc174c497d1d156cec55039bff82d8e8f",
-  "revision": "73411a090570900b9f2c3898ed3df738da37cbe82d7f992c7d344ca3f3715538"
+  "revision": "67271c70a368cd4bb21d41cc1ea77581276091159e32703d8fabc7cb19973af0"
 }
