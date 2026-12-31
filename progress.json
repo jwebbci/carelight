@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T04:12:10.231369+00:00",
+  "updatedAt": "2026-12-31T05:23:15.322251+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -8,11 +8,11 @@
   "lastState": "NY",
   "latestBeta": {
     "version": "1.2.0",
-    "build": 103,
-    "verifiedAt": "2026-12-30T17:49:55.708060+00:00",
-    "note": "Available in TestFlight with clearer messages and Georgia report controls. The basic app stays free. Public build 102 and optional Plus remain in their original Apple review queue; actual purchase and restore remain unconfirmed."
+    "build": 104,
+    "verifiedAt": "2026-12-31T05:23:15.322251+00:00",
+    "note": "Available in TestFlight with a free Florida preview: one center and one saved original, with clearer source controls. The basic app stays free. Public102 and optional Plus remain in their original Apple review queue; actual purchase and restore remain unconfirmed."
   },
-  "latestUpdate": "Florida’s saved-report screen now passes reading, retry and return checks at normal and maximum text sizes. Its live Discover connection is being checked. Georgia’s next verified history waits on storage headroom. Preview counts, TestFlight 103 and the original public 102/Plus review are unchanged.",
+  "latestUpdate": "TestFlight104 now includes the limited free Florida preview through Discover. Its real server-connected flow passes at normal and maximum text sizes. Georgia’s next verified history still waits on storage headroom. Full Florida coverage, automatic checking, alerts and Plus summaries are not available.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -24,7 +24,7 @@
   "progressMeaning": "Bars count six launch milestones, not hours remaining or the share of every inspection collected. Each milestone needs its own verification. Available states have different source limits; ongoing monitoring is not a promise of perfect reliability.",
   "refreshMeaning": "This page checks for published updates every minute. The timestamp changes only when a progress update is published; it is not a live activity feed.",
   "providerMeaning": "Provider counters show available records within each dated directory snapshot—not every inspection checked. Remaining means directory providers not yet available. Saved providers outside the snapshot are listed separately; totals may change.",
-  "expansionNote": "Georgia work and app improvements have resumed together. Florida source preparation is next, within existing server capacity. Android remains paused.",
+  "expansionNote": "Georgia work, Florida’s limited free preview and app improvements are progressing within existing server capacity. Android remains paused.",
   "states": [
     {
       "code": "GA",
@@ -96,8 +96,8 @@
       "name": "Florida",
       "status": "active",
       "completed": 0,
-      "scope": "Florida child care source preparation; records are not available in the app.",
-      "note": "The limited server preview now serves one saved DCF center report. Florida is not available in the app yet. Other licensing authorities, complete histories and additional report details remain unverified.",
+      "scope": "Limited free Florida preview: one DCF center and one saved original; statewide coverage is incomplete.",
+      "note": "Available in TestFlight104 through Discover. Other licensing authorities, complete histories and additional report details remain unverified. No Florida automatic checking, alerts or Plus summaries.",
       "providers": null,
       "tracks": [
         {
@@ -111,8 +111,8 @@
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "The small read-only server preview is deployed and independently verified over HTTPS for one provider and one original. Existing app services are preserved.",
-          "nextAction": "Verify the actual app connection through Discover; full-state automatic checking, alerts and Plus are not included."
+          "detail": "Read-only HTTPS catalogue/report and actual iPhone connection verified for the single saved original.",
+          "nextAction": "Extend only with independently verified source records; full-state monitoring and alert gates remain open."
         },
         {
           "key": "freshness",
@@ -125,18 +125,18 @@
           "key": "iphone",
           "label": "iPhone experience",
           "status": "working",
-          "detail": "The saved-report screen passes normal and maximum-text reading, retry, source-link and return checks. The source button is easier to read and tap. The real Discover connection is the remaining screen check.",
-          "nextAction": "Finish the real Discover-to-server journey at normal and maximum text sizes before making this limited free preview available in TestFlight."
+          "detail": "Real Discover-to-server flow, source link and return pass at normal and actual maximum text sizes. All tall-card reading captures were manually reviewed.",
+          "nextAction": "Keep this accepted limited flow; validate additional report formats before expanding support."
         },
         {
           "key": "release",
           "label": "TestFlight release",
-          "status": "not_started",
-          "detail": "This work has not started for this state.",
-          "nextAction": "Begin when this state reaches the active work queue."
+          "status": "working",
+          "detail": "TestFlight104 is verified Testing in the existing groups with the limited free preview. This does not complete Florida’s six full-launch milestones.",
+          "nextAction": "Continue broader source and monitoring prerequisites without implying complete state coverage."
         }
       ],
-      "workingOn": "Finishing the actual iPhone and Discover flow before releasing the limited free saved-report preview.",
+      "workingOn": "Preserving the verified limited preview while preparing broader source coverage within existing capacity.",
       "partialMilestones": [],
       "verifiedMilestones": []
     },
@@ -2573,5 +2573,5 @@
     }
   ],
   "rendererRevision": "25e9881e0da803d2f8429d34655eb6bbc174c497d1d156cec55039bff82d8e8f",
-  "revision": "8d64b3e53a78d726bdeceaadb6b03688e22c67f74e87e2bcaaecafda32f0937a"
+  "revision": "88786554720b68b8ce89c358036fafcf0b82a9356c33f0eb0827d6baa631812e"
 }
