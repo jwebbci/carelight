@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T05:23:15.322251+00:00",
+  "updatedAt": "2026-12-31T06:00:57.306464+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-31T05:23:15.322251+00:00",
     "note": "Available in TestFlight with a free Florida preview: one center and one saved original, with clearer source controls. The basic app stays free. Public102 and optional Plus remain in their original Apple review queue; actual purchase and restore remain unconfirmed."
   },
-  "latestUpdate": "TestFlight104 now includes the limited free Florida preview through Discover. Its real server-connected flow passes at normal and maximum text sizes. Georgia’s next verified history still waits on storage headroom. Full Florida coverage, automatic checking, alerts and Plus summaries are not available.",
+  "latestUpdate": "Georgia’s next verified history is now live:362histories and2,672saved reports. Its directory counter is361of4,073, plus one additional saved provider. Florida’s limited free preview is available in TestFlight104, with1of11,915dated-roster providers; its roster date is December2. Full-state and monitoring limits remain.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,16 +31,16 @@
       "name": "Georgia",
       "status": "active",
       "completed": 1,
-      "scope": "Limited Georgia preview: 361 provider histories and 2,662 saved reports. Histories currently cover selected licensed centers; statewide coverage and automatic monitoring are unfinished.",
-      "note": "Open Explore Georgia records in Discover. Follows and the Georgia inbox are preview features; automatic checks and phone alerts are not available for Georgia yet.",
+      "scope": "Limited Georgia preview:362provider histories and2,672saved reports. Selected centers are available; statewide coverage and automatic monitoring remain unfinished.",
+      "note": "The accepted ten-report history completed public/private/index handoff after safe public-only space recovery. Larger backup storage and existing-state freshness recovery remain open; no full-state completion or Georgia Plus claim.",
       "providers": {
-        "available": 360,
+        "available": 361,
         "total": 4073,
         "additionalSaved": 1,
         "directoryAsOf": "2026-12-30T16:48:15Z",
-        "observedAt": "2026-12-31T00:02:29.184903+00:00",
+        "observedAt": "2026-12-31T05:57:20.036118+00:00",
         "scope": "The directory includes licensed centers and family child care learning homes; available histories currently cover selected centers.",
-        "remaining": 3713
+        "remaining": 3712
       },
       "tracks": [
         {
@@ -79,7 +79,7 @@
           "nextAction": "Keep the preview available while finishing Georgia’s remaining gates. Submitted build 102 stays in Apple review."
         }
       ],
-      "workingOn": "Compatible server code is deployed. Publishing one more verified ten-report history is waiting on the required storage reserve.",
+      "workingOn": "Reviewing continuing storage/backup and existing-state freshness dependencies before further collection.",
       "partialMilestones": [
         1,
         2,
@@ -98,7 +98,15 @@
       "completed": 0,
       "scope": "Limited free Florida preview: one DCF center and one saved original; statewide coverage is incomplete.",
       "note": "Available in TestFlight104 through Discover. Other licensing authorities, complete histories and additional report details remain unverified. No Florida automatic checking, alerts or Plus summaries.",
-      "providers": null,
+      "providers": {
+        "available": 1,
+        "total": 11915,
+        "additionalSaved": 0,
+        "observedAt": "2026-12-31T05:23:15.322251+00:00",
+        "directoryAsOf": "2026-12-02",
+        "scope": "DCF-published roster as of Dec2; one center has one saved report. Other authorities and complete histories remain unverified.",
+        "remaining": 11914
+      },
       "tracks": [
         {
           "key": "records",
@@ -2572,6 +2580,6 @@
       "verifiedMilestones": []
     }
   ],
-  "rendererRevision": "25e9881e0da803d2f8429d34655eb6bbc174c497d1d156cec55039bff82d8e8f",
-  "revision": "88786554720b68b8ce89c358036fafcf0b82a9356c33f0eb0827d6baa631812e"
+  "rendererRevision": "629c45c12b7ad7554f3e16761b1c0e3e2fc8f299161a1ec7a3450f7d1d49fe58",
+  "revision": "fab31a0c893cec16a6d3160531b5f0daa2683cf74c9d66eea44ac99a026cb72b"
 }
