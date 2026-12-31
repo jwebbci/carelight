@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T22:15:04.632693Z",
+  "updatedAt": "2026-12-31T00:02:29.184903+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -12,7 +12,7 @@
     "verifiedAt": "2026-12-30T17:49:55.708060+00:00",
     "note": "Available in TestFlight with clearer messages and Georgia report controls. The basic app stays free. Public build 102 and optional Plus remain in their original Apple review queue; actual purchase and restore remain unconfirmed."
   },
-  "latestUpdate": "Georgia’s daily update handoff passed; the last verified catalogue remains 354 saved histories and 2,604 reports. Florida captured its next original successfully and both existing report readers pass at normal and maximum text sizes. Its new finding layout and app connection remain in progress. Build 103 is available in TestFlight; submitted 102 and Plus remain in their original Apple review queue.",
+  "latestUpdate": "Seven more Georgia histories are live: 361 histories and 2,662 reports, covering 360 of 4,073 listed providers, with 3,713 remaining plus one saved history outside the list. Florida’s rolling client checks passed; connected screens and deployment are next. Current automatic checking for four previously supported states is being investigated. Build 103 remains available; public 102 and Plus keep their original Apple review queue.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -31,38 +31,38 @@
       "name": "Georgia",
       "status": "active",
       "completed": 1,
-      "scope": "Limited Georgia preview: 354 providers and 2,604 saved reports. Histories currently cover selected licensed centers; statewide coverage and automatic monitoring are unfinished.",
+      "scope": "Limited Georgia preview: 361 provider histories and 2,662 saved reports. Histories currently cover selected licensed centers; statewide coverage and automatic monitoring are unfinished.",
       "note": "Open Explore Georgia records in Discover. Follows and the Georgia inbox are preview features; automatic checks and phone alerts are not available for Georgia yet.",
       "providers": {
-        "available": 353,
+        "available": 360,
         "total": 4073,
         "additionalSaved": 1,
         "directoryAsOf": "2026-12-30T16:48:15Z",
-        "observedAt": "2026-12-30T21:35:30.161991+00:00",
+        "observedAt": "2026-12-31T00:02:29.184903+00:00",
         "scope": "The directory includes licensed centers and family child care learning homes; available histories currently cover selected centers.",
-        "remaining": 3720
+        "remaining": 3713
       },
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "Records are available for 353 of 4,073 listed providers, plus one saved provider outside that snapshot. Thirty-one histories and 239 reports were added since work resumed.",
-          "nextAction": "Continue eligible providers under the existing source limits; keep held originals and prior records."
+          "detail": "Records are available for 360 of 4,073 listed providers, plus one saved history outside that snapshot. Thirty-eight histories and 297 reports were added since work resumed.",
+          "nextAction": "Identify the next concrete hold from saved evidence while preserving identity checks and published records."
         },
         {
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "Independent checks confirm 354 provider histories and 2,604 reports. Four more histories have completed public and private acceptance; prior published records remain.",
-          "nextAction": "Keep published histories available while growing verified coverage."
+          "detail": "Independent live and app-data checks confirm 361 histories and 2,662 reports. The seven new histories appear through the server without another app download.",
+          "nextAction": "Keep the verified preview available while growing accepted coverage."
         },
         {
           "key": "freshness",
           "label": "Daily checks",
           "status": "working",
-          "detail": "A previous complete 16-provider source-to-app cycle passed. A new check of 16 existing providers is running; statewide automatic monitoring and phone alerts remain unfinished.",
-          "nextAction": "Continue verified expansion while preserving source limits, held errors and last-good records."
+          "detail": "The latest complete 16-provider update cycle passed. The next new-provider group ended with seven accepted histories and nine held; it did not earn a successful-cycle result. Statewide automatic checks and phone alerts remain unfinished.",
+          "nextAction": "Resolve the concrete held-source prerequisite before another new group; preserve source limits and last-good records."
         },
         {
           "key": "iphone",
@@ -79,7 +79,7 @@
           "nextAction": "Keep the preview available while finishing Georgia’s remaining gates. Submitted build 102 stays in Apple review."
         }
       ],
-      "workingOn": "Four more verified histories are available. Checking existing records before the next additions; held reports and last-good records remain protected.",
+      "workingOn": "Seven more verified histories are live. Investigating why held reports were refused before selecting the next group.",
       "partialMilestones": [
         1,
         2,
@@ -104,15 +104,15 @@
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "The corrected date control captured the selected original successfully. Its nested finding section needs a faithful reader before publication.",
-          "nextAction": "Check that section from the saved original without downloading it again."
+          "detail": "The new original’s checklist status and labeled finding section have been matched to the saved source. Narrative and correction details are not included in this preview.",
+          "nextAction": "Use the accepted saved original for the connected preview; no repeat download is needed for this step."
         },
         {
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "An optional report route passes shared service checks and remains off. No Florida service is enabled.",
-          "nextAction": "Connect reviewed report results after the new finding layout and publication scope pass."
+          "detail": "The rolling report-list and report-read routes pass focused checks and remain off. Florida automatic checking, alerts and Plus stay unavailable.",
+          "nextAction": "Verify the small read-only deployment and actual secure app connection without changing existing record services."
         },
         {
           "key": "freshness",
@@ -125,8 +125,8 @@
           "key": "iphone",
           "label": "iPhone experience",
           "status": "working",
-          "detail": "Both saved report formats pass normal and maximum text-size reading, source controls and returning from the screen. Florida still has no app entry.",
-          "nextAction": "Verify the actual connected flow after the source and service are ready."
+          "detail": "Normal-size reading passed. Largest-text controls passed, but the complete child-detail section still needs a visual check in the connected flow. Florida has no app entry yet.",
+          "nextAction": "Verify list, report, real scrolling, source opening, return and unavailable states in the connected preview."
         },
         {
           "key": "release",
@@ -136,7 +136,7 @@
           "nextAction": "Begin when this state reaches the active work queue."
         }
       ],
-      "workingOn": "Adding support for the finding layout in the newly captured report, then connecting the verified reader.",
+      "workingOn": "Connecting the reviewed saved-report reader to a limited free preview, with records added through the server.",
       "partialMilestones": [],
       "verifiedMilestones": []
     },
@@ -174,9 +174,9 @@
         {
           "key": "freshness",
           "label": "Daily checks",
-          "status": "working",
-          "detail": "The regular collector is running again and has completed successful source work. Some source checks can still fail; retries remain in place. This does not mean every provider is up to date.",
-          "nextAction": "Watch sustained checking and source errors; preserve accepted recovery and existing retry limits."
+          "status": "blocked",
+          "detail": "A startup failure was found in the previously configured collectors. Current automatic checking has not been verified; saved records remain available.",
+          "nextAction": "Identify the active checking path and verify recovery while preserving saved records and source retry limits."
         },
         {
           "key": "iphone",
@@ -238,9 +238,9 @@
         {
           "key": "freshness",
           "label": "Daily checks",
-          "status": "working",
-          "detail": "The regular collector is running again and has completed successful source work. Some source checks can still fail; retries remain in place. This does not mean every provider is up to date.",
-          "nextAction": "Watch sustained checking and source errors; preserve accepted recovery and existing retry limits."
+          "status": "blocked",
+          "detail": "A startup failure was found in the previously configured collectors. Current automatic checking has not been verified; saved records remain available.",
+          "nextAction": "Identify the active checking path and verify recovery while preserving saved records and source retry limits."
         },
         {
           "key": "iphone",
@@ -302,9 +302,9 @@
         {
           "key": "freshness",
           "label": "Daily checks",
-          "status": "working",
-          "detail": "The regular collector is running again and has completed successful source work. Some source checks can still fail; retries remain in place. This does not mean every provider is up to date.",
-          "nextAction": "Watch sustained checking and source errors; preserve accepted recovery and existing retry limits."
+          "status": "blocked",
+          "detail": "A startup failure was found in the previously configured collectors. Current automatic checking has not been verified; saved records remain available.",
+          "nextAction": "Identify the active checking path and verify recovery while preserving saved records and source retry limits."
         },
         {
           "key": "iphone",
@@ -366,9 +366,9 @@
         {
           "key": "freshness",
           "label": "Daily checks",
-          "status": "working",
-          "detail": "The regular collector is running again and has completed successful source work. Some source checks can still fail; retries remain in place. This does not mean every provider is up to date.",
-          "nextAction": "Watch sustained checking and source errors; preserve accepted recovery and existing retry limits."
+          "status": "blocked",
+          "detail": "A startup failure was found in the previously configured collectors. Current automatic checking has not been verified; saved records remain available.",
+          "nextAction": "Identify the active checking path and verify recovery while preserving saved records and source retry limits."
         },
         {
           "key": "iphone",
@@ -2573,5 +2573,5 @@
     }
   ],
   "rendererRevision": "25e9881e0da803d2f8429d34655eb6bbc174c497d1d156cec55039bff82d8e8f",
-  "revision": "365c9bc91a48a5acb06f777562f3b888a196fb12ad0894e46617fea339ebc86e"
+  "revision": "73411a090570900b9f2c3898ed3df738da37cbe82d7f992c7d344ca3f3715538"
 }
