@@ -1,18 +1,20 @@
 {
-  "updatedAt": "2026-12-31T07:06:28.110710+00:00",
+  "updatedAt": "2026-12-31T07:46:51.223762+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
-    "FL"
+    "FL",
+    "MD",
+    "MA"
   ],
   "lastState": "NY",
   "latestBeta": {
     "version": "1.2.0",
-    "build": 105,
-    "verifiedAt": "2026-12-31T06:55:45.863681+00:00",
-    "note": "Available in TestFlight: clearer help when a saved summary cannot be opened, with an easier return to free records. The basic app stays free. Florida remains a limited one-center preview; Georgia records are still growing. Public102 and optional Plus review are untouched; purchase and restore remain unconfirmed."
+    "build": 106,
+    "verifiedAt": "2026-12-31T07:41:32.284236+00:00",
+    "note": "Available in TestFlight: Find a provider now returns to search from an empty visit-plan list, even if another provider was left open. Your saved work is preserved, and the basic app stays free. The submitted App Store update needs review follow-up; the live App Store version is unchanged."
   },
-  "latestUpdate": "TestFlight105 is available with clearer saved-summary recovery. Georgia has362histories and2,672reports (361of4,073directory providers, plus one saved provider). Florida remains1of11,915dated-roster providers. Maryland source preparation has started; no Maryland reports are available yet.",
+  "latestUpdate": "TestFlight 106 is available with a verified provider-search navigation fix. Georgia has 362 histories and 2,672 reports; further expansion waits on protected recovery storage. Florida remains a limited free preview. Maryland and Massachusetts source preparation is underway.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -24,15 +26,15 @@
   "progressMeaning": "Bars count six launch milestones, not hours remaining or the share of every inspection collected. Each milestone needs its own verification. Available states have different source limits; ongoing monitoring is not a promise of perfect reliability.",
   "refreshMeaning": "This page checks for published updates every minute. The timestamp changes only when a progress update is published; it is not a live activity feed.",
   "providerMeaning": "Provider counters show available records within each dated directory snapshot—not every inspection checked. Remaining means directory providers not yet available. Saved providers outside the snapshot are listed separately; totals may change.",
-  "expansionNote": "Georgia work, Florida’s limited free preview and app improvements are progressing within existing server capacity. Android remains paused.",
+  "expansionNote": "Georgia work, Florida’s limited free preview, Maryland and Massachusetts source preparation, and app improvements continue within existing server capacity. Android stays paused; New York remains last.",
   "states": [
     {
       "code": "GA",
       "name": "Georgia",
       "status": "active",
       "completed": 1,
-      "scope": "Limited Georgia preview:362provider histories and2,672saved reports. Selected centers are available; statewide coverage and automatic monitoring remain unfinished.",
-      "note": "The accepted ten-report history completed public/private/index handoff after safe public-only space recovery. Larger backup storage and existing-state freshness recovery remain open; no full-state completion or Georgia Plus claim.",
+      "scope": "Growing Georgia preview: 362 provider histories and 2,672 saved reports. Selected centers are available; statewide coverage and automatic monitoring remain unfinished.",
+      "note": "One more history is available. More records are waiting while recovery storage is sorted out; statewide checking, alerts and Georgia Plus summaries are unfinished.",
       "providers": {
         "available": 361,
         "total": 4073,
@@ -47,14 +49,14 @@
           "key": "records",
           "label": "Source records",
           "status": "blocked",
-          "detail": "Records are available for361of4,073listed providers, plus one saved history outside that snapshot. Adding more now waits on protected recovery-storage capacity.",
-          "nextAction": "Clear the measured backup reserve before expanding collection; keep held source errors and all existing records."
+          "detail": "Records are available for 361 of 4,073 listed providers, plus one saved history outside that snapshot. More providers are waiting on space for a current recovery copy.",
+          "nextAction": "Safely restore space for a current recovery copy, then continue adding verified provider histories."
         },
         {
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "The verified362-history preview is live with2,672reports. The accepted ten-report publication is finished; broader integration and monitoring remain incomplete.",
+          "detail": "The preview serves 362 histories and 2,672 reports. Its latest ten-report addition is complete; wider coverage and monitoring remain unfinished.",
           "nextAction": "Retain the working preview and continue the remaining gates after the backup reserve is restored."
         },
         {
@@ -68,18 +70,18 @@
           "key": "iphone",
           "label": "iPhone experience",
           "status": "working",
-          "detail": "Build105 is available with app recovery improvements. Earlier Georgia coverage/count/refresh checks remain accepted; this is still a limited free preview.",
+          "detail": "Build 106 is available with the navigation fix. Earlier Georgia coverage, count and refresh checks remain accepted; this is still a limited free preview.",
           "nextAction": "Verify the remaining monitoring and Georgia phone-routing rollout before enabling those services."
         },
         {
           "key": "release",
           "label": "TestFlight release",
           "status": "verified",
-          "detail": "Build105 is independently Apple Testing in the unchanged groups. Georgia remains a limited free preview; monitoring, phone alerts and Plus summaries are unfinished.",
-          "nextAction": "Keep the preview available while finishing Georgia’s remaining gates. Submitted build 102 stays in Apple review."
+          "detail": "Build 106 is available in TestFlight. Georgia remains a free, growing preview. Monitoring, phone alerts and Plus summaries are unfinished.",
+          "nextAction": "Keep the preview usable while finishing its remaining gates. The public update needs App Review follow-up."
         }
       ],
-      "workingOn": "Reviewing continuing storage/backup and existing-state freshness dependencies before further collection.",
+      "workingOn": "Waiting for enough protected recovery storage before adding more providers.",
       "partialMilestones": [
         1,
         2,
@@ -145,6 +147,104 @@
         }
       ],
       "workingOn": "Preserving the verified limited preview while preparing broader source coverage within existing capacity.",
+      "partialMilestones": [],
+      "verifiedMilestones": []
+    },
+    {
+      "code": "MD",
+      "name": "Maryland",
+      "status": "active",
+      "completed": 0,
+      "scope": "Maryland licensed-center source preparation; records are not available in the app.",
+      "note": "One official center profile was reviewed. Inspection links repeat across some findings; no original report has been retrieved and verified yet. Directory totals remain unknown.",
+      "providers": null,
+      "tracks": [
+        {
+          "key": "records",
+          "label": "Source records",
+          "status": "blocked",
+          "detail": "The profile metadata is understood for one center. We have not yet been able to retrieve and verify an original report.",
+          "nextAction": "Establish working original access, then verify one original’s identity, dates and privacy before adding records."
+        },
+        {
+          "key": "api",
+          "label": "App connection",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "freshness",
+          "label": "Daily checks",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "iphone",
+          "label": "iPhone experience",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "release",
+          "label": "TestFlight release",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        }
+      ],
+      "workingOn": "",
+      "partialMilestones": [],
+      "verifiedMilestones": []
+    },
+    {
+      "code": "MA",
+      "name": "Massachusetts",
+      "status": "active",
+      "completed": 0,
+      "scope": "Official-source preparation only; Massachusetts records are not available in the app.",
+      "note": "EEC’s official search and posting policy have been reviewed. A real program’s record, original report and privacy details still need to be verified.",
+      "providers": null,
+      "tracks": [
+        {
+          "key": "records",
+          "label": "Source records",
+          "status": "working",
+          "detail": "Official EEC sources are identified. No actual program record or original report has been verified yet.",
+          "nextAction": "Open one nonresidential program through the official search and verify its record, dates, source and privacy details."
+        },
+        {
+          "key": "api",
+          "label": "App connection",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "freshness",
+          "label": "Daily checks",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "iphone",
+          "label": "iPhone experience",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        },
+        {
+          "key": "release",
+          "label": "TestFlight release",
+          "status": "not_started",
+          "detail": "This work has not started for this state.",
+          "nextAction": "Begin when this state reaches the active work queue."
+        }
+      ],
+      "workingOn": "",
       "partialMilestones": [],
       "verifiedMilestones": []
     },
@@ -1142,104 +1242,6 @@
     {
       "code": "ME",
       "name": "Maine",
-      "status": "queued",
-      "completed": 0,
-      "scope": "Not available in Carelight yet.",
-      "note": "Integration has not started. A source link alone does not mean this state is supported.",
-      "providers": null,
-      "tracks": [
-        {
-          "key": "records",
-          "label": "Source records",
-          "status": "not_started",
-          "detail": "This work has not started for this state.",
-          "nextAction": "Begin when this state reaches the active work queue."
-        },
-        {
-          "key": "api",
-          "label": "App connection",
-          "status": "not_started",
-          "detail": "This work has not started for this state.",
-          "nextAction": "Begin when this state reaches the active work queue."
-        },
-        {
-          "key": "freshness",
-          "label": "Daily checks",
-          "status": "not_started",
-          "detail": "This work has not started for this state.",
-          "nextAction": "Begin when this state reaches the active work queue."
-        },
-        {
-          "key": "iphone",
-          "label": "iPhone experience",
-          "status": "not_started",
-          "detail": "This work has not started for this state.",
-          "nextAction": "Begin when this state reaches the active work queue."
-        },
-        {
-          "key": "release",
-          "label": "TestFlight release",
-          "status": "not_started",
-          "detail": "This work has not started for this state.",
-          "nextAction": "Begin when this state reaches the active work queue."
-        }
-      ],
-      "workingOn": "",
-      "partialMilestones": [],
-      "verifiedMilestones": []
-    },
-    {
-      "code": "MD",
-      "name": "Maryland",
-      "status": "active",
-      "completed": 0,
-      "scope": "Maryland licensed-center source preparation; records are not available in the app.",
-      "note": "One official center profile was reviewed. Repeated inspection links are preserved. No original report has been captured; recent access checks did not establish a terminal source response or statewide totals.",
-      "providers": null,
-      "tracks": [
-        {
-          "key": "records",
-          "label": "Source records",
-          "status": "blocked",
-          "detail": "Profile metadata is understood for one center; no original report has been captured or verified.",
-          "nextAction": "Establish working original access, then verify one original’s identity, dates and privacy before adding records."
-        },
-        {
-          "key": "api",
-          "label": "App connection",
-          "status": "not_started",
-          "detail": "This work has not started for this state.",
-          "nextAction": "Begin when this state reaches the active work queue."
-        },
-        {
-          "key": "freshness",
-          "label": "Daily checks",
-          "status": "not_started",
-          "detail": "This work has not started for this state.",
-          "nextAction": "Begin when this state reaches the active work queue."
-        },
-        {
-          "key": "iphone",
-          "label": "iPhone experience",
-          "status": "not_started",
-          "detail": "This work has not started for this state.",
-          "nextAction": "Begin when this state reaches the active work queue."
-        },
-        {
-          "key": "release",
-          "label": "TestFlight release",
-          "status": "not_started",
-          "detail": "This work has not started for this state.",
-          "nextAction": "Begin when this state reaches the active work queue."
-        }
-      ],
-      "workingOn": "",
-      "partialMilestones": [],
-      "verifiedMilestones": []
-    },
-    {
-      "code": "MA",
-      "name": "Massachusetts",
       "status": "queued",
       "completed": 0,
       "scope": "Not available in Carelight yet.",
@@ -2581,5 +2583,5 @@
     }
   ],
   "rendererRevision": "629c45c12b7ad7554f3e16761b1c0e3e2fc8f299161a1ec7a3450f7d1d49fe58",
-  "revision": "d8e7290d336393dcf92d1ffabfd5ff323c4af682f0d6a4db4f8f379767258a32"
+  "revision": "d62388db6cb5b56cca2bd2dd717b83ecf89da722f61fdb147d92061b7b327563"
 }
