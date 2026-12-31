@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T07:46:51.223762+00:00",
+  "updatedAt": "2026-12-31T08:18:29.801782+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -205,15 +205,15 @@
       "status": "active",
       "completed": 0,
       "scope": "Official-source preparation only; Massachusetts records are not available in the app.",
-      "note": "EEC’s official search and posting policy have been reviewed. A real program’s record, original report and privacy details still need to be verified.",
+      "note": "One group-care program’s public visit details have been reviewed, with all 38 assessed items accounted for. This is one sample; Massachusetts is not available in the app yet.",
       "providers": null,
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "Official EEC sources are identified. No actual program record or original report has been verified yet.",
-          "nextAction": "Open one nonresidential program through the official search and verify its record, dates, source and privacy details."
+          "detail": "One official visit is verified as public HTML details, including the state’s finding and the provider’s proposed response. Statewide coverage is still unverified.",
+          "nextAction": "Finish faithful source capture and privacy checks before connecting these records to the app."
         },
         {
           "key": "api",
@@ -2583,5 +2583,5 @@
     }
   ],
   "rendererRevision": "629c45c12b7ad7554f3e16761b1c0e3e2fc8f299161a1ec7a3450f7d1d49fe58",
-  "revision": "d62388db6cb5b56cca2bd2dd717b83ecf89da722f61fdb147d92061b7b327563"
+  "revision": "46ea92637b65f7e7aac2dc9fe66150d382758877fc8b362e510bc4a19c9aa083"
 }
