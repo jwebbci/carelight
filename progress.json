@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T08:43:11.358383+00:00",
+  "updatedAt": "2026-12-31T12:46:40.133052+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -10,11 +10,11 @@
   "lastState": "NY",
   "latestBeta": {
     "version": "1.2.0",
-    "build": 106,
-    "verifiedAt": "2026-12-31T07:41:32.284236+00:00",
-    "note": "Available in TestFlight: Find a provider now returns to search from an empty visit-plan list, even if another provider was left open. Your saved work is preserved, and the basic app stays free. The submitted App Store update needs review follow-up; the live App Store version is unchanged."
+    "build": 107,
+    "verifiedAt": "2026-12-31T12:39:13.250152+00:00",
+    "note": "Available in TestFlight: Plus is easier to find in About, with a direct way to choose a provider. The basic app stays free.107 and optional Plus are submitted to Apple, with expedited review confirmed; public approval is pending."
   },
-  "latestUpdate": "TestFlight 106 is available with a verified provider-search navigation fix. Georgia has 362 histories and 2,672 reports; further expansion waits on protected recovery storage. Florida remains a limited free preview. Maryland and Massachusetts source preparation is underway.",
+  "latestUpdate": "TestFlight107 is available. The matching App Store update and optional Plus are waiting for review, and Apple confirmed expedited review. Georgia remains362 histories/2,672reports; complete recovery storage and existing-state freshness remain the next priorities. Florida remains a limited free preview.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -212,8 +212,8 @@
           "key": "records",
           "label": "Source records",
           "status": "blocked",
-          "detail": "The visit format is checked. Source capture is paused before testing, so no Massachusetts records are available in the app.",
-          "nextAction": "Confirm the source-capture plan, then test saved report details before connecting the app."
+          "detail": "Two finite public-source capture checks stopped safely before accepting a report. The optional-font issue was resolved; another request needs classification before proceeding.",
+          "nextAction": "Review the retained request boundary before another finite capture. Massachusetts remains unavailable in the app."
         },
         {
           "key": "api",
@@ -2583,5 +2583,5 @@
     }
   ],
   "rendererRevision": "629c45c12b7ad7554f3e16761b1c0e3e2fc8f299161a1ec7a3450f7d1d49fe58",
-  "revision": "463b100fed03f5bd55062828c505b518acbdcc07fa846485d71f7585629f2d66"
+  "revision": "4aa48e9c9d088cfd96ab48b5e0bb5e5c760b094b8c305223981dcace09516e87"
 }
