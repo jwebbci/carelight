@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T02:28:27.919777+00:00",
+  "updatedAt": "2027-01-01T03:44:53.087093+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -14,7 +14,7 @@
     "verifiedAt": "2026-12-31T21:06:19.726735+00:00",
     "note": "Available in TestFlight: a shortcut to state-listed findings in Florida’s limited saved-report preview. All checklist items and original-report controls remain. The basic app stays free; no new state coverage or Plus coverage is added. Pending public108 is unchanged."
   },
-  "latestUpdate": "Georgia’s latest complete cycle refreshed 16 existing histories. The preview has 366 histories and 2,728 reports: 365 of 4,071 listed providers, 3,706 remaining, plus one saved outside. TestFlight 110 remains available; public build 108 stays in Apple review. Florida’s next format is still being checked.",
+  "latestUpdate": "Two more Georgia histories are available, adding 18 saved reports. The preview now has 368 histories and 2,746 reports: 367 of 4,071 listed providers, with 3,704 remaining, plus one saved outside the directory. TestFlight 110 remains the latest verified beta; work on Florida’s next format continues.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -33,30 +33,30 @@
       "name": "Georgia",
       "status": "active",
       "completed": 1,
-      "scope": "Growing Georgia preview: 366 provider histories and 2,728 saved reports. Selected centers are available; statewide coverage and automatic monitoring remain unfinished.",
-      "note": "A complete check-and-publish cycle refreshed 16 existing histories. One older document was kept alongside its replacement. This does not mean a new inspection occurred; statewide coverage and automatic monitoring remain unfinished.",
+      "scope": "Growing Georgia preview: 368 provider histories and 2,746 saved reports. Selected centers are available; statewide coverage and automatic monitoring remain unfinished.",
+      "note": "Two more histories and 18 reports have been added. Reports keep the inspection dates shown by the state. Some records still need review before they can be added; statewide coverage and automatic monitoring remain unfinished.",
       "providers": {
-        "available": 365,
+        "available": 367,
         "total": 4071,
         "additionalSaved": 1,
         "directoryAsOf": "2026-12-31T18:16:41Z",
-        "observedAt": "2027-01-01T02:28:27.919777+00:00",
+        "observedAt": "2027-01-01T03:44:53.087093+00:00",
         "scope": "The directory includes licensed centers and family child care learning homes; available histories currently cover selected centers.",
-        "remaining": 3706
+        "remaining": 3704
       },
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "Records are available for 365 of 4,071 listed providers, with 3,706 remaining, plus one saved outside the directory. The latest cycle refreshed 16 existing histories; no provider was newly added.",
+          "detail": "Records are available for 367 of 4,071 listed providers, with 3,704 remaining, plus one saved outside the directory. The latest addition brings two more histories and 18 saved reports.",
           "nextAction": "Continue the next receipt-backed coverage step while preserving held records and prior reports."
         },
         {
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "The live preview serves 366 histories and 2,728 reports. The latest complete cycle passed publication, acknowledgment and secondary-server release checks.",
+          "detail": "The live preview serves 368 histories and 2,746 reports. The latest two histories passed the complete check-and-publish process.",
           "nextAction": "Keep adding verified histories through the existing guarded handoff."
         },
         {
@@ -81,7 +81,7 @@
           "nextAction": "Keep the preview usable while finishing remaining gates; the public build 108 update is waiting for expedited Apple review."
         }
       ],
-      "workingOn": "Expanding verified coverage after the completed check-and-publish cycle, with held records and older originals preserved.",
+      "workingOn": "Adding verified histories while preserving earlier reports and records that still need review.",
       "partialMilestones": [
         1,
         2,
@@ -2583,5 +2583,5 @@
     }
   ],
   "rendererRevision": "629c45c12b7ad7554f3e16761b1c0e3e2fc8f299161a1ec7a3450f7d1d49fe58",
-  "revision": "7c9162518ac5560006fb08057512d10490d9781abe50bb5852d37377cd9e0baa"
+  "revision": "c55e6171df967536a7ec7075610164e00e10c9024c03888094fefb8a1b443007"
 }
