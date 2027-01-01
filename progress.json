@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T09:35:16.742299+00:00",
+  "updatedAt": "2027-01-01T10:07:41.798966+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -14,7 +14,7 @@
     "verifiedAt": "2026-12-31T21:06:19.726735+00:00",
     "note": "Available in TestFlight: a shortcut to state-listed findings in Florida’s limited saved-report preview. All checklist items and original-report controls remain. The basic app stays free; no new state coverage or Plus coverage is added. Pending public108 is unchanged."
   },
-  "latestUpdate": "Georgia’s held refresh batch is closed safely. Three existing histories were updated, and the held provider’s 17 previous reports were preserved. No providers were added: coverage remains 367 of 4,071 listed providers, with 3,704 remaining, plus one saved outside the directory. Next is verifying a normal background-checking run. TestFlight 110 is available; public build 108 was last verified waiting for Apple’s review.",
+  "latestUpdate": "Georgia’s corrected background checker is now running on the secondary server. The previous held batch is closed safely, with earlier reports preserved. Coverage remains 367 of 4,071 listed providers, with 3,704 remaining, plus one saved outside the directory. The new run still needs its result verified. TestFlight 110 is available; public build 108 was last verified waiting for Apple’s review.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -34,7 +34,7 @@
       "status": "active",
       "completed": 1,
       "scope": "Growing Georgia preview: 368 provider histories and 2,746 saved reports. Selected centers are available; statewide coverage and automatic monitoring remain unfinished.",
-      "note": "The held refresh batch is closed safely. Three existing histories were updated, while one provider’s previous reports were preserved. Statewide coverage and automatic monitoring remain unfinished.",
+      "note": "The background-checking fix is deployed, and a new normal run is active. Its result still needs verification. Saved records remain available; statewide coverage and automatic monitoring remain unfinished.",
       "providers": {
         "available": 367,
         "total": 4071,
@@ -50,7 +50,7 @@
           "label": "Source records",
           "status": "working",
           "detail": "Records remain available for 367 of 4,071 listed providers, with 3,704 remaining, plus one saved outside the directory. The latest refresh updated three existing histories.",
-          "nextAction": "Finish the background-checking fix, then continue adding verified histories."
+          "nextAction": "Review the current run’s result, then continue adding verified histories."
         },
         {
           "key": "api",
@@ -63,8 +63,8 @@
           "key": "freshness",
           "label": "Daily checks",
           "status": "working",
-          "detail": "The held batch completed its recovery and worker acknowledgment. Three histories were refreshed; the held provider keeps its previous reports and visible checking error. A successful normal background cycle still needs verification.",
-          "nextAction": "Verify a new normal background-checking run using the corrected visit format before growing coverage."
+          "detail": "The corrected background checker is deployed and its original request is active on the secondary server. Previous held records and retry limits are preserved. A successful normal cycle still needs verification.",
+          "nextAction": "Review the running check and verify its public and saved-record updates before counting it as a successful cycle."
         },
         {
           "key": "iphone",
@@ -81,7 +81,7 @@
           "nextAction": "Keep the preview usable while finishing remaining gates; public build 108 is waiting for Apple’s review."
         }
       ],
-      "workingOn": "Verify normal background checking with the corrected visit format.",
+      "workingOn": "Review the active background-checking run and its saved-record handoff.",
       "partialMilestones": [
         1,
         2,
@@ -2583,5 +2583,5 @@
     }
   ],
   "rendererRevision": "629c45c12b7ad7554f3e16761b1c0e3e2fc8f299161a1ec7a3450f7d1d49fe58",
-  "revision": "a0ce3a4581b5d355827fc8049511ac7c6dabbc2f14683a58261dbb08a45b3d62"
+  "revision": "ad0b9e132de8c7bbd62850dc5e1965f90437502093021fe88d07d376b31dd9b2"
 }
