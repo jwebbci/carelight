@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T10:07:41.798966+00:00",
+  "updatedAt": "2027-01-01T11:07:03.105367+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -14,7 +14,7 @@
     "verifiedAt": "2026-12-31T21:06:19.726735+00:00",
     "note": "Available in TestFlight: a shortcut to state-listed findings in Florida’s limited saved-report preview. All checklist items and original-report controls remain. The basic app stays free; no new state coverage or Plus coverage is added. Pending public108 is unchanged."
   },
-  "latestUpdate": "Georgia’s corrected background checker is now running on the secondary server. The previous held batch is closed safely, with earlier reports preserved. Coverage remains 367 of 4,071 listed providers, with 3,704 remaining, plus one saved outside the directory. The new run still needs its result verified. TestFlight 110 is available; public build 108 was last verified waiting for Apple’s review.",
+  "latestUpdate": "Georgia’s first full background refresh and first-follow checking-status test passed. Checking has continued automatically. The latest verified preview has 368 histories and 2,748 reports: 367 of 4,071 listed providers, with 3,704 remaining, plus one saved outside the directory. Georgia phone alerts and Plus summaries are still unfinished. TestFlight 110 remains available; public build 108 was last verified waiting for Apple’s review.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -33,14 +33,14 @@
       "name": "Georgia",
       "status": "active",
       "completed": 1,
-      "scope": "Growing Georgia preview: 368 provider histories and 2,746 saved reports. Selected centers are available; statewide coverage and automatic monitoring remain unfinished.",
-      "note": "The background-checking fix is deployed, and a new normal run is active. Its result still needs verification. Saved records remain available; statewide coverage and automatic monitoring remain unfinished.",
+      "scope": "Growing Georgia preview: 368 provider histories and 2,748 saved reports. Selected centers are available; statewide coverage and complete automatic monitoring remain unfinished.",
+      "note": "A complete background refresh and the first-follow checking-status test pass. Checking continues while coverage grows. Georgia phone alerts and Plus summaries aren’t available yet.",
       "providers": {
         "available": 367,
         "total": 4071,
         "additionalSaved": 1,
         "directoryAsOf": "2026-12-31T18:16:41Z",
-        "observedAt": "2027-01-01T06:20:44.567116+00:00",
+        "observedAt": "2027-01-01T11:01:27.843535+00:00",
         "scope": "The directory includes licensed centers and family child care learning homes; available histories currently cover selected centers.",
         "remaining": 3704
       },
@@ -49,22 +49,22 @@
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "Records remain available for 367 of 4,071 listed providers, with 3,704 remaining, plus one saved outside the directory. The latest refresh updated three existing histories.",
-          "nextAction": "Review the current run’s result, then continue adding verified histories."
+          "detail": "Records are available for 367 of 4,071 listed providers, with 3,704 remaining, plus one saved outside the directory. Latest verified total: 2,748 reports.",
+          "nextAction": "Prepare the next verified histories while the current check finishes."
         },
         {
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "The live preview still serves 368 histories and 2,746 reports. The latest refresh and held-check recovery passed public and saved-record handoff checks.",
-          "nextAction": "Keep new server updates consistent with parents’ saved records."
+          "detail": "The completed background refresh matched public reports, parents’ saved records and the worker acknowledgment. The live first-follow checking-status response also passed.",
+          "nextAction": "Keep future record additions consistent with saved work."
         },
         {
           "key": "freshness",
           "label": "Daily checks",
           "status": "working",
-          "detail": "The corrected background checker is deployed and its original request is active on the secondary server. Previous held records and retry limits are preserved. A successful normal cycle still needs verification.",
-          "nextAction": "Review the running check and verify its public and saved-record updates before counting it as a successful cycle."
+          "detail": "One complete 16-provider background cycle passed and checking continued automatically. First-follow status is verified; its initial baseline still shows setting up. This does not establish statewide daily coverage or phone delivery.",
+          "nextAction": "Review the current run and finish the remaining recurring-checking observations."
         },
         {
           "key": "iphone",
@@ -81,7 +81,7 @@
           "nextAction": "Keep the preview usable while finishing remaining gates; public build 108 is waiting for Apple’s review."
         }
       ],
-      "workingOn": "Review the active background-checking run and its saved-record handoff.",
+      "workingOn": "Reviewing recurring checks and preparing more verified histories.",
       "partialMilestones": [
         1,
         2,
@@ -99,7 +99,7 @@
       "status": "active",
       "completed": 0,
       "scope": "Limited free Florida preview: one DCF center and one saved original; statewide coverage is incomplete.",
-      "note": "Available in TestFlight110: a clearer findings shortcut for the limited saved report. A separate checklist format is being checked for a later beta. No statewide coverage, automatic checking, alerts or Florida Plus summaries.",
+      "note": "The available limited preview is unchanged. The remaining larger-text reading test could not start because the iPhone test environment failed before the app launched.",
       "providers": {
         "available": 1,
         "total": 11915,
@@ -134,9 +134,9 @@
         {
           "key": "iphone",
           "label": "iPhone experience",
-          "status": "working",
-          "detail": "Actual normal/light and largest-system-text/dark report flow passed: source wording, context, original-source control, Done and return. Screenshots reviewed; full accessibility remains separate.",
-          "nextAction": "Complete the focused large-text checks for the additional checklist format; the accepted existing flow remains available."
+          "status": "blocked",
+          "detail": "The next reading check stopped before Carelight started. Earlier navigation and the available TestFlight preview remain accepted.",
+          "nextAction": "Recover the test environment, then finish the same reading and source-navigation checks."
         },
         {
           "key": "release",
@@ -146,7 +146,7 @@
           "nextAction": "Continue broader source and monitoring prerequisites without implying complete state coverage."
         }
       ],
-      "workingOn": "Checking an additional saved checklist format at the largest text size before the next beta.",
+      "workingOn": "Recovering the iPhone test environment for the remaining reading checks.",
       "partialMilestones": [],
       "verifiedMilestones": []
     },
@@ -2583,5 +2583,5 @@
     }
   ],
   "rendererRevision": "629c45c12b7ad7554f3e16761b1c0e3e2fc8f299161a1ec7a3450f7d1d49fe58",
-  "revision": "ad0b9e132de8c7bbd62850dc5e1965f90437502093021fe88d07d376b31dd9b2"
+  "revision": "43d71a396c3ac7ecff38d54983bf4df96d31bf6fc6bcdf9738f3e4ce76098e68"
 }
