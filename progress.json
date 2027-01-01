@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T08:51:39.870885+00:00",
+  "updatedAt": "2027-01-01T09:16:20.487118+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -14,7 +14,7 @@
     "verifiedAt": "2026-12-31T21:06:19.726735+00:00",
     "note": "Available in TestFlight: a shortcut to state-listed findings in Florida’s limited saved-report preview. All checklist items and original-report controls remain. The basic app stays free; no new state coverage or Plus coverage is added. Pending public108 is unchanged."
   },
-  "latestUpdate": "Georgia’s new background check stopped safely on a visit-label difference. The fix is verified; the three completed histories are being reviewed for publication. Previously published records remain available. Coverage remains 367 of 4,071 listed providers, with 3,704 remaining, plus one saved outside the directory. TestFlight 110 is available; public build 108 was last verified waiting for Apple’s review.",
+  "latestUpdate": "Three existing Georgia histories are refreshed and visible, with the saved-record handoff verified. One provider’s check remains held; its previous reports are protected while the batch is closed. Coverage stays 367 of 4,071 listed providers, with 3,704 remaining, plus one saved outside the directory. TestFlight 110 is available; public build 108 was last verified waiting for Apple’s review.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -34,7 +34,7 @@
       "status": "active",
       "completed": 1,
       "scope": "Growing Georgia preview: 368 provider histories and 2,746 saved reports. Selected centers are available; statewide coverage and automatic monitoring remain unfinished.",
-      "note": "Previously published records remain available. A new background check stopped safely on one visit-label difference; its three completed histories still need publication. Statewide coverage and automatic monitoring remain unfinished.",
+      "note": "Three existing histories were refreshed and their saved-record handoff passed. One provider’s check remains held, with its previous reports preserved. Statewide coverage and automatic monitoring remain unfinished.",
       "providers": {
         "available": 367,
         "total": 4071,
@@ -63,8 +63,8 @@
           "key": "freshness",
           "label": "Daily checks",
           "status": "working",
-          "detail": "The new background handoff worked. The check stopped safely when a report used a different visit label; the verified fix preserves the previous record and the original failure.",
-          "nextAction": "Publish the three valid histories, preserve the held provider’s last-good record, and finish this batch before another check."
+          "detail": "Three completed histories are now visible and their saved-record handoff passed. The remaining held provider keeps its last-good report; the overall batch is still being closed.",
+          "nextAction": "Make the held-check status visible without changing the report, then finish the original batch and worker acknowledgment."
         },
         {
           "key": "iphone",
@@ -81,7 +81,7 @@
           "nextAction": "Keep the preview usable while finishing remaining gates; public build 108 is waiting for Apple’s review."
         }
       ],
-      "workingOn": "Closing the held background check without losing earlier records.",
+      "workingOn": "Closing the held check while keeping earlier reports available.",
       "partialMilestones": [
         1,
         2,
@@ -2583,5 +2583,5 @@
     }
   ],
   "rendererRevision": "629c45c12b7ad7554f3e16761b1c0e3e2fc8f299161a1ec7a3450f7d1d49fe58",
-  "revision": "aa1868edf790fd38cf51f8cf1ff81ed602042637672a04be8ba3dc98edaafd47"
+  "revision": "320610a2aa2226b6d22e38eaefca5dc91142be8c1596b05cbc9fbd8030b1a62b"
 }
