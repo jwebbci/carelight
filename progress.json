@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T00:54:33.174608+00:00",
+  "updatedAt": "2027-01-01T02:28:27.919777+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -14,7 +14,7 @@
     "verifiedAt": "2026-12-31T21:06:19.726735+00:00",
     "note": "Available in TestFlight: a shortcut to state-listed findings in Florida’s limited saved-report preview. All checklist items and original-report controls remain. The basic app stays free; no new state coverage or Plus coverage is added. Pending public108 is unchanged."
   },
-  "latestUpdate": "Georgia now has 366 provider histories and 2,727 reports: 365 of 4,071 listed providers, 3,706 remaining, plus one saved outside. TestFlight 110 remains available with the Florida findings shortcut. App Store build 108 stays in Apple review; the next Florida format is still being checked.",
+  "latestUpdate": "Georgia’s latest complete cycle refreshed 16 existing histories. The preview has 366 histories and 2,728 reports: 365 of 4,071 listed providers, 3,706 remaining, plus one saved outside. TestFlight 110 remains available; public build 108 stays in Apple review. Florida’s next format is still being checked.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -33,14 +33,14 @@
       "name": "Georgia",
       "status": "active",
       "completed": 1,
-      "scope": "Growing Georgia preview: 366 provider histories and 2,727 saved reports. Selected centers are available; statewide coverage and automatic monitoring remain unfinished.",
-      "note": "The last selected batch is finished: two histories were added and four remain held for verification. Statewide coverage, automatic Georgia checking, alerts and Plus summaries remain unfinished.",
+      "scope": "Growing Georgia preview: 366 provider histories and 2,728 saved reports. Selected centers are available; statewide coverage and automatic monitoring remain unfinished.",
+      "note": "A complete check-and-publish cycle refreshed 16 existing histories. One older document was kept alongside its replacement. This does not mean a new inspection occurred; statewide coverage and automatic monitoring remain unfinished.",
       "providers": {
         "available": 365,
         "total": 4071,
         "additionalSaved": 1,
         "directoryAsOf": "2026-12-31T18:16:41Z",
-        "observedAt": "2026-12-31T23:52:20.536155+00:00",
+        "observedAt": "2027-01-01T02:28:27.919777+00:00",
         "scope": "The directory includes licensed centers and family child care learning homes; available histories currently cover selected centers.",
         "remaining": 3706
       },
@@ -49,21 +49,21 @@
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "Records are available for 365 of 4,071 listed providers, with 3,706 remaining, plus one saved outside the directory. Two new histories and 23 reports passed the complete handoff.",
-          "nextAction": "Preserve held histories and finish the next source-checking prerequisite before another collection batch."
+          "detail": "Records are available for 365 of 4,071 listed providers, with 3,706 remaining, plus one saved outside the directory. The latest cycle refreshed 16 existing histories; no provider was newly added.",
+          "nextAction": "Continue the next receipt-backed coverage step while preserving held records and prior reports."
         },
         {
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "The live preview serves 366 histories and 2,727 reports. The 23 new reports and both histories passed independent source-linked app routes.",
+          "detail": "The live preview serves 366 histories and 2,728 reports. The latest complete cycle passed publication, acknowledgment and secondary-server release checks.",
           "nextAction": "Keep adding verified histories through the existing guarded handoff."
         },
         {
           "key": "freshness",
           "label": "Daily checks",
           "status": "working",
-          "detail": "Existing-state checking is restored. Georgia automatic statewide checking and phone alerts remain unfinished; source holds and retry limits stay intact.",
+          "detail": "One finite 16-provider source-to-app cycle is accepted. Automatic statewide Georgia checking and phone alerts remain unfinished; source holds and retry limits stay intact.",
           "nextAction": "Continue the remaining monitored-update and alert gates without counting initial imports as freshness."
         },
         {
@@ -81,7 +81,7 @@
           "nextAction": "Keep the preview usable while finishing remaining gates; the public build 108 update is waiting for expedited Apple review."
         }
       ],
-      "workingOn": "Finishing the remaining source-checking and monitoring prerequisites while preserving the growing preview and held records.",
+      "workingOn": "Expanding verified coverage after the completed check-and-publish cycle, with held records and older originals preserved.",
       "partialMilestones": [
         1,
         2,
@@ -2583,5 +2583,5 @@
     }
   ],
   "rendererRevision": "629c45c12b7ad7554f3e16761b1c0e3e2fc8f299161a1ec7a3450f7d1d49fe58",
-  "revision": "22ebe278da832d90d85dc19178f7904a4855f4a1e1299bc830043aafc09b4836"
+  "revision": "7c9162518ac5560006fb08057512d10490d9781abe50bb5852d37377cd9e0baa"
 }
