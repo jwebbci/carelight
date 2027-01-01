@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T16:23:42.980217+00:00",
+  "updatedAt": "2027-01-01T16:39:55.644743+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -14,7 +14,7 @@
     "verifiedAt": "2026-12-31T21:06:19.726735+00:00",
     "note": "Available in TestFlight: a shortcut to state-listed findings in Florida’s limited saved-report preview. All checklist items and original-report controls remain. The basic app stays free; no new state coverage or Plus coverage is added. Pending public108 is unchanged."
   },
-  "latestUpdate": "Georgia’s report-processing fixes are live and background checks have resumed. Its growing preview has 369 provider histories and 2,770 saved reports. Coverage remains partial; Georgia phone alerts and Plus summaries are still being finished.",
+  "latestUpdate": "Georgia has 369 available provider histories and 2,770 saved reports. The latest refresh stopped at a report/listing mismatch; verified results and existing histories are being preserved while checking recovery is completed. Coverage remains partial.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -34,7 +34,7 @@
       "status": "active",
       "completed": 1,
       "scope": "Growing Georgia preview: 369 provider histories and 2,770 saved reports. Selected centers and licensed family homes are available; statewide coverage and complete automatic monitoring remain unfinished.",
-      "note": "A changed report was recovered while preserving the older original. Processing fixes are live and background checks have resumed. Georgia phone alerts and Plus summaries aren’t available yet.",
+      "note": "The latest refresh stopped because one report’s printed date did not match the state listing. Existing records stay available; verified results are being preserved while that checking error is handled. Georgia phone alerts and Plus summaries aren’t available yet.",
       "providers": {
         "available": 368,
         "total": 4071,
@@ -63,8 +63,8 @@
           "key": "freshness",
           "label": "Daily checks",
           "status": "working",
-          "detail": "A complete 16-provider refresh passed after preserving a changed report. Processing fixes are live and background checks have resumed; statewide daily coverage and phone delivery remain unfinished.",
-          "nextAction": "Verify the current refresh through publication, then continue adding histories."
+          "detail": "The latest 16-provider refresh completed three histories, then stopped at a report/listing mismatch. Twelve later providers were not attempted; existing published histories remain available.",
+          "nextAction": "Finish the guarded partial-result handoff, preserve the unmatched report and last-good history, then continue checking."
         },
         {
           "key": "iphone",
@@ -81,7 +81,7 @@
           "nextAction": "Keep the preview usable while finishing remaining gates; public build 108 is waiting for Apple’s review."
         }
       ],
-      "workingOn": "Continuing background checks and finishing the next saved history.",
+      "workingOn": "Preserving three verified results and handling one report-matching error before checking continues.",
       "partialMilestones": [
         1,
         2,
@@ -2583,5 +2583,5 @@
     }
   ],
   "rendererRevision": "629c45c12b7ad7554f3e16761b1c0e3e2fc8f299161a1ec7a3450f7d1d49fe58",
-  "revision": "c37b46761c5ab8400fab50480d7851460f8d24aa3e0378bd8ae48d48d971688f"
+  "revision": "06a899aa4ceefa289c90d74222955b151713e25a2f811db321e579636555e229"
 }
