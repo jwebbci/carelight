@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T15:01:22.606766+00:00",
+  "updatedAt": "2027-01-01T16:23:42.980217+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -14,7 +14,7 @@
     "verifiedAt": "2026-12-31T21:06:19.726735+00:00",
     "note": "Available in TestFlight: a shortcut to state-listed findings in Florida’s limited saved-report preview. All checklist items and original-report controls remain. The basic app stays free; no new state coverage or Plus coverage is added. Pending public108 is unchanged."
   },
-  "latestUpdate": "Georgia now has 369 provider histories and 2,768 saved reports: 368 of 4,071 listed providers, with 3,703 remaining, plus one saved outside the directory. A stalled refresh was recovered, another complete 12-report history was added, and background checking resumed. Georgia phone alerts and Plus summaries remain unfinished. TestFlight 110 remains the latest verified beta.",
+  "latestUpdate": "Georgia’s report-processing fixes are live and background checks have resumed. Its growing preview has 369 provider histories and 2,770 saved reports. Coverage remains partial; Georgia phone alerts and Plus summaries are still being finished.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -33,14 +33,14 @@
       "name": "Georgia",
       "status": "active",
       "completed": 1,
-      "scope": "Growing Georgia preview: 369 provider histories and 2,768 saved reports. Selected centers and licensed family homes are available; statewide coverage and complete automatic monitoring remain unfinished.",
-      "note": "A stalled refresh was recovered and a complete 12-report history was added. Background checking has resumed. Georgia phone alerts and Plus summaries aren’t available yet.",
+      "scope": "Growing Georgia preview: 369 provider histories and 2,770 saved reports. Selected centers and licensed family homes are available; statewide coverage and complete automatic monitoring remain unfinished.",
+      "note": "A changed report was recovered while preserving the older original. Processing fixes are live and background checks have resumed. Georgia phone alerts and Plus summaries aren’t available yet.",
       "providers": {
         "available": 368,
         "total": 4071,
         "additionalSaved": 1,
         "directoryAsOf": "2026-12-31T18:16:41Z",
-        "observedAt": "2027-01-01T15:01:22.606766+00:00",
+        "observedAt": "2027-01-01T16:18:30.716527+00:00",
         "scope": "The directory includes licensed centers and family child care learning homes; available histories cover selected centers and licensed homes.",
         "remaining": 3703
       },
@@ -49,22 +49,22 @@
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "Records are available for 368 of 4,071 listed providers, with 3,703 remaining, plus one saved outside the directory. Latest verified total: 2,768 reports.",
+          "detail": "Records are available for 368 of 4,071 listed providers, with 3,703 remaining, plus one saved outside the directory. Latest verified total: 2,770 reports.",
           "nextAction": "Finish the next partially saved history; two reports remain to be retrieved."
         },
         {
           "key": "api",
           "label": "App connection",
           "status": "working",
-          "detail": "The new history passed live report and source-link checks, with existing histories and saved work preserved.",
+          "detail": "The updated app connection passed live report and source-link checks, with existing histories and saved work preserved.",
           "nextAction": "Keep new records consistent across searches and saved providers."
         },
         {
           "key": "freshness",
           "label": "Daily checks",
           "status": "working",
-          "detail": "Another complete 16-provider refresh passed, followed by the verified history addition. Background checking has resumed. Statewide daily coverage and phone delivery remain unfinished.",
-          "nextAction": "Confirm recurring checks and first-follow setup work consistently."
+          "detail": "A complete 16-provider refresh passed after preserving a changed report. Processing fixes are live and background checks have resumed; statewide daily coverage and phone delivery remain unfinished.",
+          "nextAction": "Verify the current refresh through publication, then continue adding histories."
         },
         {
           "key": "iphone",
@@ -2583,5 +2583,5 @@
     }
   ],
   "rendererRevision": "629c45c12b7ad7554f3e16761b1c0e3e2fc8f299161a1ec7a3450f7d1d49fe58",
-  "revision": "9069f1b8fb91b77d80988adef4e544294f0527073710e9f0d01959713234f2db"
+  "revision": "c37b46761c5ab8400fab50480d7851460f8d24aa3e0378bd8ae48d48d971688f"
 }
