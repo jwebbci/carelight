@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T15:38:16.793851+00:00",
+  "updatedAt": "2027-01-02T16:42:38.234087+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -14,7 +14,7 @@
     "verifiedAt": "2026-12-31T21:06:19.726735+00:00",
     "note": "Available in TestFlight: a shortcut to state-listed findings in Florida’s limited saved-report preview. All checklist items and original-report controls remain. The basic app stays free; no new state coverage or Plus coverage is added. Pending public108 is unchanged."
   },
-  "latestUpdate": "Georgia’s next intake stopped at one report-format check. Its original documents are preserved, and thirteen providers remain untouched. Available records stay at 368 of 4,068 listed providers, plus one saved outside the directory, with 2,771 reports.",
+  "latestUpdate": "Georgia now has records for 369 of 4,068 listed providers, with 3,699 remaining, plus one saved outside the directory. The latest addition brings the preview to 2,786 reports. Eleven providers in the current intake remain untouched; two separate report checks stay held for review.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -33,24 +33,24 @@
       "name": "Georgia",
       "status": "active",
       "completed": 1,
-      "scope": "Growing Georgia preview: 369 provider histories and 2,771 saved reports. Selected centers and licensed family homes are available; statewide coverage and complete automatic monitoring remain unfinished.",
-      "note": "One new history is held because a correction statement could not be verified. Its documents are preserved; it is not counted as available. Georgia phone alerts and Plus summaries aren’t available yet.",
+      "scope": "Growing Georgia preview: 370 provider histories and 2,786 saved reports. Selected centers and licensed family homes are available; statewide coverage and complete automatic monitoring remain unfinished.",
+      "note": "One complete history has been added. Separate correction-text and report-identity checks remain held, with their original documents preserved. Georgia phone alerts and Plus summaries aren’t available yet.",
       "providers": {
-        "available": 368,
+        "available": 369,
         "total": 4068,
         "additionalSaved": 1,
         "directoryAsOf": "2027-01-02T13:50:55Z",
-        "observedAt": "2027-01-02T15:15:25.251726+00:00",
+        "observedAt": "2027-01-02T16:42:38.234087+00:00",
         "scope": "The directory includes licensed centers and family child care learning homes; available histories cover selected centers and licensed homes.",
-        "remaining": 3700
+        "remaining": 3699
       },
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "Records are available for 368 of 4,068 listed providers, with 3,700 remaining, plus one saved outside the directory. Latest verified total: 2,771 reports.",
-          "nextAction": "Continue with the thirteen untouched providers after current source checks; keep held histories separate."
+          "detail": "Records are available for 369 of 4,068 listed providers, with 3,699 remaining, plus one saved outside the directory. Latest verified total: 2,786 reports.",
+          "nextAction": "Continue with the eleven untouched providers after fresh qualification; preserve the separate held histories."
         },
         {
           "key": "api",
@@ -81,7 +81,7 @@
           "nextAction": "Keep the preview usable while finishing remaining gates; public build 108 is waiting for Apple’s review."
         }
       ],
-      "workingOn": "Preparing the thirteen untouched providers after preserving one report-format hold.",
+      "workingOn": "The eleven untouched providers passed qualification; preparing one finite source intake.",
       "partialMilestones": [
         1,
         2,
@@ -2583,5 +2583,5 @@
     }
   ],
   "rendererRevision": "629c45c12b7ad7554f3e16761b1c0e3e2fc8f299161a1ec7a3450f7d1d49fe58",
-  "revision": "db7e6e48641a834967378d2509aad09a6a574efe357ffae50cc5a4a5c95ce5de"
+  "revision": "6934e87cb2b6e66fdc9a88e47c60fe074929680a654b28b79bf1ec6ed12c49b1"
 }
