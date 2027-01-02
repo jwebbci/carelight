@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T15:15:25.251726+00:00",
+  "updatedAt": "2027-01-02T15:38:16.793851+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -14,7 +14,7 @@
     "verifiedAt": "2026-12-31T21:06:19.726735+00:00",
     "note": "Available in TestFlight: a shortcut to state-listed findings in Florida’s limited saved-report preview. All checklist items and original-report controls remain. The basic app stays free; no new state coverage or Plus coverage is added. Pending public108 is unchanged."
   },
-  "latestUpdate": "Georgia’s latest 16-provider check is published and verified. There are 2,771 saved reports across 369 histories. Records cover 368 of 4,068 listed providers, with 3,700 remaining, plus one saved outside the directory. The next fourteen untouched providers have passed intake checks; their collection has not started.",
+  "latestUpdate": "Georgia’s next intake stopped at one report-format check. Its original documents are preserved, and thirteen providers remain untouched. Available records stay at 368 of 4,068 listed providers, plus one saved outside the directory, with 2,771 reports.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -34,7 +34,7 @@
       "status": "active",
       "completed": 1,
       "scope": "Growing Georgia preview: 369 provider histories and 2,771 saved reports. Selected centers and licensed family homes are available; statewide coverage and complete automatic monitoring remain unfinished.",
-      "note": "The latest checking batch is published, with older source documents preserved when references change. Georgia phone alerts and Plus summaries aren’t available yet.",
+      "note": "One new history is held because a correction statement could not be verified. Its documents are preserved; it is not counted as available. Georgia phone alerts and Plus summaries aren’t available yet.",
       "providers": {
         "available": 368,
         "total": 4068,
@@ -50,7 +50,7 @@
           "label": "Source records",
           "status": "working",
           "detail": "Records are available for 368 of 4,068 listed providers, with 3,700 remaining, plus one saved outside the directory. Latest verified total: 2,771 reports.",
-          "nextAction": "Collect the next fourteen qualified providers; keep the separate two-report gap visible."
+          "nextAction": "Continue with the thirteen untouched providers after current source checks; keep held histories separate."
         },
         {
           "key": "api",
@@ -81,7 +81,7 @@
           "nextAction": "Keep the preview usable while finishing remaining gates; public build 108 is waiting for Apple’s review."
         }
       ],
-      "workingOn": "Preparing collection of fourteen qualified, untouched providers after the completed checking batch.",
+      "workingOn": "Preparing the thirteen untouched providers after preserving one report-format hold.",
       "partialMilestones": [
         1,
         2,
@@ -2583,5 +2583,5 @@
     }
   ],
   "rendererRevision": "629c45c12b7ad7554f3e16761b1c0e3e2fc8f299161a1ec7a3450f7d1d49fe58",
-  "revision": "94c5490ed17a79791d41239b4cc674afce21dfe5cc1d3529bc67c1dfc0ace46d"
+  "revision": "db7e6e48641a834967378d2509aad09a6a574efe357ffae50cc5a4a5c95ce5de"
 }
