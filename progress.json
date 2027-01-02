@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T16:39:55.644743+00:00",
+  "updatedAt": "2027-01-02T14:05:50.197601+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -14,7 +14,7 @@
     "verifiedAt": "2026-12-31T21:06:19.726735+00:00",
     "note": "Available in TestFlight: a shortcut to state-listed findings in Florida’s limited saved-report preview. All checklist items and original-report controls remain. The basic app stays free; no new state coverage or Plus coverage is added. Pending public108 is unchanged."
   },
-  "latestUpdate": "Georgia has 369 available provider histories and 2,770 saved reports. The latest refresh stopped at a report/listing mismatch; verified results and existing histories are being preserved while checking recovery is completed. Coverage remains partial.",
+  "latestUpdate": "Georgia’s provider list was refreshed: records are available for 368 of 4,068 listed providers, plus one saved outside the list. The held refresh is safely closed; normal checking is being restored. Coverage remains partial.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -34,22 +34,22 @@
       "status": "active",
       "completed": 1,
       "scope": "Growing Georgia preview: 369 provider histories and 2,770 saved reports. Selected centers and licensed family homes are available; statewide coverage and complete automatic monitoring remain unfinished.",
-      "note": "The latest refresh stopped because one report’s printed date did not match the state listing. Existing records stay available; verified results are being preserved while that checking error is handled. Georgia phone alerts and Plus summaries aren’t available yet.",
+      "note": "A report/listing mismatch was preserved without replacing the last-good history. The held batch is safely closed, and the fresh provider list is active. Georgia phone alerts and Plus summaries aren’t available yet.",
       "providers": {
         "available": 368,
-        "total": 4071,
+        "total": 4068,
         "additionalSaved": 1,
-        "directoryAsOf": "2026-12-31T18:16:41Z",
-        "observedAt": "2027-01-01T16:18:30.716527+00:00",
+        "directoryAsOf": "2027-01-02T13:50:55Z",
+        "observedAt": "2027-01-02T14:05:50.197601+00:00",
         "scope": "The directory includes licensed centers and family child care learning homes; available histories cover selected centers and licensed homes.",
-        "remaining": 3703
+        "remaining": 3700
       },
       "tracks": [
         {
           "key": "records",
           "label": "Source records",
           "status": "working",
-          "detail": "Records are available for 368 of 4,071 listed providers, with 3,703 remaining, plus one saved outside the directory. Latest verified total: 2,770 reports.",
+          "detail": "Records are available for 368 of 4,068 listed providers, with 3,700 remaining, plus one saved outside the directory. Latest verified total: 2,770 reports.",
           "nextAction": "Finish the next partially saved history; two reports remain to be retrieved."
         },
         {
@@ -63,8 +63,8 @@
           "key": "freshness",
           "label": "Daily checks",
           "status": "working",
-          "detail": "The latest 16-provider refresh completed three histories, then stopped at a report/listing mismatch. Twelve later providers were not attempted; existing published histories remain available.",
-          "nextAction": "Finish the guarded partial-result handoff, preserve the unmatched report and last-good history, then continue checking."
+          "detail": "The held refresh is safely closed: three verified histories were refreshed, the unmatched report keeps its last-good history and visible checking error, and twelve later providers were untouched. The fresh provider list is active.",
+          "nextAction": "Restore the matching checking process, then continue finite source checks while preserving errors and last-good records."
         },
         {
           "key": "iphone",
@@ -81,7 +81,7 @@
           "nextAction": "Keep the preview usable while finishing remaining gates; public build 108 is waiting for Apple’s review."
         }
       ],
-      "workingOn": "Preserving three verified results and handling one report-matching error before checking continues.",
+      "workingOn": "Restoring normal checking against the freshly verified provider list.",
       "partialMilestones": [
         1,
         2,
@@ -2583,5 +2583,5 @@
     }
   ],
   "rendererRevision": "629c45c12b7ad7554f3e16761b1c0e3e2fc8f299161a1ec7a3450f7d1d49fe58",
-  "revision": "06a899aa4ceefa289c90d74222955b151713e25a2f811db321e579636555e229"
+  "revision": "5089876282d7ce0f27df78ccf4a48fb172791b4cb5835775f984a5a50e17477e"
 }
