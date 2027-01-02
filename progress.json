@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T14:05:50.197601+00:00",
+  "updatedAt": "2027-01-02T14:23:19.419602+00:00",
   "headline": "Start with the records.",
   "activeState": "GA",
   "nextStates": [
@@ -14,7 +14,7 @@
     "verifiedAt": "2026-12-31T21:06:19.726735+00:00",
     "note": "Available in TestFlight: a shortcut to state-listed findings in Florida’s limited saved-report preview. All checklist items and original-report controls remain. The basic app stays free; no new state coverage or Plus coverage is added. Pending public108 is unchanged."
   },
-  "latestUpdate": "Georgia’s provider list was refreshed: records are available for 368 of 4,068 listed providers, plus one saved outside the list. The held refresh is safely closed; normal checking is being restored. Coverage remains partial.",
+  "latestUpdate": "Georgia checking has resumed after the held report was safely handled. Records remain available for 368 of 4,068 listed providers, plus one saved outside the directory. The next 16-provider check is in progress; coverage remains partial.",
   "milestones": [
     "Official source verified",
     "Records and full reports prepared",
@@ -34,7 +34,7 @@
       "status": "active",
       "completed": 1,
       "scope": "Growing Georgia preview: 369 provider histories and 2,770 saved reports. Selected centers and licensed family homes are available; statewide coverage and complete automatic monitoring remain unfinished.",
-      "note": "A report/listing mismatch was preserved without replacing the last-good history. The held batch is safely closed, and the fresh provider list is active. Georgia phone alerts and Plus summaries aren’t available yet.",
+      "note": "A report/listing mismatch is preserved with its last-good history and a checking error. Checking has resumed with the fresh provider list. Georgia phone alerts and Plus summaries aren’t available yet.",
       "providers": {
         "available": 368,
         "total": 4068,
@@ -63,8 +63,8 @@
           "key": "freshness",
           "label": "Daily checks",
           "status": "working",
-          "detail": "The held refresh is safely closed: three verified histories were refreshed, the unmatched report keeps its last-good history and visible checking error, and twelve later providers were untouched. The fresh provider list is active.",
-          "nextAction": "Restore the matching checking process, then continue finite source checks while preserving errors and last-good records."
+          "detail": "Checking has resumed under the corrected runtime. The current finite batch covers 16 providers; its result is not yet accepted. Existing histories and the earlier unmatched report are preserved.",
+          "nextAction": "Review this same batch and its published results, then continue intake at a safe source boundary."
         },
         {
           "key": "iphone",
@@ -81,7 +81,7 @@
           "nextAction": "Keep the preview usable while finishing remaining gates; public build 108 is waiting for Apple’s review."
         }
       ],
-      "workingOn": "Restoring normal checking against the freshly verified provider list.",
+      "workingOn": "Following the resumed 16-provider check through its result, then continuing the remaining intake.",
       "partialMilestones": [
         1,
         2,
@@ -2583,5 +2583,5 @@
     }
   ],
   "rendererRevision": "629c45c12b7ad7554f3e16761b1c0e3e2fc8f299161a1ec7a3450f7d1d49fe58",
-  "revision": "5089876282d7ce0f27df78ccf4a48fb172791b4cb5835775f984a5a50e17477e"
+  "revision": "e0d1965919b0e589534a19e120473f06f06f47d54d0401148837b1716defbed8"
 }
